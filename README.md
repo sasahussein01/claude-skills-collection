@@ -4,13 +4,13 @@
 
 # Claude Skills Collection
 
-**One repository. Thirteen skill collections. One master skill that routes any AI agent to the right skill — then executes.**
+**One repository. Nineteen skill collections. 517 skills. One master skill that routes any AI agent to the right skill — then executes.**
 
-Calm premium app design · video and montage · security audit · engineering workflow · memory · skill discovery
+Calm premium app design · video and montage · app protection and encryption · authorized reverse engineering · defensive cybersecurity · deep research · data · documents · DevOps · AI engineering · memory
 
-[![Collections](https://img.shields.io/badge/collections-13-2F6FE4?style=flat-square)](skills)
-[![Skills](https://img.shields.io/badge/unique_skills-185-2F6FE4?style=flat-square)](skills/00-all-in-one/references/ALL-SKILLS-FULL-TEXT.md)
-[![Files](https://img.shields.io/badge/readable_files-4016-5C6370?style=flat-square)](manifest.json)
+[![Collections](https://img.shields.io/badge/collections-19-2F6FE4?style=flat-square)](skills)
+[![Skills](https://img.shields.io/badge/unique_skills-517-2F6FE4?style=flat-square)](skills/00-all-in-one/references/ALL-SKILLS-FULL-TEXT.md)
+[![Files](https://img.shields.io/badge/readable_files-4975-5C6370?style=flat-square)](manifest.json)
 [![Agents](https://img.shields.io/badge/AI_agents-ready-1E8E5A?style=flat-square)](SKILL.md)
 [![Public](https://img.shields.io/badge/repository-public-1E8E5A?style=flat-square)](https://github.com/sasahussein01/claude-skills-collection)
 
@@ -32,7 +32,7 @@ Calm premium app design · video and montage · security audit · engineering wo
 - [بالعربية](#بالعربية)
 - [Why this repository exists](#why-this-repository-exists)
 - [How routing works](#how-routing-works)
-- [The 13 collections](#the-13-collections)
+- [The 19 collections](#the-19-collections)
 - [Spotlight: Premium App Design](#spotlight-premium-app-design)
 - [Spotlight: the all-in-one skill](#spotlight-the-all-in-one-skill)
 - [Spotlight: the master skill](#spotlight-the-master-skill)
@@ -49,13 +49,16 @@ Calm premium app design · video and montage · security audit · engineering wo
 
 ## بالعربية
 
-ده ريبو واحد شامل **13 مجموعة سكيلات** و**185 سكيل كاملة**، معمول عشان تبعت رابطه لأي وكيل ذكاء اصطناعي فيقرأ السكيل الجامعة الأول، ويعرف مهمته تروح لأي سكيل، ويقراها كاملة وينفذ.
+ده ريبو واحد شامل **19 مجموعة سكيلات** و**517 سكيل كاملة**، معمول عشان تبعت رابطه لأي وكيل ذكاء اصطناعي فيقرأ السكيل الجامعة الأول، ويعرف مهمته تروح لأي سكيل، ويقراها كاملة وينفذ.
 
 | عايز إيه؟ | الوكيل يروح فين؟ |
 |---|---|
 | تصميم برنامج أو واجهة هادية وفخمة | [Premium App Design](skills/13-premium-app-design/SKILL.md) الأول، وبعدها سكيلات التصميم المتخصصة |
 | مونتاج وفيديو وحركة وكابشن | [HyperFrames](skills/05-hyperframes) |
 | مراجعة أمنية | [Security Audit](skills/07-security-audit) |
+| حماية وتشفير برامج | [Secure Development & Cryptography](skills/16-secure-development) و[Cybersecurity Defense](skills/15-cybersecurity-defense) |
+| هندسة عكسية مصرح بها وتحليل برامج | [Reverse Engineering](skills/14-reverse-engineering) |
+| بحث عميق وبيانات ومستندات وDevOps وذكاء اصطناعي | [Agent Power Pack](skills/17-agent-power-pack) و[Agent Workflow](skills/18-agent-workflow) و[Official Document Skills](skills/19-official-document-skills) |
 | تطوير وبرمجة بمنهجية | [Superpowers](skills/09-superpowers) و[Matt Pocock Skills](skills/08-matt-pocock-skills) |
 | ذاكرة واسترجاع سياق | [claude-mem](skills/11-claude-mem) |
 | يدور على سكيل جديدة ويثبتها | [find-skills](skills/12-find-skills) |
@@ -80,11 +83,11 @@ Skill collections are scattered. An agent given a list of links has to guess whi
 
 | Measure | Count |
 |---|---:|
-| Skill collections | 13 |
-| Unique skills, full text | 185 |
-| Total `SKILL.md` files found upstream | 209 |
-| Readable files in this repository | 4,016 |
-| Pinned upstream sources | 12 |
+| Skill collections | 19 |
+| Unique skills, full text | 517 |
+| Total `SKILL.md` files found upstream | 541 |
+| Readable files in this repository | 4,975 |
+| Pinned upstream sources | 17 |
 | Master routing skill | 1 |
 | All-in-one combined skill | 1 |
 
@@ -98,7 +101,7 @@ Skill collections are scattered. An agent given a list of links has to guess whi
 
 The master skill at the repository root is the front door. It does four things:
 
-1. **Classifies** the task: design, video, security, engineering, memory, discovery, or a combination.
+1. **Classifies** the task: design, video, app protection, encryption, reverse engineering, security, research, data, documents, DevOps, AI engineering, engineering, memory, discovery, or a combination.
 2. **Routes** to the exact skill path in this repository. No searching, no guessing.
 3. **Requires a full read** of the routed skill and its supporting files before execution.
 4. **Requires verification** at the end, using the routed skill's own quality gate.
@@ -113,6 +116,16 @@ The master skill at the repository root is the front door. It does four things:
 | Video, montage, motion, captions | HyperFrames | Premium App Design for visual language |
 | Architecture and diagrams | Archify | Superpowers for planning |
 | Security review | Security Audit | Superpowers for fixes and verification |
+| App protection, hardening, obfuscation | Secure Development & Cryptography | Cybersecurity Defense (mobile security), Security Audit |
+| Encryption, cryptography, keys, secrets | Agent Workflow (cryptography) | Secure Development (cryptography selection, secrets) |
+| Authorized reverse engineering | Reverse Engineering | Cybersecurity Defense (malware analysis) |
+| Mobile security, OWASP MASVS | Cybersecurity Defense | Secure Development |
+| Deep research, fact-checking | Agent Workflow | Agent Power Pack |
+| Data analysis and visualization | Agent Power Pack | Official Document Skills (xlsx) |
+| Documents, spreadsheets, decks | Official Document Skills | Agent Power Pack (documents) |
+| Browser and E2E testing | Official Document Skills (webapp testing) | Agent Power Pack (Playwright) |
+| DevOps, Kubernetes, Terraform, SRE | Agent Power Pack | Secure Development (infrastructure hardening) |
+| AI engineering, RAG, agents, MCP | Agent Power Pack | Official Document Skills (MCP builder), Agent Workflow |
 | Engineering workflow, TDD, debugging | Superpowers | Matt Pocock Skills, Ponytail |
 | Simpler code, less over-engineering | Ponytail | Superpowers |
 | Writing quality, anti-slop | Unslop | Hallmark for presentation |
@@ -122,9 +135,9 @@ The master skill at the repository root is the front door. It does four things:
 
 ---
 
-## The 13 collections
+## The 19 collections
 
-Every collection below is readable immediately in `skills/`, with its supporting references, scripts, assets, and data. The first twelve also keep their complete original source as a pinned submodule in `upstream/`.
+Every collection below is readable immediately in `skills/`, with its supporting references, scripts, assets, and data. Most also keep their complete original source as a pinned submodule in `upstream/` (collection 15 is vendored only: its upstream is a SHA-256 git repository).
 
 | # | Collection | What it does | Best for | Skills | License | Path |
 |---:|---|---|---|---:|---|---|
@@ -141,6 +154,12 @@ Every collection below is readable immediately in `skills/`, with its supporting
 | 11 | **claude-mem** | Memory and context search | Long projects that must remember | 56 | Apache-2.0 | [`skills/11-claude-mem`](skills/11-claude-mem) |
 | 12 | **find-skills** | Skill discovery and installation | Filling a capability gap | 5 | MIT | [`skills/12-find-skills`](skills/12-find-skills) |
 | 13 | **Premium App Design** | Calm, premium app and UI design, merged and enhanced | Software design at a global-company standard | 1 | MIT | [`skills/13-premium-app-design`](skills/13-premium-app-design) |
+| 14 | **Reverse Engineering** | Authorized reverse engineering: binaries, APK/iOS, .NET, JS/WASM, firmware | Understanding software you own or may study; defensive malware analysis | 1 | Apache-2.0 | [`skills/14-reverse-engineering`](skills/14-reverse-engineering) |
+| 15 | **Cybersecurity Defense** | Defensive cybersecurity: malware analysis, threat hunting, incident response, mobile/network/cloud security | Protecting apps and systems; detection and response | 35 | MIT | [`skills/15-cybersecurity-defense`](skills/15-cybersecurity-defense) |
+| 16 | **Secure Development & Cryptography** | Secure development, cryptography selection, secrets, threat modeling, compliance, incident response | Building protected apps: encryption, auth, hardening, OWASP | 63 | MIT | [`skills/16-secure-development`](skills/16-secure-development) |
+| 17 | **Agent Power Pack** | AI engineering, data, documents, DevOps/SRE, backend, frontend, testing, productivity | Making any agent strong across research, data, docs, code and ops | 139 | MIT | [`skills/17-agent-power-pack`](skills/17-agent-power-pack) |
+| 18 | **Agent Workflow & Cryptography** | Agent workflow discipline: research, planning, careful execution, reviews, cryptography | Agents that research, verify and finish work properly | 76 | MIT | [`skills/18-agent-workflow`](skills/18-agent-workflow) |
+| 19 | **Official Document Skills** | Official document skills: docx, pdf, pptx, xlsx, webapp testing, MCP builder, skill creator | Professional documents, spreadsheets, decks, tested web apps | 18 | Apache-2.0 | [`skills/19-official-document-skills`](skills/19-official-document-skills) |
 
 ### Sources
 
@@ -159,6 +178,12 @@ Every collection below is readable immediately in `skills/`, with its supporting
 | 11 | claude-mem | https://github.com/thedotmack/claude-mem |
 | 12 | find-skills | https://github.com/vercel-labs/skills |
 | 13 | Premium App Design | Provided by the repository owner, merged and enhanced here; original preserved inside the skill |
+| 14 | Reverse Engineering | https://github.com/EncidXVII/claude-reverse-engineering-skill |
+| 15 | Cybersecurity Defense | https://github.com/masriyan/claude-code-cybersecurity-skill |
+| 16 | Secure Development & Cryptography | https://github.com/asknico/claude-skills |
+| 17 | Agent Power Pack | https://github.com/nimadorostkar/Claude-Skills-collection |
+| 18 | Agent Workflow & Cryptography | https://github.com/yuri-xyz/skills |
+| 19 | Official Document Skills | https://github.com/anthropics/skills |
 
 Exact pinned commits, vendored paths, and counts live in [`manifest.json`](manifest.json).
 
@@ -228,8 +253,8 @@ Sometimes an agent can only take one file. That file exists:
 
 | Property | Value |
 |---|---|
-| Unique skills included | 185 |
-| Order | Collection 1 through 13 |
+| Unique skills included | 517 |
+| Order | Collection 1 through 19 |
 | Editing | Verbatim full text, no summarizing, no truncation |
 | Attribution | Source repository, source path, pinned commit, and license per skill |
 | Duplicates | Identical upstream copies included once, with every duplicate path noted |
@@ -336,6 +361,43 @@ Skill discovery and installation. Reach for it when the collection has a gap and
 <img src="assets/skills/13-premium-app-design.svg" alt="Premium App Design — calm premium app design" width="100%">
 
 Calm premium app and UI design, merged and enhanced to a global-company standard. This is the first skill read for any software design task. Path: [`skills/13-premium-app-design`](skills/13-premium-app-design)
+
+### 14 · Reverse Engineering
+
+<img src="assets/skills/14-reverse-engineering.svg" alt="Reverse Engineering" width="100%">
+
+Authorized reverse engineering of binaries, Android APK/AAB, iOS apps, .NET and Java bytecode, JS/WASM bundles and firmware — for security research, CTFs, interoperability, debugging and defensive malware analysis. Path: [`skills/14-reverse-engineering`](skills/14-reverse-engineering)
+
+### 15 · Cybersecurity Defense
+
+<img src="assets/skills/15-cybersecurity-defense.svg" alt="Cybersecurity Defense" width="100%">
+
+Defensive cybersecurity suite: malware analysis, threat hunting, incident response, network, web, cloud and mobile security, blue-team defense, supply-chain and AI/LLM security. Offensive folders were excluded. Path: [`skills/15-cybersecurity-defense`](skills/15-cybersecurity-defense)
+
+### 16 · Secure Development & Cryptography
+
+<img src="assets/skills/16-secure-development.svg" alt="Secure Development & Cryptography" width="100%">
+
+App protection and encryption: cryptography selection, secrets management, authentication and session design, OWASP checks, infrastructure hardening, zero trust, threat modeling, compliance and incident response. Path: [`skills/16-secure-development`](skills/16-secure-development)
+
+### 17 · Agent Power Pack
+
+<img src="assets/skills/17-agent-power-pack.svg" alt="Agent Power Pack" width="100%">
+
+The general agent-power pack: AI engineering and RAG, data analysis, documents, DevOps and SRE, backend and frontend, browser testing, business research and productivity. Path: [`skills/17-agent-power-pack`](skills/17-agent-power-pack)
+
+### 18 · Agent Workflow & Cryptography
+
+<img src="assets/skills/18-agent-workflow.svg" alt="Agent Workflow & Cryptography" width="100%">
+
+Agent workflow discipline: deep research, planning, careful execution, critical review, root-cause analysis, formal verification — plus a dedicated cryptography skill and cryptography review. Path: [`skills/18-agent-workflow`](skills/18-agent-workflow)
+
+### 19 · Official Document Skills
+
+<img src="assets/skills/19-official-document-skills.svg" alt="Official Document Skills" width="100%">
+
+Official document skills: Word, PDF, PowerPoint and Excel creation and editing, webapp testing, MCP server building, skill creation and frontend design. Path: [`skills/19-official-document-skills`](skills/19-official-document-skills)
+
 
 ---
 
@@ -483,7 +545,7 @@ claude-skills-collection/
 ├── docs/
 │   └── AGENT-PROMPTS.md      Copy-paste prompts, Arabic and English
 ├── skills/
-│   ├── 00-all-in-one/        Master skill + full text of all 185 skills
+│   ├── 00-all-in-one/        Master skill + full text of all 517 skills
 │   ├── 01-impeccable/        Vendored, readable immediately
 │   ├── 02-unslop/
 │   ├── 03-hallmark/
@@ -496,8 +558,14 @@ claude-skills-collection/
 │   ├── 10-ponytail/
 │   ├── 11-claude-mem/
 │   ├── 12-find-skills/
-│   └── 13-premium-app-design/
-├── upstream/                 Complete original sources, pinned submodules (01–12)
+│   ├── 13-premium-app-design/
+│   ├── 14-reverse-engineering/
+│   ├── 15-cybersecurity-defense/
+│   ├── 16-secure-development/
+│   ├── 17-agent-power-pack/
+│   ├── 18-agent-workflow/
+│   └── 19-official-document-skills/
+├── upstream/                 Complete original sources, pinned submodules (01–19, except 15 vendored-only)
 └── scripts/
     ├── clone-all.sh
     └── update-all.sh
@@ -528,6 +596,10 @@ Real tasks rarely belong to one domain. These combinations are the intended merg
 | Long-running project | claude-mem + Superpowers | Memory across sessions with disciplined process |
 | Missing capability | find-skills + master skill | Discover, install, re-route, execute |
 | Arabic app, full RTL | Premium App Design + Impeccable | Arabic typography, mirrored layout, accessibility |
+| Secure app release | Premium App Design + Secure Development & Cryptography + Cybersecurity Defense + Security Audit | Calm design, encryption and hardening, mobile security, verified audit |
+| Reverse-engineering analysis | Reverse Engineering + Cybersecurity Defense | Authorized binary/app analysis with defensive malware context |
+| Research report with documents | Agent Workflow + Agent Power Pack + Official Document Skills | Deep research, data analysis, polished Word/PDF/deck output |
+| Production AI feature | Agent Power Pack (AI) + Secure Development | RAG/agents with secrets, auth and threat modeling done right |
 
 ---
 
@@ -578,8 +650,8 @@ Each collection keeps its own license. This repository is a curated aggregation 
 
 | License | Collections |
 |---|---|
-| MIT | Hallmark, UI UX Pro Max, Security Audit, Matt Pocock Skills, Superpowers, Ponytail, find-skills, Premium App Design |
-| Apache-2.0 | Impeccable, HyperFrames, claude-mem |
+| MIT | Hallmark, UI UX Pro Max, Security Audit, Matt Pocock Skills, Superpowers, Ponytail, find-skills, Premium App Design, Cybersecurity Defense, Secure Development & Cryptography, Agent Power Pack, Agent Workflow |
+| Apache-2.0 | Impeccable, HyperFrames, claude-mem, Reverse Engineering, Official Document Skills |
 | Apache-2.0 with MIT parts | Archify |
 | CC-BY-4.0 | Unslop |
 
@@ -613,7 +685,7 @@ Yes. Copy any single folder from `skills/` into your agent's skills directory, o
 <details>
 <summary><strong>Is the all-in-one file really complete?</strong></summary>
 
-Yes. It contains the verbatim full text of 185 unique skills, in collection order, each with source, path, pinned commit, and license. Identical upstream duplicates are included once with all duplicate paths noted.
+Yes. It contains the verbatim full text of 517 unique skills, in collection order, each with source, path, pinned commit, and license. Identical upstream duplicates are included once with all duplicate paths noted.
 
 </details>
 
@@ -627,7 +699,7 @@ Yes. Premium App Design treats Arabic typography, full RTL layout, mirrored navi
 <details>
 <summary><strong>How big is it?</strong></summary>
 
-About 4,016 readable files. A shallow clone gets the readable skills; `--recurse-submodules` additionally fetches the twelve complete original sources, which are much larger.
+About 4,975 readable files. A shallow clone gets the readable skills; `--recurse-submodules` additionally fetches the pinned complete original sources, which are much larger.
 
 </details>
 

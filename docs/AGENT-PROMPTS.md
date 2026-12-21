@@ -171,3 +171,65 @@ context before continuing, and record new decisions so they are not lost.
 
 My task: [write your task here]
 ```
+
+---
+
+## 7) App protection and encryption — حماية وتشفير برامج
+
+```text
+افتح السكيل الجامعة دي واقراها كاملة الأول:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+مهمتي حماية وتشفير برنامج. اتبع توجيه الحماية والتشفير، واقرأ سكيلات
+skills/16-secure-development و skills/15-cybersecurity-defense
+و skills/18-agent-workflow/skills/cryptography كاملة قبل التنفيذ:
+تشفير صحيح بمكتبات معتمدة، إدارة مفاتيح وأسرار، تصليب التطبيق
+وتشويش الكود، أمان موبايل OWASP، ونمذجة تهديدات. نفذ وتحقق واكتب
+تقرير باللي اتعمل والمخاطر المتبقية.
+
+البرنامج: [اكتب وصف البرنامج هنا]
+```
+
+```text
+Open this master skill and read it in full first:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+My task is app protection and encryption. Follow the protection and
+cryptography routing and read skills/16-secure-development,
+skills/15-cybersecurity-defense and
+skills/18-agent-workflow/skills/cryptography completely first: vetted
+cryptography, key and secret management, app hardening and obfuscation,
+OWASP mobile security, and threat modeling. Implement, verify, and
+report residual risk.
+
+My app: [describe your app here]
+```
+
+---
+
+## 8) Authorized reverse engineering — هندسة عكسية مصرح بها
+
+```text
+افتح السكيل الجامعة دي واقراها كاملة الأول:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+مهمتي هندسة عكسية مصرح بها لبرنامج أملكه أو مصرح لي بدراسته. اقرأ
+skills/14-reverse-engineering/skills/reverse-engineering/SKILL.md
+كاملة الأول، واشتغل على نسخة، ووثق كل نتيجة بدليل (عنوان أو offset
+أو طلب شبكة ملتقط). الهدف فهم وحماية وتوافق، مش تجاوز حماية.
+
+الملف أو التطبيق: [اكتب الوصف هنا]
+```
+
+```text
+Open this master skill and read it in full first:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+My task is authorized reverse engineering of software I own or may
+study. Read skills/14-reverse-engineering/skills/reverse-engineering/SKILL.md
+completely first, work on a copy, and back every claim with evidence
+(address, offset, or captured request). The goal is understanding,
+defense and interoperability — not bypassing protection.
+
+Artifact: [describe it here]
+```

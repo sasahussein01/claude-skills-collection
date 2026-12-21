@@ -34,3 +34,18 @@
 [submodule "upstream/12-find-skills"]
 	path = upstream/12-find-skills
 	url = https://github.com/vercel-labs/skills.git
+[submodule "upstream/14-reverse-engineering"]
+	path = upstream/14-reverse-engineering
+	url = https://github.com/EncidXVII/claude-reverse-engineering-skill.git
+[submodule "upstream/16-secure-development"]
+	path = upstream/16-secure-development
+	url = https://github.com/asknico/claude-skills.git
+[submodule "upstream/17-agent-power-pack"]
+	path = upstream/17-agent-power-pack
+	url = https://github.com/nimadorostkar/Claude-Skills-collection.git
+[submodule "upstream/18-agent-workflow"]
+	path = upstream/18-agent-workflow
+	url = https://github.com/yuri-xyz/skills.git
+[submodule "upstream/19-official-document-skills"]
+	path = upstream/19-official-document-skills
+	url = https://github.com/anthropics/skills.git

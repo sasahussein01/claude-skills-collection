@@ -16,4 +16,11 @@
 
 - **Premium App Design** — user-provided zip (`premium-app-design`), enhanced and merged in this repo as v2 in `skills/13-premium-app-design/`; the original skill text is preserved verbatim in `skills/13-premium-app-design/references/original-premium-app-design.md` — License: MIT (license file in `skills/13-premium-app-design/`)
 
+- **Reverse Engineering** — https://github.com/EncidXVII/claude-reverse-engineering-skill — pinned `c80130dcb4ddbeb9f663352ff86ad72dd2d29c2a` — License: Apache-2.0 (license file in `skills/14-reverse-engineering/` and in `upstream/14-reverse-engineering/`)
+- **Cybersecurity Defense** — https://github.com/masriyan/claude-code-cybersecurity-skill — pinned `47f4cbb03eb3fdd4142a4b9b67e77f90c6df985c02160c15b971297c978e44f1` — License: MIT (license file in `skills/15-cybersecurity-defense/`; vendored copy only, upstream uses a SHA-256 git repository that cannot be a submodule of this SHA-1 repository)
+- **Secure Development & Cryptography** — https://github.com/asknico/claude-skills — pinned `00bd9265f5a36aaaf3d50ef50efab477f50a3af3` — License: MIT (license file in `skills/16-secure-development/` and in `upstream/16-secure-development/`)
+- **Agent Power Pack** — https://github.com/nimadorostkar/Claude-Skills-collection — pinned `d71ba142880d2e597dfabfbbfc1ca9ab9d65c588` — License: MIT (license file in `skills/17-agent-power-pack/` and in `upstream/17-agent-power-pack/`)
+- **Agent Workflow & Cryptography** — https://github.com/yuri-xyz/skills — pinned `fc5e83124d3232f7511e7982d4a0b47518b94c9c` — License: MIT (license file in `skills/18-agent-workflow/` and in `upstream/18-agent-workflow/`)
+- **Official Document Skills** — https://github.com/anthropics/skills — pinned `c82f95bc9d46711013adb11f692bcd915f559ce0` — License: Apache-2.0 (license file in `skills/19-official-document-skills/` and in `upstream/19-official-document-skills/`)
+
 السكيل الجامعة (`SKILL.md` و `skills/00-all-in-one/`) وفهرس التجميع من إعداد صاحب الريبو، والنصوص المنقولة حرفيًا في `ALL-SKILLS-FULL-TEXT.md` منسوبة لمصادرها أعلاه وتحت تراخيصها.

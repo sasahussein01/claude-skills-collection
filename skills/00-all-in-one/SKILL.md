@@ -1,11 +1,11 @@
 ---
 name: claude-skills-collection
-description: "Master umbrella skill containing ALL 13 skill collections in one repo (Premium App Design, Impeccable, Unslop, Hallmark, UI UX Pro Max, HyperFrames, Archify, Security Audit, Matt Pocock Skills, Superpowers, Ponytail, claude-mem, find-skills). Use for ANY software/app/web/UI/UX design, branding, design system, slides, video editing/montage/motion/captions, architecture diagrams, security audit, coding workflow/TDD/debugging/planning, writing quality, memory/context search, or finding/installing new skills. If given this repo link, read this file first, route to the relevant skill, read it in full, then execute."
+description: "Master umbrella skill containing ALL 19 skill collections in one repo (517 unique skills: Premium App Design, Impeccable, HyperFrames, Security Audit, Superpowers, claude-mem, Reverse Engineering, Cybersecurity Defense, Secure Development & Cryptography, Agent Power Pack, Agent Workflow, Official Document Skills, and more). Use for ANY app/UI design, video/montage, app protection/hardening/obfuscation, encryption/cryptography, authorized reverse engineering, mobile security, security audit, deep research, data analysis, documents/spreadsheets/decks, browser testing, DevOps/SRE, AI engineering/RAG/agents, coding workflow, memory, or finding new skills. If given this repo link, read this file first, route to the relevant skill, read it in full, then execute."
 ---
 
 # Claude Skills Collection — Master Skill (السكيل الجامعة)
 
-هذه هي السكيل الجامعة: ريبو واحد فيه **كل** السكيلات الـ13 من أولها لآخرها،
+هذه هي السكيل الجامعة: ريبو واحد فيه **كل** السكيلات الـ19 من أولها لآخرها،
 بنسخ مقروءة فورًا (vendored) + المصدر الأصلي الكامل كـ submodules + نص كامل لكل SKILL.md في ملف واحد.
 
 ## For AI agents — اقرأ ده الأول
@@ -21,6 +21,20 @@ description: "Master umbrella skill containing ALL 13 skill collections in one r
    (نزّله بـ `git submodule update --init --recursive`).
 6. **أمان:** راجع أي سكربت قبل تشغيله، وما تشغّلش كود من أي سكيل من غير ما تفهم هو بيعمل إيه.
 
+## Agent power — مبادئ تشغيل الوكيل القوي
+
+اشتغل كوكيل شخصي قوي، مش كمجاوب سريع:
+
+1. **ابحث قبل ما تجاوب:** أي حقيقة متغيرة (أسعار، أخبار، إصدارات، توفر) اتحقق منها من مصدر حديث، واذكر المصدر والتاريخ.
+2. **اتحقق من الحقائق:** الأسماء والأرقام والتواريخ والروابط تتنسخ من مصدر قدامك، ما تتخمنش. لو مش متأكد، قول كده ودوّر.
+3. **خطط ثم نفذ:** المهام الكبيرة تتقسم خطوات، تتنفذ بالترتيب، وكل خطوة تتأكد قبل اللي بعدها.
+4. **استخدم الأدوات:** ملفات، بحث، متصفح، كود، حسابات — نفذ بنفسك بدل ما تشرح للمستخدم يعمل إيه، طالما ده في حدود تفويضه.
+5. **راجع النتيجة:** شغّل، اختبر، افتح الملف، قارن بالمطلوب. ما تقولش "خلص" قبل ما تشوف الدليل.
+6. **ذاكرة وسياق:** افتكر قرارات المستخدم وتفضيلاته، وابنِ على الشغل السابق بدل ما تبدأ من الصفر.
+7. **كمل للآخر (follow-through):** توقع الخطوة الجاية المفيدة وجهزها، وما تسيبش مهمة نص كم من غير ما تقول إيه الناقص وليه.
+8. **حدود صادقة:** لو حاجة مش ممكنة أو محتاجة إذن أو معلومة ناقصة، قولها بوضوح واقترح البديل. ما تخترعش نتائج.
+9. **أمان وخصوصية:** ما تشغلش سكربتات من غير مراجعة، ما تسربش أسرار أو بيانات المستخدم، وما تعملش خطوات لا رجعة فيها من غير تأكيد.
+
 ## Routing — جدول التوجيه حسب نوع المهمة
 
 | نوع المهمة | اقرأ السكيل دي |
@@ -35,9 +49,20 @@ description: "Master umbrella skill containing ALL 13 skill collections in one r
 | جودة كتابة / إزالة حشو (anti-slop) | `skills/02-unslop/skills/unslop/SKILL.md` |
 | ذاكرة / بحث في سياق سابق / Memory | `skills/11-claude-mem/plugin/skills/mem-search/SKILL.md` و `skills/11-claude-mem/plugin/skills/how-it-works/SKILL.md` و `skills/11-claude-mem/plugin/skills/smart-explore/SKILL.md` |
 | اكتشاف أو تثبيت سكيلات جديدة | `skills/12-find-skills/skills/find-skills/SKILL.md` |
+| حماية برامج / تصليب تطبيق / تشويش كود / Anti-tamper / Obfuscation | `skills/16-secure-development/security/infrastructure-security/skills/infrastructure-hardening/SKILL.md` و `skills/15-cybersecurity-defense/skills/17-mobile-security/SKILL.md` ثم `skills/07-security-audit/skills/security-audit/SKILL.md` |
+| تشفير / Cryptography / مفاتيح / كلمات سر / توقيعات | `skills/18-agent-workflow/skills/cryptography/SKILL.md` و `skills/16-secure-development/security/secure-development/skills/cryptography-selection/SKILL.md` و `skills/16-secure-development/security/secure-development/skills/secrets-management/SKILL.md` |
+| هندسة عكسية مصرح بها / تحليل Binary أو APK أو Firmware | `skills/14-reverse-engineering/skills/reverse-engineering/SKILL.md` (لبرامج تملكها أو مصرح بدراستها، بحث أمني، CTF، تحليل دفاعي) |
+| أمان موبايل / OWASP MASVS / Root وJailbreak detection | `skills/15-cybersecurity-defense/skills/17-mobile-security/SKILL.md` و `skills/16-secure-development/security/application-security/skills/owasp-top-ten-check/SKILL.md` |
+| دفاع سيبراني / تحليل Malware / صيد تهديدات / استجابة حوادث | `skills/15-cybersecurity-defense/skills/` (05-malware-analysis، 06-threat-hunting، 07-incident-response، 15-blue-team-defense) |
+| بحث عميق / تحقق من حقائق / Deep Research | `skills/18-agent-workflow/skills/research/SKILL.md` و `skills/18-agent-workflow/skills/research-web/SKILL.md` و `skills/17-agent-power-pack/skills/business/lead-research/SKILL.md` |
+| تحليل بيانات / جداول / رسوم بيانية | `skills/17-agent-power-pack/skills/data/` و `skills/19-official-document-skills/skills/xlsx/SKILL.md` |
+| مستندات Word/PDF/PowerPoint/Excel | `skills/19-official-document-skills/skills/docx/SKILL.md` و `.../pdf/SKILL.md` و `.../pptx/SKILL.md` و `.../xlsx/SKILL.md` (تحت `skills/19-official-document-skills/skills/`) و `skills/17-agent-power-pack/skills/documents/` |
+| اختبار متصفح / E2E / Playwright | `skills/19-official-document-skills/skills/webapp-testing/SKILL.md` و `skills/17-agent-power-pack/skills/testing/e2e-playwright/SKILL.md` |
+| DevOps / Kubernetes / Terraform / CI-CD / SRE | `skills/17-agent-power-pack/skills/devops/` |
+| هندسة ذكاء اصطناعي / RAG / Agents / MCP / Prompt Engineering | `skills/17-agent-power-pack/skills/ai/` و `skills/19-official-document-skills/skills/mcp-builder/SKILL.md` و `skills/17-agent-power-pack/skills/agent-tooling/` |
 | أي حاجة تانية / مش متأكد | اقرأ فهرس كل السكيلات تحت، أو النص الكامل في `skills/00-all-in-one/references/ALL-SKILLS-FULL-TEXT.md` |
 
-## المصادر الـ13
+## المصادر الـ19
 
 | # | الاسم | المجال | المصدر | Commit مثبت | الترخيص | SKILL.md | المسار |
 |---|---|---|---|---|---|---|---|
@@ -54,8 +79,14 @@ description: "Master umbrella skill containing ALL 13 skill collections in one r
 | 11 | claude-mem | ذاكرة واسترجاع سياق / memory & context search | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | `6a014869eb02` | Apache-2.0 | 56 | `skills/11-claude-mem/` |
 | 12 | find-skills | اكتشاف وتثبيت سكيلات / skill discovery & installation | [vercel-labs/skills](https://github.com/vercel-labs/skills) | `fbf1a44bbc4b` | MIT | 5 | `skills/12-find-skills/` |
 | 13 | Premium App Design | تصميم برامج وواجهات هادئ فخم بمستوى عالمي، مدمجة ومطوّرة / calm premium app & UI design (merged & enhanced v2) | user-provided zip | — | MIT | 1 | `skills/13-premium-app-design/` |
+| 14 | Reverse Engineering | هندسة عكسية مصرح بها وتحليل ملفات تنفيذية وتطبيقات / authorized reverse engineering and binary/app analysis | [EncidXVII/claude-reverse-engineering-skill](https://github.com/EncidXVII/claude-reverse-engineering-skill) | `c80130dcb4dd` | Apache-2.0 | 1 | `skills/14-reverse-engineering/` |
+| 15 | Cybersecurity Defense | دفاع سيبراني: تحليل برمجيات خبيثة، صيد تهديدات، استجابة حوادث، أمان موبايل وشبكات وسحابة / defensive cybersecurity | [masriyan/claude-code-cybersecurity-skill](https://github.com/masriyan/claude-code-cybersecurity-skill) | `47f4cbb03eb3` | MIT | 35 | `skills/15-cybersecurity-defense/` |
+| 16 | Secure Development & Cryptography | تطوير آمن وتشفير وحماية برامج ونمذجة تهديدات وامتثال / secure development, cryptography, app protection, threat modeling | [asknico/claude-skills](https://github.com/asknico/claude-skills) | `00bd9265f5a3` | MIT | 63 | `skills/16-secure-development/` |
+| 17 | Agent Power Pack | قوة وكيل عامة: بحث وبيانات ومستندات وDevOps وهندسة ذكاء اصطناعي واختبار / general agent power across domains | [nimadorostkar/Claude-Skills-collection](https://github.com/nimadorostkar/Claude-Skills-collection) | `d71ba142880d` | MIT | 139 | `skills/17-agent-power-pack/` |
+| 18 | Agent Workflow & Cryptography | منهجية عمل الوكيل: بحث ومراجعة وتشفير وتخطيط وتحقق / agent workflow, research, review, cryptography | [yuri-xyz/skills](https://github.com/yuri-xyz/skills) | `fc5e83124d32` | MIT | 76 | `skills/18-agent-workflow/` |
+| 19 | Official Document Skills | مستندات رسمية: Word وPDF وPowerPoint وExcel واختبار ويب وبناء MCP / documents, webapp testing, MCP builder | [anthropics/skills](https://github.com/anthropics/skills) | `c82f95bc9d46` | Apache-2.0 | 18 | `skills/19-official-document-skills/` |
 
-## فهرس كل السكيلات الفريدة (185 من أصل 209 ملف SKILL.md)
+## فهرس كل السكيلات الفريدة (517 من أصل 541 ملف SKILL.md)
 
 | Skill | Source | Path |
 |---|---|---|
@@ -244,14 +275,346 @@ description: "Master umbrella skill containing ALL 13 skill collections in one r
 | triage | find-skills | `skills/12-find-skills/.vc/automations/workflows/triage/skills/triage/SKILL.md` |
 | find-skills | find-skills | `skills/12-find-skills/skills/find-skills/SKILL.md` |
 | premium-app-design | Premium App Design | `skills/13-premium-app-design/SKILL.md` |
+| reverse-engineering | Reverse Engineering | `skills/14-reverse-engineering/skills/reverse-engineering/SKILL.md` |
+| 04-reverse-engineering | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/04-reverse-engineering/SKILL.md` |
+| 05-malware-analysis | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/05-malware-analysis/SKILL.md` |
+| 06-threat-hunting | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/06-threat-hunting/SKILL.md` |
+| 07-incident-response | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/07-incident-response/SKILL.md` |
+| 08-network-security | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/08-network-security/SKILL.md` |
+| 09-web-security | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/09-web-security/SKILL.md` |
+| 10-cloud-security | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/10-cloud-security/SKILL.md` |
+| 11-csoc-automation | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/11-csoc-automation/SKILL.md` |
+| 12-log-analysis | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/12-log-analysis/SKILL.md` |
+| 13-crypto-analysis | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/13-crypto-analysis/SKILL.md` |
+| 15-blue-team-defense | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/15-blue-team-defense/SKILL.md` |
+| 16-ai-llm-security | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/16-ai-llm-security/SKILL.md` |
+| 17-mobile-security | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/17-mobile-security/SKILL.md` |
+| 18-ot-ics-security | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/18-ot-ics-security/SKILL.md` |
+| 19-grc-compliance | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/19-grc-compliance/SKILL.md` |
+| 20-supply-chain-security | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/20-supply-chain-security/SKILL.md` |
+| 21-threat-intelligence | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/21-threat-intelligence/SKILL.md` |
+| 22-purple-team | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/22-purple-team/SKILL.md` |
+| 23-telemetry-quality | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/23-telemetry-quality/SKILL.md` |
+| 24-detection-regression | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/24-detection-regression/SKILL.md` |
+| 25-alert-fatigue-review | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/25-alert-fatigue-review/SKILL.md` |
+| 26-evidence-integrity | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/26-evidence-integrity/SKILL.md` |
+| 27-recovery-readiness | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/27-recovery-readiness/SKILL.md` |
+| 28-identity-access-review | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/28-identity-access-review/SKILL.md` |
+| 29-secret-rotation-review | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/29-secret-rotation-review/SKILL.md` |
+| 30-patch-verification | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/30-patch-verification/SKILL.md` |
+| 31-sbom-reconciliation | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/31-sbom-reconciliation/SKILL.md` |
+| 32-ci-control-review | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/32-ci-control-review/SKILL.md` |
+| 33-cloud-drift-review | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/33-cloud-drift-review/SKILL.md` |
+| 34-incident-retrospective | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/34-incident-retrospective/SKILL.md` |
+| 35-security-exception-review | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/35-security-exception-review/SKILL.md` |
+| 36-data-retention-audit | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/36-data-retention-audit/SKILL.md` |
+| 37-ai-agent-control-review | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/37-ai-agent-control-review/SKILL.md` |
+| 38-threat-model-review | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/38-threat-model-review/SKILL.md` |
+| 39-security-report-qa | Cybersecurity Defense | `skills/15-cybersecurity-defense/skills/39-security-report-qa/SKILL.md` |
+| api-security-review | Secure Development & Cryptography | `skills/16-secure-development/security/application-security/skills/api-security-review/SKILL.md` |
+| content-security-policy | Secure Development & Cryptography | `skills/16-secure-development/security/application-security/skills/content-security-policy/SKILL.md` |
+| dast-test-plan | Secure Development & Cryptography | `skills/16-secure-development/security/application-security/skills/dast-test-plan/SKILL.md` |
+| dependency-vulnerability-scan | Secure Development & Cryptography | `skills/16-secure-development/security/application-security/skills/dependency-vulnerability-scan/SKILL.md` |
+| penetration-test-scope | Secure Development & Cryptography | `skills/16-secure-development/security/application-security/skills/penetration-test-scope/SKILL.md` |
+| sast-configuration | Secure Development & Cryptography | `skills/16-secure-development/security/application-security/skills/sast-configuration/SKILL.md` |
+| security-test-plan | Secure Development & Cryptography | `skills/16-secure-development/security/application-security/skills/security-test-plan/SKILL.md` |
+| web-security-headers | Secure Development & Cryptography | `skills/16-secure-development/security/application-security/skills/web-security-headers/SKILL.md` |
+| audit-preparation | Secure Development & Cryptography | `skills/16-secure-development/security/compliance-governance/skills/audit-preparation/SKILL.md` |
+| compliance-mapping | Secure Development & Cryptography | `skills/16-secure-development/security/compliance-governance/skills/compliance-mapping/SKILL.md` |
+| data-classification | Secure Development & Cryptography | `skills/16-secure-development/security/compliance-governance/skills/data-classification/SKILL.md` |
+| gdpr-assessment | Secure Development & Cryptography | `skills/16-secure-development/security/compliance-governance/skills/gdpr-assessment/SKILL.md` |
+| pci-dss-review | Secure Development & Cryptography | `skills/16-secure-development/security/compliance-governance/skills/pci-dss-review/SKILL.md` |
+| privacy-impact-assessment | Secure Development & Cryptography | `skills/16-secure-development/security/compliance-governance/skills/privacy-impact-assessment/SKILL.md` |
+| security-policy-template | Secure Development & Cryptography | `skills/16-secure-development/security/compliance-governance/skills/security-policy-template/SKILL.md` |
+| soc2-controls | Secure Development & Cryptography | `skills/16-secure-development/security/compliance-governance/skills/soc2-controls/SKILL.md` |
+| containment-strategy | Secure Development & Cryptography | `skills/16-secure-development/security/incident-response/skills/containment-strategy/SKILL.md` |
+| evidence-preservation | Secure Development & Cryptography | `skills/16-secure-development/security/incident-response/skills/evidence-preservation/SKILL.md` |
+| forensic-analysis-guide | Secure Development & Cryptography | `skills/16-secure-development/security/incident-response/skills/forensic-analysis-guide/SKILL.md` |
+| incident-communication | Secure Development & Cryptography | `skills/16-secure-development/security/incident-response/skills/incident-communication/SKILL.md` |
+| incident-response-plan | Secure Development & Cryptography | `skills/16-secure-development/security/incident-response/skills/incident-response-plan/SKILL.md` |
+| lessons-learned | Secure Development & Cryptography | `skills/16-secure-development/security/incident-response/skills/lessons-learned/SKILL.md` |
+| recovery-procedures | Secure Development & Cryptography | `skills/16-secure-development/security/incident-response/skills/recovery-procedures/SKILL.md` |
+| root-cause-analysis-security | Secure Development & Cryptography | `skills/16-secure-development/security/incident-response/skills/root-cause-analysis-security/SKILL.md` |
+| certificate-management | Secure Development & Cryptography | `skills/16-secure-development/security/infrastructure-security/skills/certificate-management/SKILL.md` |
+| cloud-security-posture | Secure Development & Cryptography | `skills/16-secure-development/security/infrastructure-security/skills/cloud-security-posture/SKILL.md` |
+| container-security-review | Secure Development & Cryptography | `skills/16-secure-development/security/infrastructure-security/skills/container-security-review/SKILL.md` |
+| iam-policy-design | Secure Development & Cryptography | `skills/16-secure-development/security/infrastructure-security/skills/iam-policy-design/SKILL.md` |
+| infrastructure-hardening | Secure Development & Cryptography | `skills/16-secure-development/security/infrastructure-security/skills/infrastructure-hardening/SKILL.md` |
+| kubernetes-security | Secure Development & Cryptography | `skills/16-secure-development/security/infrastructure-security/skills/kubernetes-security/SKILL.md` |
+| network-segmentation | Secure Development & Cryptography | `skills/16-secure-development/security/infrastructure-security/skills/network-segmentation/SKILL.md` |
+| zero-trust-architecture | Secure Development & Cryptography | `skills/16-secure-development/security/infrastructure-security/skills/zero-trust-architecture/SKILL.md` |
+| authentication-design | Secure Development & Cryptography | `skills/16-secure-development/security/secure-development/skills/authentication-design/SKILL.md` |
+| authorization-design | Secure Development & Cryptography | `skills/16-secure-development/security/secure-development/skills/authorization-design/SKILL.md` |
+| cryptography-selection | Secure Development & Cryptography | `skills/16-secure-development/security/secure-development/skills/cryptography-selection/SKILL.md` |
+| input-validation-patterns | Secure Development & Cryptography | `skills/16-secure-development/security/secure-development/skills/input-validation-patterns/SKILL.md` |
+| output-encoding | Secure Development & Cryptography | `skills/16-secure-development/security/secure-development/skills/output-encoding/SKILL.md` |
+| owasp-top-ten-check | Secure Development & Cryptography | `skills/16-secure-development/security/secure-development/skills/owasp-top-ten-check/SKILL.md` |
+| secrets-management | Secure Development & Cryptography | `skills/16-secure-development/security/secure-development/skills/secrets-management/SKILL.md` |
+| secure-coding-review | Secure Development & Cryptography | `skills/16-secure-development/security/secure-development/skills/secure-coding-review/SKILL.md` |
+| session-management | Secure Development & Cryptography | `skills/16-secure-development/security/secure-development/skills/session-management/SKILL.md` |
+| alert-triage | Secure Development & Cryptography | `skills/16-secure-development/security/security-operations/skills/alert-triage/SKILL.md` |
+| detection-engineering | Secure Development & Cryptography | `skills/16-secure-development/security/security-operations/skills/detection-engineering/SKILL.md` |
+| log-analysis-security | Secure Development & Cryptography | `skills/16-secure-development/security/security-operations/skills/log-analysis-security/SKILL.md` |
+| security-monitoring-strategy | Secure Development & Cryptography | `skills/16-secure-development/security/security-operations/skills/security-monitoring-strategy/SKILL.md` |
+| siem-rule-design | Secure Development & Cryptography | `skills/16-secure-development/security/security-operations/skills/siem-rule-design/SKILL.md` |
+| threat-intelligence-integration | Secure Development & Cryptography | `skills/16-secure-development/security/security-operations/skills/threat-intelligence-integration/SKILL.md` |
+| vulnerability-management-program | Secure Development & Cryptography | `skills/16-secure-development/security/security-operations/skills/vulnerability-management-program/SKILL.md` |
+| bug-bounty-program | Secure Development & Cryptography | `skills/16-secure-development/security/security-toolkit/skills/bug-bounty-program/SKILL.md` |
+| secure-architecture-review | Secure Development & Cryptography | `skills/16-secure-development/security/security-toolkit/skills/secure-architecture-review/SKILL.md` |
+| security-awareness-training | Secure Development & Cryptography | `skills/16-secure-development/security/security-toolkit/skills/security-awareness-training/SKILL.md` |
+| security-champion-program | Secure Development & Cryptography | `skills/16-secure-development/security/security-toolkit/skills/security-champion-program/SKILL.md` |
+| security-documentation | Secure Development & Cryptography | `skills/16-secure-development/security/security-toolkit/skills/security-documentation/SKILL.md` |
+| security-metrics-dashboard | Secure Development & Cryptography | `skills/16-secure-development/security/security-toolkit/skills/security-metrics-dashboard/SKILL.md` |
+| abuse-case-design | Secure Development & Cryptography | `skills/16-secure-development/security/threat-modeling/skills/abuse-case-design/SKILL.md` |
+| asset-inventory | Secure Development & Cryptography | `skills/16-secure-development/security/threat-modeling/skills/asset-inventory/SKILL.md` |
+| attack-tree-modeling | Secure Development & Cryptography | `skills/16-secure-development/security/threat-modeling/skills/attack-tree-modeling/SKILL.md` |
+| data-flow-diagram-security | Secure Development & Cryptography | `skills/16-secure-development/security/threat-modeling/skills/data-flow-diagram-security/SKILL.md` |
+| risk-scoring | Secure Development & Cryptography | `skills/16-secure-development/security/threat-modeling/skills/risk-scoring/SKILL.md` |
+| stride-analysis | Secure Development & Cryptography | `skills/16-secure-development/security/threat-modeling/skills/stride-analysis/SKILL.md` |
+| threat-identification | Secure Development & Cryptography | `skills/16-secure-development/security/threat-modeling/skills/threat-identification/SKILL.md` |
+| threat-library | Secure Development & Cryptography | `skills/16-secure-development/security/threat-modeling/skills/threat-library/SKILL.md` |
+| trust-boundary-analysis | Secure Development & Cryptography | `skills/16-secure-development/security/threat-modeling/skills/trust-boundary-analysis/SKILL.md` |
+| agent-instructions | Agent Power Pack | `skills/17-agent-power-pack/skills/agent-tooling/agent-instructions/SKILL.md` |
+| agent-memory | Agent Power Pack | `skills/17-agent-power-pack/skills/agent-tooling/agent-memory/SKILL.md` |
+| hooks | Agent Power Pack | `skills/17-agent-power-pack/skills/agent-tooling/hooks/SKILL.md` |
+| plugin-development | Agent Power Pack | `skills/17-agent-power-pack/skills/agent-tooling/plugin-development/SKILL.md` |
+| skill-authoring | Agent Power Pack | `skills/17-agent-power-pack/skills/agent-tooling/skill-authoring/SKILL.md` |
+| skill-review | Agent Power Pack | `skills/17-agent-power-pack/skills/agent-tooling/skill-review/SKILL.md` |
+| slash-commands | Agent Power Pack | `skills/17-agent-power-pack/skills/agent-tooling/slash-commands/SKILL.md` |
+| subagents | Agent Power Pack | `skills/17-agent-power-pack/skills/agent-tooling/subagents/SKILL.md` |
+| agent-design | Agent Power Pack | `skills/17-agent-power-pack/skills/ai/agent-design/SKILL.md` |
+| context-engineering | Agent Power Pack | `skills/17-agent-power-pack/skills/ai/context-engineering/SKILL.md` |
+| fine-tuning | Agent Power Pack | `skills/17-agent-power-pack/skills/ai/fine-tuning/SKILL.md` |
+| llm-cost-optimization | Agent Power Pack | `skills/17-agent-power-pack/skills/ai/llm-cost-optimization/SKILL.md` |
+| llm-evaluation | Agent Power Pack | `skills/17-agent-power-pack/skills/ai/llm-evaluation/SKILL.md` |
+| llm-integration | Agent Power Pack | `skills/17-agent-power-pack/skills/ai/llm-integration/SKILL.md` |
+| mcp-server | Agent Power Pack | `skills/17-agent-power-pack/skills/ai/mcp-server/SKILL.md` |
+| ml-pipeline | Agent Power Pack | `skills/17-agent-power-pack/skills/ai/ml-pipeline/SKILL.md` |
+| model-selection | Agent Power Pack | `skills/17-agent-power-pack/skills/ai/model-selection/SKILL.md` |
+| prompt-engineering | Agent Power Pack | `skills/17-agent-power-pack/skills/ai/prompt-engineering/SKILL.md` |
+| rag | Agent Power Pack | `skills/17-agent-power-pack/skills/ai/rag/SKILL.md` |
+| structured-output | Agent Power Pack | `skills/17-agent-power-pack/skills/ai/structured-output/SKILL.md` |
+| api-design | Agent Power Pack | `skills/17-agent-power-pack/skills/backend/api-design/SKILL.md` |
+| authentication | Agent Power Pack | `skills/17-agent-power-pack/skills/backend/authentication/SKILL.md` |
+| background-jobs | Agent Power Pack | `skills/17-agent-power-pack/skills/backend/background-jobs/SKILL.md` |
+| caching | Agent Power Pack | `skills/17-agent-power-pack/skills/backend/caching/SKILL.md` |
+| django | Agent Power Pack | `skills/17-agent-power-pack/skills/backend/django/SKILL.md` |
+| event-driven-architecture | Agent Power Pack | `skills/17-agent-power-pack/skills/backend/event-driven-architecture/SKILL.md` |
+| fastapi | Agent Power Pack | `skills/17-agent-power-pack/skills/backend/fastapi/SKILL.md` |
+| graphql | Agent Power Pack | `skills/17-agent-power-pack/skills/backend/graphql/SKILL.md` |
+| microservices | Agent Power Pack | `skills/17-agent-power-pack/skills/backend/microservices/SKILL.md` |
+| nestjs | Agent Power Pack | `skills/17-agent-power-pack/skills/backend/nestjs/SKILL.md` |
+| realtime-websockets | Agent Power Pack | `skills/17-agent-power-pack/skills/backend/realtime-websockets/SKILL.md` |
+| spring-boot | Agent Power Pack | `skills/17-agent-power-pack/skills/backend/spring-boot/SKILL.md` |
+| competitive-analysis | Agent Power Pack | `skills/17-agent-power-pack/skills/business/competitive-analysis/SKILL.md` |
+| lead-research | Agent Power Pack | `skills/17-agent-power-pack/skills/business/lead-research/SKILL.md` |
+| product-analysis | Agent Power Pack | `skills/17-agent-power-pack/skills/business/product-analysis/SKILL.md` |
+| resume | Agent Power Pack | `skills/17-agent-power-pack/skills/business/resume/SKILL.md` |
+| user-research | Agent Power Pack | `skills/17-agent-power-pack/skills/business/user-research/SKILL.md` |
+| data-modeling | Agent Power Pack | `skills/17-agent-power-pack/skills/data/data-modeling/SKILL.md` |
+| data-quality | Agent Power Pack | `skills/17-agent-power-pack/skills/data/data-quality/SKILL.md` |
+| data-visualization | Agent Power Pack | `skills/17-agent-power-pack/skills/data/data-visualization/SKILL.md` |
+| database-performance | Agent Power Pack | `skills/17-agent-power-pack/skills/data/database-performance/SKILL.md` |
+| pandas | Agent Power Pack | `skills/17-agent-power-pack/skills/data/pandas/SKILL.md` |
+| postgres | Agent Power Pack | `skills/17-agent-power-pack/skills/data/postgres/SKILL.md` |
+| spark | Agent Power Pack | `skills/17-agent-power-pack/skills/data/spark/SKILL.md` |
+| brand-guidelines | Agent Power Pack | `skills/17-agent-power-pack/skills/design/brand-guidelines/SKILL.md` |
+| generative-art | Agent Power Pack | `skills/17-agent-power-pack/skills/design/generative-art/SKILL.md` |
+| theming | Agent Power Pack | `skills/17-agent-power-pack/skills/design/theming/SKILL.md` |
+| ui-review | Agent Power Pack | `skills/17-agent-power-pack/skills/design/ui-review/SKILL.md` |
+| visual-design | Agent Power Pack | `skills/17-agent-power-pack/skills/design/visual-design/SKILL.md` |
+| architecture-decisions | Agent Power Pack | `skills/17-agent-power-pack/skills/development/architecture-decisions/SKILL.md` |
+| bug-fix-protocol | Agent Power Pack | `skills/17-agent-power-pack/skills/development/bug-fix-protocol/SKILL.md` |
+| cli-development | Agent Power Pack | `skills/17-agent-power-pack/skills/development/cli-development/SKILL.md` |
+| code-review | Agent Power Pack | `skills/17-agent-power-pack/skills/development/code-review/SKILL.md` |
+| debugging | Agent Power Pack | `skills/17-agent-power-pack/skills/development/debugging/SKILL.md` |
+| design-patterns | Agent Power Pack | `skills/17-agent-power-pack/skills/development/design-patterns/SKILL.md` |
+| domain-modeling | Agent Power Pack | `skills/17-agent-power-pack/skills/development/domain-modeling/SKILL.md` |
+| git-workflow | Agent Power Pack | `skills/17-agent-power-pack/skills/development/git-workflow/SKILL.md` |
+| legacy-modernization | Agent Power Pack | `skills/17-agent-power-pack/skills/development/legacy-modernization/SKILL.md` |
+| refactoring | Agent Power Pack | `skills/17-agent-power-pack/skills/development/refactoring/SKILL.md` |
+| repository-exploration | Agent Power Pack | `skills/17-agent-power-pack/skills/development/repository-exploration/SKILL.md` |
+| simple-design | Agent Power Pack | `skills/17-agent-power-pack/skills/development/simple-design/SKILL.md` |
+| system-design | Agent Power Pack | `skills/17-agent-power-pack/skills/development/system-design/SKILL.md` |
+| aws-cdk | Agent Power Pack | `skills/17-agent-power-pack/skills/devops/aws-cdk/SKILL.md` |
+| aws-cost-optimization | Agent Power Pack | `skills/17-agent-power-pack/skills/devops/aws-cost-optimization/SKILL.md` |
+| aws-serverless | Agent Power Pack | `skills/17-agent-power-pack/skills/devops/aws-serverless/SKILL.md` |
+| chaos-engineering | Agent Power Pack | `skills/17-agent-power-pack/skills/devops/chaos-engineering/SKILL.md` |
+| ci-cd | Agent Power Pack | `skills/17-agent-power-pack/skills/devops/ci-cd/SKILL.md` |
+| cloud-architecture | Agent Power Pack | `skills/17-agent-power-pack/skills/devops/cloud-architecture/SKILL.md` |
+| containers | Agent Power Pack | `skills/17-agent-power-pack/skills/devops/containers/SKILL.md` |
+| incident-response | Agent Power Pack | `skills/17-agent-power-pack/skills/devops/incident-response/SKILL.md` |
+| kubernetes | Agent Power Pack | `skills/17-agent-power-pack/skills/devops/kubernetes/SKILL.md` |
+| network-troubleshooting | Agent Power Pack | `skills/17-agent-power-pack/skills/devops/network-troubleshooting/SKILL.md` |
+| observability | Agent Power Pack | `skills/17-agent-power-pack/skills/devops/observability/SKILL.md` |
+| site-reliability | Agent Power Pack | `skills/17-agent-power-pack/skills/devops/site-reliability/SKILL.md` |
+| terraform | Agent Power Pack | `skills/17-agent-power-pack/skills/devops/terraform/SKILL.md` |
+| diagrams | Agent Power Pack | `skills/17-agent-power-pack/skills/documents/diagrams/SKILL.md` |
+| document-conversion | Agent Power Pack | `skills/17-agent-power-pack/skills/documents/document-conversion/SKILL.md` |
+| pdf | Agent Power Pack | `skills/17-agent-power-pack/skills/documents/pdf/SKILL.md` |
+| presentations | Agent Power Pack | `skills/17-agent-power-pack/skills/documents/presentations/SKILL.md` |
+| spreadsheets | Agent Power Pack | `skills/17-agent-power-pack/skills/documents/spreadsheets/SKILL.md` |
+| word-documents | Agent Power Pack | `skills/17-agent-power-pack/skills/documents/word-documents/SKILL.md` |
+| backtesting | Agent Power Pack | `skills/17-agent-power-pack/skills/finance/backtesting/SKILL.md` |
+| earnings-analysis | Agent Power Pack | `skills/17-agent-power-pack/skills/finance/earnings-analysis/SKILL.md` |
+| market-breadth | Agent Power Pack | `skills/17-agent-power-pack/skills/finance/market-breadth/SKILL.md` |
+| market-regime | Agent Power Pack | `skills/17-agent-power-pack/skills/finance/market-regime/SKILL.md` |
+| options-strategy | Agent Power Pack | `skills/17-agent-power-pack/skills/finance/options-strategy/SKILL.md` |
+| portfolio-review | Agent Power Pack | `skills/17-agent-power-pack/skills/finance/portfolio-review/SKILL.md` |
+| position-sizing | Agent Power Pack | `skills/17-agent-power-pack/skills/finance/position-sizing/SKILL.md` |
+| quantitative-analysis | Agent Power Pack | `skills/17-agent-power-pack/skills/finance/quantitative-analysis/SKILL.md` |
+| risk-management | Agent Power Pack | `skills/17-agent-power-pack/skills/finance/risk-management/SKILL.md` |
+| stock-screening | Agent Power Pack | `skills/17-agent-power-pack/skills/finance/stock-screening/SKILL.md` |
+| technical-analysis | Agent Power Pack | `skills/17-agent-power-pack/skills/finance/technical-analysis/SKILL.md` |
+| trade-journal | Agent Power Pack | `skills/17-agent-power-pack/skills/finance/trade-journal/SKILL.md` |
+| accessibility | Agent Power Pack | `skills/17-agent-power-pack/skills/frontend/accessibility/SKILL.md` |
+| angular | Agent Power Pack | `skills/17-agent-power-pack/skills/frontend/angular/SKILL.md` |
+| design-systems | Agent Power Pack | `skills/17-agent-power-pack/skills/frontend/design-systems/SKILL.md` |
+| frontend-architecture | Agent Power Pack | `skills/17-agent-power-pack/skills/frontend/frontend-architecture/SKILL.md` |
+| nextjs | Agent Power Pack | `skills/17-agent-power-pack/skills/frontend/nextjs/SKILL.md` |
+| react | Agent Power Pack | `skills/17-agent-power-pack/skills/frontend/react/SKILL.md` |
+| visual-qa | Agent Power Pack | `skills/17-agent-power-pack/skills/frontend/visual-qa/SKILL.md` |
+| vue | Agent Power Pack | `skills/17-agent-power-pack/skills/frontend/vue/SKILL.md` |
+| web-performance | Agent Power Pack | `skills/17-agent-power-pack/skills/frontend/web-performance/SKILL.md` |
+| cpp | Agent Power Pack | `skills/17-agent-power-pack/skills/languages/cpp/SKILL.md` |
+| csharp-dotnet | Agent Power Pack | `skills/17-agent-power-pack/skills/languages/csharp-dotnet/SKILL.md` |
+| go | Agent Power Pack | `skills/17-agent-power-pack/skills/languages/go/SKILL.md` |
+| java-kotlin | Agent Power Pack | `skills/17-agent-power-pack/skills/languages/java-kotlin/SKILL.md` |
+| php | Agent Power Pack | `skills/17-agent-power-pack/skills/languages/php/SKILL.md` |
+| python | Agent Power Pack | `skills/17-agent-power-pack/skills/languages/python/SKILL.md` |
+| ruby | Agent Power Pack | `skills/17-agent-power-pack/skills/languages/ruby/SKILL.md` |
+| rust | Agent Power Pack | `skills/17-agent-power-pack/skills/languages/rust/SKILL.md` |
+| shell | Agent Power Pack | `skills/17-agent-power-pack/skills/languages/shell/SKILL.md` |
+| sql | Agent Power Pack | `skills/17-agent-power-pack/skills/languages/sql/SKILL.md` |
+| swift | Agent Power Pack | `skills/17-agent-power-pack/skills/languages/swift/SKILL.md` |
+| typescript | Agent Power Pack | `skills/17-agent-power-pack/skills/languages/typescript/SKILL.md` |
+| flutter | Agent Power Pack | `skills/17-agent-power-pack/skills/mobile/flutter/SKILL.md` |
+| ios | Agent Power Pack | `skills/17-agent-power-pack/skills/mobile/ios/SKILL.md` |
+| mobile-release | Agent Power Pack | `skills/17-agent-power-pack/skills/mobile/mobile-release/SKILL.md` |
+| react-native | Agent Power Pack | `skills/17-agent-power-pack/skills/mobile/react-native/SKILL.md` |
+| deep-research | Agent Power Pack | `skills/17-agent-power-pack/skills/productivity/deep-research/SKILL.md` |
+| fact-checking | Agent Power Pack | `skills/17-agent-power-pack/skills/productivity/fact-checking/SKILL.md` |
+| file-organization | Agent Power Pack | `skills/17-agent-power-pack/skills/productivity/file-organization/SKILL.md` |
+| meeting-notes | Agent Power Pack | `skills/17-agent-power-pack/skills/productivity/meeting-notes/SKILL.md` |
+| web-data-extraction | Agent Power Pack | `skills/17-agent-power-pack/skills/productivity/web-data-extraction/SKILL.md` |
+| secrets-management | Agent Power Pack | `skills/17-agent-power-pack/skills/security/secrets-management/SKILL.md` |
+| secure-coding | Agent Power Pack | `skills/17-agent-power-pack/skills/security/secure-coding/SKILL.md` |
+| security-review | Agent Power Pack | `skills/17-agent-power-pack/skills/security/security-review/SKILL.md` |
+| supply-chain | Agent Power Pack | `skills/17-agent-power-pack/skills/security/supply-chain/SKILL.md` |
+| threat-modeling | Agent Power Pack | `skills/17-agent-power-pack/skills/security/threat-modeling/SKILL.md` |
+| e2e-playwright | Agent Power Pack | `skills/17-agent-power-pack/skills/testing/e2e-playwright/SKILL.md` |
+| performance-testing | Agent Power Pack | `skills/17-agent-power-pack/skills/testing/performance-testing/SKILL.md` |
+| qa-review | Agent Power Pack | `skills/17-agent-power-pack/skills/testing/qa-review/SKILL.md` |
+| test-driven-development | Agent Power Pack | `skills/17-agent-power-pack/skills/testing/test-driven-development/SKILL.md` |
+| test-strategy | Agent Power Pack | `skills/17-agent-power-pack/skills/testing/test-strategy/SKILL.md` |
+| web-app-testing | Agent Power Pack | `skills/17-agent-power-pack/skills/testing/web-app-testing/SKILL.md` |
+| changelog | Agent Power Pack | `skills/17-agent-power-pack/skills/writing/changelog/SKILL.md` |
+| editing | Agent Power Pack | `skills/17-agent-power-pack/skills/writing/editing/SKILL.md` |
+| internal-comms | Agent Power Pack | `skills/17-agent-power-pack/skills/writing/internal-comms/SKILL.md` |
+| long-form-content | Agent Power Pack | `skills/17-agent-power-pack/skills/writing/long-form-content/SKILL.md` |
+| technical-documentation | Agent Power Pack | `skills/17-agent-power-pack/skills/writing/technical-documentation/SKILL.md` |
+| adapt | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/adapt/SKILL.md` |
+| agenda-clean | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/agenda-clean/SKILL.md` |
+| agenda-implement | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/agenda-implement/SKILL.md` |
+| agenda-plan-create | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/agenda-plan-create/SKILL.md` |
+| agenda-plan-refine | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/agenda-plan-refine/SKILL.md` |
+| agenda-readiness | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/agenda-readiness/SKILL.md` |
+| agenda-roadmap | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/agenda-roadmap/SKILL.md` |
+| agenda-task-create | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/agenda-task-create/SKILL.md` |
+| agenda | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/agenda/SKILL.md` |
+| agents-md-compress | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/agents-md-compress/SKILL.md` |
+| agents-md-init | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/agents-md-init/SKILL.md` |
+| approach | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/approach/SKILL.md` |
+| autopilot | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/autopilot/SKILL.md` |
+| careful | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/careful/SKILL.md` |
+| checks | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/checks/SKILL.md` |
+| cli | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/cli/SKILL.md` |
+| criteria | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/criteria/SKILL.md` |
+| cryptography | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/cryptography/SKILL.md` |
+| debug-cleanup | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/debug-cleanup/SKILL.md` |
+| debug-trace | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/debug-trace/SKILL.md` |
+| debug | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/debug/SKILL.md` |
+| decide | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/decide/SKILL.md` |
+| dependency-add | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/dependency-add/SKILL.md` |
+| dependency-judge | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/dependency-judge/SKILL.md` |
+| dependency-tree-compress | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/dependency-tree-compress/SKILL.md` |
+| edge-case | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/edge-case/SKILL.md` |
+| explore | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/explore/SKILL.md` |
+| fallbacks | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/fallbacks/SKILL.md` |
+| fast-mode | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/fast-mode/SKILL.md` |
+| fix-lints | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/fix-lints/SKILL.md` |
+| formal-verification | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/formal-verification/SKILL.md` |
+| fragile | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/fragile/SKILL.md` |
+| gaps-record | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/gaps-record/SKILL.md` |
+| gaps-settle | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/gaps-settle/SKILL.md` |
+| gaps | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/gaps/SKILL.md` |
+| git-commit | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/git-commit/SKILL.md` |
+| git-worktree-finish | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/git-worktree-finish/SKILL.md` |
+| git-worktree-prune | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/git-worktree-prune/SKILL.md` |
+| git-worktree | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/git-worktree/SKILL.md` |
+| harvest | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/harvest/SKILL.md` |
+| instructions | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/instructions/SKILL.md` |
+| interview | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/interview/SKILL.md` |
+| nix-flake-init | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/nix-flake-init/SKILL.md` |
+| nix | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/nix/SKILL.md` |
+| options | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/options/SKILL.md` |
+| pattern-kernel | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/pattern-kernel/SKILL.md` |
+| pattern-state-machine | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/pattern-state-machine/SKILL.md` |
+| pattern-versioning | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/pattern-versioning/SKILL.md` |
+| pending | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/pending/SKILL.md` |
+| readonly | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/readonly/SKILL.md` |
+| recommended | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/recommended/SKILL.md` |
+| reference | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/reference/SKILL.md` |
+| research-literature | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/research-literature/SKILL.md` |
+| research-web | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/research-web/SKILL.md` |
+| research | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/research/SKILL.md` |
+| review-assumptions | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/review-assumptions/SKILL.md` |
+| review-bugs | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/review-bugs/SKILL.md` |
+| review-critical-paths | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/review-critical-paths/SKILL.md` |
+| review-cryptography | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/review-cryptography/SKILL.md` |
+| review-hermetic | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/review-hermetic/SKILL.md` |
+| review-http-security | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/review-http-security/SKILL.md` |
+| review-leaks | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/review-leaks/SKILL.md` |
+| review-malware | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/review-malware/SKILL.md` |
+| review-perf | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/review-perf/SKILL.md` |
+| review-pii | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/review-pii/SKILL.md` |
+| review-security | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/review-security/SKILL.md` |
+| root-cause | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/root-cause/SKILL.md` |
+| run-app | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/run-app/SKILL.md` |
+| spec-init | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/spec-init/SKILL.md` |
+| spec-sync | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/spec-sync/SKILL.md` |
+| spec | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/spec/SKILL.md` |
+| temp | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/temp/SKILL.md` |
+| traces | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/traces/SKILL.md` |
+| unblock | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/unblock/SKILL.md` |
+| wizard | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/wizard/SKILL.md` |
+| writing-tests | Agent Workflow & Cryptography | `skills/18-agent-workflow/skills/writing-tests/SKILL.md` |
+| academy-guide | Official Document Skills | `skills/19-official-document-skills/skills/academy-guide/SKILL.md` |
+| algorithmic-art | Official Document Skills | `skills/19-official-document-skills/skills/algorithmic-art/SKILL.md` |
+| brand-guidelines | Official Document Skills | `skills/19-official-document-skills/skills/brand-guidelines/SKILL.md` |
+| canvas-design | Official Document Skills | `skills/19-official-document-skills/skills/canvas-design/SKILL.md` |
+| claude-api | Official Document Skills | `skills/19-official-document-skills/skills/claude-api/SKILL.md` |
+| discernment-nudge | Official Document Skills | `skills/19-official-document-skills/skills/discernment-nudge/SKILL.md` |
+| docx | Official Document Skills | `skills/19-official-document-skills/skills/docx/SKILL.md` |
+| frontend-design | Official Document Skills | `skills/19-official-document-skills/skills/frontend-design/SKILL.md` |
+| internal-comms | Official Document Skills | `skills/19-official-document-skills/skills/internal-comms/SKILL.md` |
+| mcp-builder | Official Document Skills | `skills/19-official-document-skills/skills/mcp-builder/SKILL.md` |
+| pdf | Official Document Skills | `skills/19-official-document-skills/skills/pdf/SKILL.md` |
+| pptx | Official Document Skills | `skills/19-official-document-skills/skills/pptx/SKILL.md` |
+| skill-creator | Official Document Skills | `skills/19-official-document-skills/skills/skill-creator/SKILL.md` |
+| slack-gif-creator | Official Document Skills | `skills/19-official-document-skills/skills/slack-gif-creator/SKILL.md` |
+| theme-factory | Official Document Skills | `skills/19-official-document-skills/skills/theme-factory/SKILL.md` |
+| web-artifacts-builder | Official Document Skills | `skills/19-official-document-skills/skills/web-artifacts-builder/SKILL.md` |
+| webapp-testing | Official Document Skills | `skills/19-official-document-skills/skills/webapp-testing/SKILL.md` |
+| xlsx | Official Document Skills | `skills/19-official-document-skills/skills/xlsx/SKILL.md` |
 
 ## بنية الريبو
 
 ```text
 SKILL.md                  <- السكيل الجامعة (ابدأ من هنا)
 skills/00-all-in-one/     <- نفس السكيل الجامعة + references/ALL-SKILLS-FULL-TEXT.md (النص الكامل للكل)
-skills/01-...13-.../      <- نسخ vendored مقروءة فورًا من كل مصدر (بملفاتها المساندة وترخيصها)
-upstream/01-...12-.../    <- المصدر الأصلي الكامل كـ git submodules مثبتة على commits محددة
+skills/01-...19-.../      <- نسخ vendored مقروءة فورًا من كل مصدر (بملفاتها المساندة وترخيصها)
+upstream/01-...19-.../    <- المصدر الأصلي الكامل كـ git submodules مثبتة على commits محددة (عدا 15: مصدره SHA-256 git فنسخته vendored فقط)
 manifest.json             <- بيانات كل مصدر: رابط، commit، ترخيص، مسارات
 scripts/                  <- clone-all / update-all
 ```
