@@ -1,0 +1,36 @@
+[submodule "upstream/01-impeccable"]
+	path = upstream/01-impeccable
+	url = https://github.com/pbakaus/impeccable.git
+[submodule "upstream/02-unslop"]
+	path = upstream/02-unslop
+	url = https://github.com/heydamir/unslop.git
+[submodule "upstream/03-hallmark"]
+	path = upstream/03-hallmark
+	url = https://github.com/Nutlope/hallmark.git
+[submodule "upstream/04-ui-ux-pro-max"]
+	path = upstream/04-ui-ux-pro-max
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+[submodule "upstream/05-hyperframes"]
+	path = upstream/05-hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+[submodule "upstream/06-archify"]
+	path = upstream/06-archify
+	url = https://github.com/tt-a1i/archify.git
+[submodule "upstream/07-security-audit"]
+	path = upstream/07-security-audit
+	url = https://github.com/cloudflare/security-audit-skill.git
+[submodule "upstream/08-matt-pocock-skills"]
+	path = upstream/08-matt-pocock-skills
+	url = https://github.com/mattpocock/skills.git
+[submodule "upstream/09-superpowers"]
+	path = upstream/09-superpowers
+	url = https://github.com/obra/superpowers.git
+[submodule "upstream/10-ponytail"]
+	path = upstream/10-ponytail
+	url = https://github.com/DietrichGebert/ponytail.git
+[submodule "upstream/11-claude-mem"]
+	path = upstream/11-claude-mem
+	url = https://github.com/thedotmack/claude-mem.git
+[submodule "upstream/12-find-skills"]
+	path = upstream/12-find-skills
+	url = https://github.com/vercel-labs/skills.git
