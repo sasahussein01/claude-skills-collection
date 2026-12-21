@@ -83,10 +83,10 @@ Skill collections are scattered. An agent given a list of links has to guess whi
 
 | Measure | Count |
 |---|---:|
-| Skill collections | 19 |
+| Skill collections | 20 |
 | Unique skills, full text | 601 |
 | Total `SKILL.md` files found upstream | 626 |
-| Readable files in this repository | 4,975 |
+| Readable files in this repository | 6,433 |
 | Pinned upstream sources | 17 |
 | Master routing skill | 1 |
 | All-in-one combined skill | 1 |
@@ -113,7 +113,7 @@ The master skill at the repository root is the front door. It does four things:
 | App, software, or UI design | [`skills/13-premium-app-design/SKILL.md`](skills/13-premium-app-design/SKILL.md) | Impeccable, UI UX Pro Max, Hallmark, Archify |
 | Landing page or editorial design | Premium App Design, then Hallmark | Impeccable, Unslop |
 | Design system, brand, slides, banners | UI UX Pro Max | Premium App Design, Impeccable |
-| Video, montage, motion, captions | HyperFrames | Premium App Design for visual language |
+| Video, montage, motion, captions | Maven Video Skills (Roblox, What If, 2.5D cartoon, animation, reels) + HyperFrames | Premium App Design for visual language |
 | Architecture and diagrams | Archify | Superpowers for planning |
 | Security review | Security Audit | Superpowers for fixes and verification |
 | App protection, hardening, obfuscation | Secure Development & Cryptography | Cybersecurity Defense (mobile security), Security Audit |
@@ -710,7 +710,7 @@ Yes. Premium App Design treats Arabic typography, full RTL layout, mirrored navi
 <details>
 <summary><strong>How big is it?</strong></summary>
 
-About 4,975 readable files. A shallow clone gets the readable skills; `--recurse-submodules` additionally fetches the pinned complete original sources, which are much larger.
+About 6,433 readable files. A shallow clone gets the readable skills; `--recurse-submodules` additionally fetches the pinned complete original sources, which are much larger.
 
 </details>
 
