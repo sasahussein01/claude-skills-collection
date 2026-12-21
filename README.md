@@ -8,11 +8,11 @@
 
 ---
 
-ريبو واحد جامع **12 مجموعة سكيلات** لـ Muse / AI agents من أولها لآخرها:
-تصميم برامج وواجهات، هوية بصرية، فيديو ومونتاج، معمارية، أمن، منهجية تطوير، ذاكرة، واكتشاف سكيلات.
+ريبو واحد جامع **13 مجموعة سكيلات** لـ Muse / AI agents من أولها لآخرها:
+تصميم برامج وواجهات هادئ وفخم بمستوى عالمي (Premium App Design المدمجة والمطوّرة)، هوية بصرية، فيديو ومونتاج، معمارية، أمن، منهجية تطوير، ذاكرة، واكتشاف سكيلات.
 
-- **مقروء فورًا:** نسخ vendored من كل فولدرات السكيلات في `skills/01-…` لحد `skills/12-…` بملفاتها المساندة.
-- **كامل الأصل:** المصدر الأصلي لكل ريبو كـ git submodule مثبت على commit محدد في `upstream/…`.
+- **مقروء فورًا:** نسخ vendored من كل فولدرات السكيلات في `skills/01-…` لحد `skills/13-…` بملفاتها المساندة.
+- **كامل الأصل:** المصدر الأصلي لكل ريبو من الـ12 الأوائل كـ git submodule مثبت على commit محدد في `upstream/…` (الـ13 Premium App Design من ملف قدمه صاحب الريبو، والأصل محفوظ حرفيًا جواها).
 - **سكيل جامعة واحدة:** `SKILL.md` في الجذر + `skills/00-all-in-one/` بالنص الكامل للكل.
 
 ## التنزيل الكامل
@@ -37,7 +37,7 @@ git submodule update --init --recursive
 > ملحوظة: النسخ الـ vendored في `skills/` مثبتة على الـ commits المذكورة في الجدول؛
 > التحديث بيحرّك الـ submodules بس. راجع أي تغيير قبل اعتماده.
 
-## المصادر الـ12
+## المصادر الـ13
 
 | # | الاسم | المجال | المصدر | Commit مثبت | الترخيص | SKILL.md | المسار |
 |---|---|---|---|---|---|---|---|
@@ -53,8 +53,9 @@ git submodule update --init --recursive
 | 10 | Ponytail | بساطة وتقليل التعقيد / simplicity, anti-overengineering | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `c01848810e99` | MIT | 14 | `skills/10-ponytail/` |
 | 11 | claude-mem | ذاكرة واسترجاع سياق / memory & context search | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | `6a014869eb02` | Apache-2.0 | 56 | `skills/11-claude-mem/` |
 | 12 | find-skills | اكتشاف وتثبيت سكيلات / skill discovery & installation | [vercel-labs/skills](https://github.com/vercel-labs/skills) | `fbf1a44bbc4b` | MIT | 5 | `skills/12-find-skills/` |
+| 13 | Premium App Design | تصميم برامج وواجهات هادئ فخم بمستوى عالمي، مدمجة ومطوّرة / calm premium app & UI design (merged & enhanced v2) | user-provided zip | — | MIT | 1 | `skills/13-premium-app-design/` |
 
-إجمالي ملفات `SKILL.md` في المصادر: **208** (184 نصًا فريدًا بعد حذف المكرر المتطابق).
+إجمالي ملفات `SKILL.md` في المصادر: **209** (185 نصًا فريدًا بعد حذف المكرر المتطابق).
 
 ## البنية
 
@@ -65,7 +66,7 @@ manifest.json             بيانات المصادر والمسارات وال�
 NOTICE.md                 إسناد وتراخيص المصادر
 PUSH-INSTRUCTIONS.md      تعليمات الرفع/النسخة الاحتياطية
 skills/00-all-in-one/     السكيل الجامعة + النص الكامل لكل السكيلات
-skills/01-...12-.../      نسخ vendored مقروءة فورًا
+skills/01-...13-.../      نسخ vendored مقروءة فورًا
 upstream/01-...12-.../    المصدر الأصلي الكامل (submodules)
 scripts/                  clone-all.sh / update-all.sh
 ```

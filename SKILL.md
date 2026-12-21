@@ -1,11 +1,11 @@
 ---
 name: claude-skills-collection
-description: "Master umbrella skill containing ALL 12 skill collections in one repo (Impeccable, Unslop, Hallmark, UI UX Pro Max, HyperFrames, Archify, Security Audit, Matt Pocock Skills, Superpowers, Ponytail, claude-mem, find-skills). Use for ANY software/app/web/UI/UX design, branding, design system, slides, video editing/montage/motion/captions, architecture diagrams, security audit, coding workflow/TDD/debugging/planning, writing quality, memory/context search, or finding/installing new skills. If given this repo link, read this file first, route to the relevant skill, read it in full, then execute."
+description: "Master umbrella skill containing ALL 13 skill collections in one repo (Premium App Design, Impeccable, Unslop, Hallmark, UI UX Pro Max, HyperFrames, Archify, Security Audit, Matt Pocock Skills, Superpowers, Ponytail, claude-mem, find-skills). Use for ANY software/app/web/UI/UX design, branding, design system, slides, video editing/montage/motion/captions, architecture diagrams, security audit, coding workflow/TDD/debugging/planning, writing quality, memory/context search, or finding/installing new skills. If given this repo link, read this file first, route to the relevant skill, read it in full, then execute."
 ---
 
 # Claude Skills Collection — Master Skill (السكيل الجامعة)
 
-هذه هي السكيل الجامعة: ريبو واحد فيه **كل** السكيلات الـ12 من أولها لآخرها،
+هذه هي السكيل الجامعة: ريبو واحد فيه **كل** السكيلات الـ13 من أولها لآخرها،
 بنسخ مقروءة فورًا (vendored) + المصدر الأصلي الكامل كـ submodules + نص كامل لكل SKILL.md في ملف واحد.
 
 ## For AI agents — اقرأ ده الأول
@@ -25,8 +25,8 @@ description: "Master umbrella skill containing ALL 12 skill collections in one r
 
 | نوع المهمة | اقرأ السكيل دي |
 |---|---|
-| تصميم برنامج / تطبيق / موقع / UI / UX | `skills/01-impeccable/.claude/skills/impeccable/SKILL.md` ثم `skills/04-ui-ux-pro-max/.claude/skills/ui-ux-pro-max/SKILL.md` و `skills/03-hallmark/skills/hallmark/SKILL.md` |
-| هوية بصرية / Brand / Design System / Slides / Banner | `skills/04-ui-ux-pro-max/.claude/skills/brand/SKILL.md` ، `.../design-system/SKILL.md` ، `.../design/SKILL.md` ، `.../slides/SKILL.md` ، `.../banner-design/SKILL.md` ، `.../ui-styling/SKILL.md` (كلها تحت `skills/04-ui-ux-pro-max/.claude/skills/`) |
+| تصميم برنامج / تطبيق / موقع / UI / UX | **أولًا** `skills/13-premium-app-design/SKILL.md` (السكيل المدمجة المطوّرة، هادية وفخمة بمستوى عالمي) ثم المتخصصات: `skills/01-impeccable/.claude/skills/impeccable/SKILL.md` و `skills/04-ui-ux-pro-max/.claude/skills/ui-ux-pro-max/SKILL.md` و `skills/03-hallmark/skills/hallmark/SKILL.md` |
+| هوية بصرية / Brand / Design System / Slides / Banner | `skills/13-premium-app-design/SKILL.md` أولًا، ثم `skills/04-ui-ux-pro-max/.claude/skills/brand/SKILL.md` ، `.../design-system/SKILL.md` ، `.../design/SKILL.md` ، `.../slides/SKILL.md` ، `.../banner-design/SKILL.md` ، `.../ui-styling/SKILL.md` (كلها تحت `skills/04-ui-ux-pro-max/.claude/skills/`) |
 | فيديو / مونتاج / Motion / Captions / Slideshow | `skills/05-hyperframes/skills/hyperframes/SKILL.md` ثم `skills/05-hyperframes/skills/hyperframes-cli/SKILL.md` و `skills/05-hyperframes/skills/media-use/SKILL.md` و `skills/05-hyperframes/skills/slideshow/SKILL.md` و `skills/05-hyperframes/skills/reverse-any-video/SKILL.md` |
 | معمارية نظام / مخططات / Architecture | `skills/06-archify/archify/SKILL.md` |
 | مراجعة أمنية / Security Audit | `skills/07-security-audit/skills/security-audit/SKILL.md` |
@@ -37,7 +37,7 @@ description: "Master umbrella skill containing ALL 12 skill collections in one r
 | اكتشاف أو تثبيت سكيلات جديدة | `skills/12-find-skills/skills/find-skills/SKILL.md` |
 | أي حاجة تانية / مش متأكد | اقرأ فهرس كل السكيلات تحت، أو النص الكامل في `skills/00-all-in-one/references/ALL-SKILLS-FULL-TEXT.md` |
 
-## المصادر الـ12
+## المصادر الـ13
 
 | # | الاسم | المجال | المصدر | Commit مثبت | الترخيص | SKILL.md | المسار |
 |---|---|---|---|---|---|---|---|
@@ -53,8 +53,9 @@ description: "Master umbrella skill containing ALL 12 skill collections in one r
 | 10 | Ponytail | بساطة وتقليل التعقيد / simplicity, anti-overengineering | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `c01848810e99` | MIT | 14 | `skills/10-ponytail/` |
 | 11 | claude-mem | ذاكرة واسترجاع سياق / memory & context search | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | `6a014869eb02` | Apache-2.0 | 56 | `skills/11-claude-mem/` |
 | 12 | find-skills | اكتشاف وتثبيت سكيلات / skill discovery & installation | [vercel-labs/skills](https://github.com/vercel-labs/skills) | `fbf1a44bbc4b` | MIT | 5 | `skills/12-find-skills/` |
+| 13 | Premium App Design | تصميم برامج وواجهات هادئ فخم بمستوى عالمي، مدمجة ومطوّرة / calm premium app & UI design (merged & enhanced v2) | user-provided zip | — | MIT | 1 | `skills/13-premium-app-design/` |
 
-## فهرس كل السكيلات الفريدة (184 من أصل 208 ملف SKILL.md)
+## فهرس كل السكيلات الفريدة (185 من أصل 209 ملف SKILL.md)
 
 | Skill | Source | Path |
 |---|---|---|
@@ -242,13 +243,14 @@ description: "Master umbrella skill containing ALL 12 skill collections in one r
 | triage | find-skills | `skills/12-find-skills/.automations/triage/skills/triage/SKILL.md` |
 | triage | find-skills | `skills/12-find-skills/.vc/automations/workflows/triage/skills/triage/SKILL.md` |
 | find-skills | find-skills | `skills/12-find-skills/skills/find-skills/SKILL.md` |
+| premium-app-design | Premium App Design | `skills/13-premium-app-design/SKILL.md` |
 
 ## بنية الريبو
 
 ```text
 SKILL.md                  <- السكيل الجامعة (ابدأ من هنا)
 skills/00-all-in-one/     <- نفس السكيل الجامعة + references/ALL-SKILLS-FULL-TEXT.md (النص الكامل للكل)
-skills/01-...12-.../      <- نسخ vendored مقروءة فورًا من كل مصدر (بملفاتها المساندة وترخيصها)
+skills/01-...13-.../      <- نسخ vendored مقروءة فورًا من كل مصدر (بملفاتها المساندة وترخيصها)
 upstream/01-...12-.../    <- المصدر الأصلي الكامل كـ git submodules مثبتة على commits محددة
 manifest.json             <- بيانات كل مصدر: رابط، commit، ترخيص، مسارات
 scripts/                  <- clone-all / update-all

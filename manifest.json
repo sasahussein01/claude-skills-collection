@@ -1,13 +1,13 @@
 {
   "name": "claude-skills-collection",
-  "description": "Master umbrella skill + vendored copies + pinned submodules for 12 Muse skill collections.",
+  "description": "Master umbrella skill + vendored copies + pinned submodules for 13 Muse skill collections.",
   "master_skill": "SKILL.md",
   "all_in_one_skill": "skills/00-all-in-one/SKILL.md",
   "all_skills_full_text": "skills/00-all-in-one/references/ALL-SKILLS-FULL-TEXT.md",
-  "skill_md_total": 208,
-  "skill_md_unique": 184,
-  "vendored_files": 3996,
-  "vendored_bytes": 119733910,
+  "skill_md_total": 209,
+  "skill_md_unique": 185,
+  "vendored_files": 4005,
+  "vendored_bytes": 119844129,
   "exclusions_over_95mb": [],
   "repos": [
     {
@@ -408,6 +408,23 @@
         "skills/12-find-skills/.vc/automations/workflows/pr-labeling/skills/pr-labeling/SKILL.md",
         "skills/12-find-skills/.vc/automations/workflows/triage/skills/triage/SKILL.md",
         "skills/12-find-skills/skills/find-skills/SKILL.md"
+      ]
+    },
+    {
+      "order": 13,
+      "slug": "13-premium-app-design",
+      "name": "Premium App Design",
+      "topic": "تصميم برامج وواجهات هادئ فخم بمستوى عالمي، مدمجة ومطوّرة / calm premium app & UI design (merged & enhanced v2)",
+      "source_url": "user-provided zip (premium-app-design)",
+      "pinned_sha": null,
+      "license": "MIT",
+      "submodule_path": null,
+      "vendored_path": "skills/13-premium-app-design",
+      "vendored_files": 9,
+      "vendored_bytes": 110219,
+      "skill_md_count": 1,
+      "vendored_skill_paths": [
+        "skills/13-premium-app-design/SKILL.md"
       ]
     }
   ]

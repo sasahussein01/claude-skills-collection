@@ -14,4 +14,6 @@
 - **claude-mem** — https://github.com/thedotmack/claude-mem — pinned `6a014869eb02979783f3333c0a9309acee0ed296` — License: Apache-2.0 (license file in `skills/11-claude-mem/` and in `upstream/11-claude-mem/`)
 - **find-skills** — https://github.com/vercel-labs/skills — pinned `fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75` — License: MIT (license file in `skills/12-find-skills/` and in `upstream/12-find-skills/`)
 
+- **Premium App Design** — user-provided zip (`premium-app-design`), enhanced and merged in this repo as v2 in `skills/13-premium-app-design/`; the original skill text is preserved verbatim in `skills/13-premium-app-design/references/original-premium-app-design.md` — License: MIT (license file in `skills/13-premium-app-design/`)
+
 السكيل الجامعة (`SKILL.md` و `skills/00-all-in-one/`) وفهرس التجميع من إعداد صاحب الريبو، والنصوص المنقولة حرفيًا في `ALL-SKILLS-FULL-TEXT.md` منسوبة لمصادرها أعلاه وتحت تراخيصها.
