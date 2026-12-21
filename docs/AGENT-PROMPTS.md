@@ -233,3 +233,34 @@ defense and interoperability — not bypassing protection.
 
 Artifact: [describe it here]
 ```
+
+---
+
+## 9) Video & montage — مونتاج وصنع فيديوهات (Maven)
+
+```text
+افتح السكيل الجامعة دي واقراها كاملة الأول:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+مهمتي صنع فيديو (روبلوكس / ماذا لو / كرتون 2.5D / أنيميشن / خرائط / ريلز).
+روح لقسم مونتاج وصنع فيديوهات، واقرأ سكيل Maven المناسبة للستايل من
+skills/20-maven-video-skills/ كاملة بملفاتها المساندة، وادمجها مع
+HyperFrames للمونتاج والحركة والكابشن. راجع أي سكربت قبل تشغيله، ونفذ
+لآخر وتحقق من الفيديو النهائي.
+
+فكرة الفيديو والستايل: [اكتب هنا]
+```
+
+```text
+Open this master skill and read it in full first:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+My task is making a video (Roblox / What If / 2.5D cartoon / animation /
+maps / reels). Go to the Video & montage routing, read the matching Maven
+skill in skills/20-maven-video-skills/ completely with its supporting
+files, and combine it with HyperFrames for montage, motion and captions.
+Review any script before running it, execute to the end, and verify the
+final video.
+
+Video idea and style: [write here]
+```

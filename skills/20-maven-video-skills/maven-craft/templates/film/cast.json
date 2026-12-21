@@ -1,0 +1,64 @@
+{
+ "_doc": "Characters by name. {} = roster character as-is. 'from' a roster name = an independent copy under this name. recolor keys match material names (skin, hair, coat/jacket, trim, trousers, boots, or any word in a material name). pieces = extra voxel boxes in raw units on a bone. See references/characters-and-rigs.md.",
+ "Nori": {},
+ "Brin": {
+  "hide": [
+   "Hand prop"
+  ]
+ },
+ "Bram": {
+  "from": "Brin",
+  "role": "Bell ringer",
+  "hide": [
+   "Hand prop"
+  ],
+  "recolor": {
+   "coat": "a33c3c",
+   "trim": "e8c87a"
+  },
+  "pieces": [
+   {
+    "at": [
+     0.18,
+     -0.345,
+     2.08
+    ],
+    "size": [
+     0.2,
+     0.05,
+     1.0
+    ],
+    "mat": "trim",
+    "bone": "Torso"
+   },
+   {
+    "at": [
+     -0.3,
+     -0.36,
+     1.62
+    ],
+    "size": [
+     0.22,
+     0.12,
+     0.24
+    ],
+    "mat": "hex:d9a441",
+    "bone": "Torso"
+   },
+   {
+    "at": [
+     -0.3,
+     -0.36,
+     1.48
+    ],
+    "size": [
+     0.1,
+     0.1,
+     0.06
+    ],
+    "mat": "hex:3a2f2a",
+    "bone": "Torso"
+   }
+  ]
+ }
+}

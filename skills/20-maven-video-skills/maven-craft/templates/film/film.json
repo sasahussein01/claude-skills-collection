@@ -1,0 +1,18 @@
+{
+  "_doc": "Film settings. aspects: every delivery you want (each gets its own .blend and frames); ref_aspect: the aspect your shot lenses are planned for. mode: silent (music + ambience + SFX, real-sound) or narrated (voice + SFX, real-sfx, no music unless asked). render_dir: where blends/frames go (big); $COPPERWILD_RENDER/<slug> if unset and that env var exists, else ./render.",
+  "title": "The Relay (template)",
+  "slug": "relay-template",
+  "mode": "silent",
+  "aspects": ["9:16", "16:9"],
+  "ref_aspect": "9:16",
+  "fps": 24,
+  "engine": "cycles",
+  "samples": 32,
+  "light": "kit",
+  "render_dir": "",
+  "captions": "captions.json",
+  "shots": "shots.py",
+  "soundtrack": "audio/soundtrack.wav",
+  "vo": {"file": "audio/vo.wav", "script": "script.txt", "lines": "out/vo_lines.json"},
+  "parts": []
+}

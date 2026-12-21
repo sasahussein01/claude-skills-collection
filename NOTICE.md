@@ -23,4 +23,6 @@
 - **Agent Workflow & Cryptography** — https://github.com/yuri-xyz/skills — pinned `fc5e83124d3232f7511e7982d4a0b47518b94c9c` — License: MIT (license file in `skills/18-agent-workflow/` and in `upstream/18-agent-workflow/`)
 - **Official Document Skills** — https://github.com/anthropics/skills — pinned `c82f95bc9d46711013adb11f692bcd915f559ce0` — License: Apache-2.0 (license file in `skills/19-official-document-skills/` and in `upstream/19-official-document-skills/`)
 
+- **Maven Video Skills** — https://t.me/Maveniq and https://dagreatmeevo-svg.github.io/maven/ — collected 2026-12-21 from free public downloads — License: free via channel, no explicit license for Maven's own skills (attribution to Maven @Maveniq/@maven.iqq; paid PRO content excluded). Bundled extras in `skills/20-maven-video-skills/maven-reels/extras/` keep their licenses: Instagram skills MIT (Jake Schincariol), Marketing skills MIT (Corey Haines), Remotion skills MIT (Remocn), skill-creator Apache-2.0 (Anthropic, duplicate of collection 19). Map data licenses preserved in the map skills.
+
 السكيل الجامعة (`SKILL.md` و `skills/00-all-in-one/`) وفهرس التجميع من إعداد صاحب الريبو، والنصوص المنقولة حرفيًا في `ALL-SKILLS-FULL-TEXT.md` منسوبة لمصادرها أعلاه وتحت تراخيصها.

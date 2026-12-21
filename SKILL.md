@@ -1,6 +1,6 @@
 ---
 name: claude-skills-collection
-description: "Master umbrella skill containing ALL 19 skill collections in one repo (517 unique skills: Premium App Design, Impeccable, HyperFrames, Security Audit, Superpowers, claude-mem, Reverse Engineering, Cybersecurity Defense, Secure Development & Cryptography, Agent Power Pack, Agent Workflow, Official Document Skills, and more). Use for ANY app/UI design, video/montage, app protection/hardening/obfuscation, encryption/cryptography, authorized reverse engineering, mobile security, security audit, deep research, data analysis, documents/spreadsheets/decks, browser testing, DevOps/SRE, AI engineering/RAG/agents, coding workflow, memory, or finding new skills. If given this repo link, read this file first, route to the relevant skill, read it in full, then execute."
+description: "Master umbrella skill containing ALL 20 skill collections in one repo (601 unique skills: Premium App Design, Impeccable, HyperFrames, Security Audit, Superpowers, claude-mem, Reverse Engineering, Cybersecurity Defense, Secure Development & Cryptography, Agent Power Pack, Agent Workflow, Official Document Skills, Maven Video Skills (Roblox/What If/2.5D/cartoon video creation), and more). Use for ANY app/UI design, video/montage, app protection/hardening/obfuscation, encryption/cryptography, authorized reverse engineering, mobile security, security audit, deep research, data analysis, documents/spreadsheets/decks, browser testing, DevOps/SRE, AI engineering/RAG/agents, coding workflow, memory, or finding new skills. If given this repo link, read this file first, route to the relevant skill, read it in full, then execute."
 ---
 
 # Claude Skills Collection — Master Skill (السكيل الجامعة)
@@ -42,6 +42,7 @@ description: "Master umbrella skill containing ALL 19 skill collections in one r
 | تصميم برنامج / تطبيق / موقع / UI / UX | **أولًا** `skills/13-premium-app-design/SKILL.md` (السكيل المدمجة المطوّرة، هادية وفخمة بمستوى عالمي) ثم المتخصصات: `skills/01-impeccable/.claude/skills/impeccable/SKILL.md` و `skills/04-ui-ux-pro-max/.claude/skills/ui-ux-pro-max/SKILL.md` و `skills/03-hallmark/skills/hallmark/SKILL.md` |
 | هوية بصرية / Brand / Design System / Slides / Banner | `skills/13-premium-app-design/SKILL.md` أولًا، ثم `skills/04-ui-ux-pro-max/.claude/skills/brand/SKILL.md` ، `.../design-system/SKILL.md` ، `.../design/SKILL.md` ، `.../slides/SKILL.md` ، `.../banner-design/SKILL.md` ، `.../ui-styling/SKILL.md` (كلها تحت `skills/04-ui-ux-pro-max/.claude/skills/`) |
 | فيديو / مونتاج / Motion / Captions / Slideshow | `skills/05-hyperframes/skills/hyperframes/SKILL.md` ثم `skills/05-hyperframes/skills/hyperframes-cli/SKILL.md` و `skills/05-hyperframes/skills/media-use/SKILL.md` و `skills/05-hyperframes/skills/slideshow/SKILL.md` و `skills/05-hyperframes/skills/reverse-any-video/SKILL.md` |
+| مونتاج وصنع فيديوهات / Video & montage: روبلوكس Roblox، ماذا لو What If، كرتون 2.5D، أنيميشن يوتيوب، GTA، Minecraft، خرائط، ريلز | سكيلات Maven في `skills/20-maven-video-skills/` حسب الستايل: روبلوكس `maven-3d-v2/SKILL.md` (و`maven-3d/`)، ماذا لو `what-if-free-skill/SKILL.md`، كرتون 2.5D في `2-5d-maven-free/SKILL.md`، أنيميشن `maven-animate/SKILL.md` و`maven-toon/SKILL.md`، خرائط `maven-map-v2/SKILL.md`، ريلز وإعلانات `maven-reels/SKILL.md` — وادمجها مع HyperFrames (مجموعة 05) للمونتاج والكابشن والحركة |
 | معمارية نظام / مخططات / Architecture | `skills/06-archify/archify/SKILL.md` |
 | مراجعة أمنية / Security Audit | `skills/07-security-audit/skills/security-audit/SKILL.md` |
 | منهجية تطوير: تخطيط، TDD، Debugging، Code Review، تنفيذ | `skills/09-superpowers/skills/using-superpowers/SKILL.md` ثم السكيل الفرعية المناسبة في `skills/09-superpowers/skills/` و `skills/08-matt-pocock-skills/skills/engineering/` |
@@ -62,7 +63,7 @@ description: "Master umbrella skill containing ALL 19 skill collections in one r
 | هندسة ذكاء اصطناعي / RAG / Agents / MCP / Prompt Engineering | `skills/17-agent-power-pack/skills/ai/` و `skills/19-official-document-skills/skills/mcp-builder/SKILL.md` و `skills/17-agent-power-pack/skills/agent-tooling/` |
 | أي حاجة تانية / مش متأكد | اقرأ فهرس كل السكيلات تحت، أو النص الكامل في `skills/00-all-in-one/references/ALL-SKILLS-FULL-TEXT.md` |
 
-## المصادر الـ19
+## المصادر الـ20
 
 | # | الاسم | المجال | المصدر | Commit مثبت | الترخيص | SKILL.md | المسار |
 |---|---|---|---|---|---|---|---|
@@ -85,8 +86,9 @@ description: "Master umbrella skill containing ALL 19 skill collections in one r
 | 17 | Agent Power Pack | قوة وكيل عامة: بحث وبيانات ومستندات وDevOps وهندسة ذكاء اصطناعي واختبار / general agent power across domains | [nimadorostkar/Claude-Skills-collection](https://github.com/nimadorostkar/Claude-Skills-collection) | `d71ba142880d` | MIT | 139 | `skills/17-agent-power-pack/` |
 | 18 | Agent Workflow & Cryptography | منهجية عمل الوكيل: بحث ومراجعة وتشفير وتخطيط وتحقق / agent workflow, research, review, cryptography | [yuri-xyz/skills](https://github.com/yuri-xyz/skills) | `fc5e83124d32` | MIT | 76 | `skills/18-agent-workflow/` |
 | 19 | Official Document Skills | مستندات رسمية: Word وPDF وPowerPoint وExcel واختبار ويب وبناء MCP / documents, webapp testing, MCP builder | [anthropics/skills](https://github.com/anthropics/skills) | `c82f95bc9d46` | Apache-2.0 | 18 | `skills/19-official-document-skills/` |
+| 20 | Maven Video Skills | مونتاج وصنع فيديوهات: روبلوكس، ماذا لو، كرتون 2.5D، أنيميشن، خرائط، ريلز / video & montage creation (Roblox, What If, 2.5D cartoon, animation, maps, reels) | [Telegram @Maveniq](https://t.me/Maveniq) + [free downloads](https://dagreatmeevo-svg.github.io/maven/) | — | Free via channel, no explicit license (bundled extras keep MIT/Apache-2.0) | 85 | `skills/20-maven-video-skills/` |
 
-## فهرس كل السكيلات الفريدة (517 من أصل 541 ملف SKILL.md)
+## فهرس كل السكيلات الفريدة (601 من أصل 626 ملف SKILL.md)
 
 | Skill | Source | Path |
 |---|---|---|
@@ -620,3 +622,87 @@ scripts/                  <- clone-all / update-all
 ```
 
 كل مصدر محتفظ بترخيصه الأصلي (موجود في فولدره). راجع `NOTICE.md`.
+| 2-5d-maven-free | Maven Video Skills | `skills/20-maven-video-skills/2-5d-maven-free/SKILL.md` |
+| maven-3d | Maven Video Skills | `skills/20-maven-video-skills/maven-3d/SKILL.md` |
+| maven-3d-v2 | Maven Video Skills | `skills/20-maven-video-skills/maven-3d-v2/SKILL.md` |
+| maven-animate | Maven Video Skills | `skills/20-maven-video-skills/maven-animate/SKILL.md` |
+| maven-counting-light | Maven Video Skills | `skills/20-maven-video-skills/maven-counting-light/SKILL.md` |
+| maven-craft | Maven Video Skills | `skills/20-maven-video-skills/maven-craft/SKILL.md` |
+| maven-gta | Maven Video Skills | `skills/20-maven-video-skills/maven-gta/SKILL.md` |
+| maven-islamic-2d | Maven Video Skills | `skills/20-maven-video-skills/maven-islamic-2d/SKILL.md` |
+| maven-map | Maven Video Skills | `skills/20-maven-video-skills/maven-map/SKILL.md` |
+| maven-map-v2 | Maven Video Skills | `skills/20-maven-video-skills/maven-map-v2/SKILL.md` |
+| maven-reels | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/SKILL.md` |
+| ig-audit | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/instagram-agent/skills/ig-audit/SKILL.md` |
+| ig-caption | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/instagram-agent/skills/ig-caption/SKILL.md` |
+| ig-carousel | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/instagram-agent/skills/ig-carousel/SKILL.md` |
+| ig-comment | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/instagram-agent/skills/ig-comment/SKILL.md` |
+| ig-dm | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/instagram-agent/skills/ig-dm/SKILL.md` |
+| ig-human | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/instagram-agent/skills/ig-human/SKILL.md` |
+| ig-plan | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/instagram-agent/skills/ig-plan/SKILL.md` |
+| ig-profile | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/instagram-agent/skills/ig-profile/SKILL.md` |
+| ig-reel | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/instagram-agent/skills/ig-reel/SKILL.md` |
+| ig-reply | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/instagram-agent/skills/ig-reply/SKILL.md` |
+| ig-repurpose | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/instagram-agent/skills/ig-repurpose/SKILL.md` |
+| ig-story | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/instagram-agent/skills/ig-story/SKILL.md` |
+| ig-viral | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/instagram-agent/skills/ig-viral/SKILL.md` |
+| ab-testing | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/ab-testing/SKILL.md` |
+| ad-creative | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/ad-creative/SKILL.md` |
+| ads | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/ads/SKILL.md` |
+| ai-seo | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/ai-seo/SKILL.md` |
+| analytics | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/analytics/SKILL.md` |
+| aso | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/aso/SKILL.md` |
+| attribution | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/attribution/SKILL.md` |
+| churn-prevention | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/churn-prevention/SKILL.md` |
+| co-marketing | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/co-marketing/SKILL.md` |
+| cold-email | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/cold-email/SKILL.md` |
+| community-marketing | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/community-marketing/SKILL.md` |
+| competitor-profiling | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/competitor-profiling/SKILL.md` |
+| competitors | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/competitors/SKILL.md` |
+| content-strategy | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/content-strategy/SKILL.md` |
+| conversion-tracking | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/conversion-tracking/SKILL.md` |
+| copy-editing | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/copy-editing/SKILL.md` |
+| copywriting | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/copywriting/SKILL.md` |
+| cro | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/cro/SKILL.md` |
+| customer-research | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/customer-research/SKILL.md` |
+| directory-submissions | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/directory-submissions/SKILL.md` |
+| emails | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/emails/SKILL.md` |
+| events | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/events/SKILL.md` |
+| free-tools | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/free-tools/SKILL.md` |
+| image | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/image/SKILL.md` |
+| influencer-marketing | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/influencer-marketing/SKILL.md` |
+| launch | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/launch/SKILL.md` |
+| lead-magnets | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/lead-magnets/SKILL.md` |
+| link-building | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/link-building/SKILL.md` |
+| marketing-council | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/marketing-council/SKILL.md` |
+| marketing-ideas | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/marketing-ideas/SKILL.md` |
+| marketing-loops | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/marketing-loops/SKILL.md` |
+| marketing-plan | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/marketing-plan/SKILL.md` |
+| marketing-psychology | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/marketing-psychology/SKILL.md` |
+| offers | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/offers/SKILL.md` |
+| onboarding | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/onboarding/SKILL.md` |
+| paywalls | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/paywalls/SKILL.md` |
+| popups | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/popups/SKILL.md` |
+| pricing | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/pricing/SKILL.md` |
+| product-marketing | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/product-marketing/SKILL.md` |
+| programmatic-seo | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/programmatic-seo/SKILL.md` |
+| prospecting | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/prospecting/SKILL.md` |
+| public-relations | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/public-relations/SKILL.md` |
+| referrals | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/referrals/SKILL.md` |
+| reverse-engineer-marketing | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/reverse-engineer-marketing/SKILL.md` |
+| revops | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/revops/SKILL.md` |
+| sales-enablement | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/sales-enablement/SKILL.md` |
+| schema | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/schema/SKILL.md` |
+| seo-audit | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/seo-audit/SKILL.md` |
+| signup | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/signup/SKILL.md` |
+| site-architecture | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/site-architecture/SKILL.md` |
+| sms | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/sms/SKILL.md` |
+| social | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/social/SKILL.md` |
+| video | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/marketingskills/skills/video/SKILL.md` |
+| add | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/remocn/plugins/remocn/skills/add/SKILL.md` |
+| changelog | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/remocn/plugins/remocn/skills/changelog/SKILL.md` |
+| remocn | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/remocn/plugins/remocn/skills/remocn/SKILL.md` |
+| studio | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/remocn/plugins/remocn/skills/studio/SKILL.md` |
+| video | Maven Video Skills | `skills/20-maven-video-skills/maven-reels/extras/remocn/plugins/remocn/skills/video/SKILL.md` |
+| maven-toon | Maven Video Skills | `skills/20-maven-video-skills/maven-toon/SKILL.md` |
+| what-if-free-skill | Maven Video Skills | `skills/20-maven-video-skills/what-if-free-skill/SKILL.md` |

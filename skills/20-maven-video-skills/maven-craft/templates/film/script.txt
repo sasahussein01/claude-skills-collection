@@ -1,0 +1,1 @@
+(Narrated films only: one voice-over line per line. tools/copperwild.py vo aligns them to the recording.)

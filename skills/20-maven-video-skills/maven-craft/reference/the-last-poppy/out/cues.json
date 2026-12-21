@@ -1,0 +1,957 @@
+{
+"fps": 24,
+"total": 3601,
+"events": [
+{
+"f": 142.0,
+"kind": "step",
+"id": "Lia:step:143",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "lia-run-grass"
+},
+{
+"f": 158.0,
+"kind": "step",
+"id": "Lia:step:159",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "lia-run-grass"
+},
+{
+"f": 177.0,
+"kind": "step",
+"id": "Lia:step:178",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "lia-run-grass"
+},
+{
+"f": 201.0,
+"kind": "step",
+"id": "Lia:step:202",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "lia-run-grass"
+},
+{
+"f": 212.0,
+"kind": "creak",
+"id": "golem:turn",
+"weight": 0.7,
+"pan": 0.0
+},
+{
+"f": 258.0,
+"kind": "creak",
+"id": "golem:arm-lower",
+"weight": 0.8,
+"pan": 0.0
+},
+{
+"f": 360.0,
+"kind": "rustle",
+"id": "poppy:take",
+"weight": 0.8,
+"pan": 0.0
+},
+{
+"f": 451.0,
+"kind": "step",
+"id": "lia:hop:447",
+"weight": 0.7,
+"pan": 0.0,
+"variant": "lia-hop-grass"
+},
+{
+"f": 468.0,
+"kind": "step",
+"id": "lia:hop:464",
+"weight": 0.7,
+"pan": 0.0,
+"variant": "lia-hop-grass"
+},
+{
+"f": 520.0,
+"kind": "step",
+"id": "Lia:step:521",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "lia-walk-grass"
+},
+{
+"f": 529.0,
+"kind": "step",
+"id": "Lia:step:530",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "lia-walk-grass"
+},
+{
+"f": 539.0,
+"kind": "step",
+"id": "Lia:step:540",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "lia-walk-grass"
+},
+{
+"f": 574.0,
+"kind": "rustle",
+"id": "lia:pocket",
+"weight": 0.6,
+"pan": 0.0
+},
+{
+"f": 614.0,
+"kind": "clink",
+"id": "ingot:press",
+"weight": 0.9,
+"pan": 0.0
+},
+{
+"f": 632.0,
+"kind": "shimmer",
+"id": "heal",
+"weight": 1.0,
+"pan": 0.0
+},
+{
+"f": 699.0,
+"kind": "thud",
+"id": "lia:sit",
+"weight": 0.4,
+"pan": 0.0,
+"variant": "soft"
+},
+{
+"f": 733.0,
+"kind": "step",
+"id": "Player:step:734",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 758.0,
+"kind": "step",
+"id": "Player:step:759",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 783.0,
+"kind": "step",
+"id": "Player:step:784",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 808.0,
+"kind": "step",
+"id": "Player:step:809",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 833.0,
+"kind": "step",
+"id": "Player:step:834",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 858.0,
+"kind": "step",
+"id": "Player:step:859",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 883.0,
+"kind": "step",
+"id": "Player:step:884",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 908.0,
+"kind": "step",
+"id": "Player:step:909",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 933.0,
+"kind": "step",
+"id": "Player:step:934",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 958.0,
+"kind": "step",
+"id": "Player:step:959",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 983.0,
+"kind": "step",
+"id": "Player:step:984",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 1008.0,
+"kind": "step",
+"id": "Player:step:1009",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-wood"
+},
+{
+"f": 1033.0,
+"kind": "step",
+"id": "Player:step:1034",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-wood"
+},
+{
+"f": 1058.0,
+"kind": "step",
+"id": "Player:step:1059",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-wood"
+},
+{
+"f": 1083.0,
+"kind": "step",
+"id": "Player:step:1084",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-wood"
+},
+{
+"f": 1105.0,
+"kind": "step",
+"id": "Lia:step:1106",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "lia-run-grass"
+},
+{
+"f": 1108.0,
+"kind": "step",
+"id": "Player:step:1109",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-wood"
+},
+{
+"f": 1118.0,
+"kind": "creak",
+"id": "golem:turn-to-player",
+"weight": 0.8,
+"pan": 0.0
+},
+{
+"f": 1120.0,
+"kind": "step",
+"id": "Lia:step:1121",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "lia-run-grass"
+},
+{
+"f": 1133.0,
+"kind": "step",
+"id": "Player:step:1134",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 1169.0,
+"kind": "jump",
+"id": "player:jump:0",
+"weight": 0.6,
+"pan": 0.0
+},
+{
+"f": 1177.0,
+"kind": "putblock",
+"id": "pillar:block:0",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "stone"
+},
+{
+"f": 1183.0,
+"kind": "step",
+"id": "player:land:0",
+"weight": 0.8,
+"pan": 0.0,
+"variant": "player-land-stone"
+},
+{
+"f": 1214.0,
+"kind": "jump",
+"id": "player:jump:1",
+"weight": 0.6,
+"pan": 0.0
+},
+{
+"f": 1222.0,
+"kind": "putblock",
+"id": "pillar:block:1",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "stone"
+},
+{
+"f": 1228.0,
+"kind": "step",
+"id": "player:land:1",
+"weight": 0.8,
+"pan": 0.0,
+"variant": "player-land-stone"
+},
+{
+"f": 1248.0,
+"kind": "jump",
+"id": "player:jump:2",
+"weight": 0.6,
+"pan": 0.0
+},
+{
+"f": 1256.0,
+"kind": "putblock",
+"id": "pillar:block:2",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "stone"
+},
+{
+"f": 1262.0,
+"kind": "step",
+"id": "player:land:2",
+"weight": 0.8,
+"pan": 0.0,
+"variant": "player-land-stone"
+},
+{
+"f": 1350.0,
+"kind": "step",
+"id": "golem:stomp:0",
+"weight": 1.2,
+"pan": 0.0,
+"variant": "golem-stomp-grass"
+},
+{
+"f": 1363.0,
+"kind": "step",
+"id": "golem:stomp:1",
+"weight": 1.2,
+"pan": 0.0,
+"variant": "golem-stomp-grass"
+},
+{
+"f": 1373.0,
+"kind": "creak",
+"id": "golem:reach",
+"weight": 0.8,
+"pan": 0.0
+},
+{
+"f": 1387.0,
+"kind": "thud",
+"id": "golem:hits-pillar:0",
+"weight": 1.1,
+"pan": 0.0,
+"variant": "stone"
+},
+{
+"f": 1411.0,
+"kind": "thud",
+"id": "golem:hits-pillar:1",
+"weight": 1.1,
+"pan": 0.0,
+"variant": "stone"
+},
+{
+"f": 1469.0,
+"kind": "swing",
+"id": "sword:swing:1472",
+"weight": 1.0,
+"pan": 0.0
+},
+{
+"f": 1471.0,
+"kind": "clang",
+"id": "golem:hit:1472",
+"weight": 1.0,
+"pan": 0.0
+},
+{
+"f": 1472.0,
+"kind": "crack",
+"id": "golem:crack:head",
+"weight": 1.0,
+"pan": 0.0
+},
+{
+"f": 1505.0,
+"kind": "swing",
+"id": "sword:swing:1508",
+"weight": 0.8,
+"pan": 0.0
+},
+{
+"f": 1507.0,
+"kind": "clang",
+"id": "golem:hit:1508",
+"weight": 0.8,
+"pan": 0.0
+},
+{
+"f": 1543.0,
+"kind": "thud",
+"id": "golem:hits-pillar-b:0",
+"weight": 1.1,
+"pan": 0.0,
+"variant": "stone"
+},
+{
+"f": 1565.0,
+"kind": "thud",
+"id": "golem:hits-pillar-b:1",
+"weight": 1.1,
+"pan": 0.0,
+"variant": "stone"
+},
+{
+"f": 1577.0,
+"kind": "swing",
+"id": "sword:swing:1580",
+"weight": 1.0,
+"pan": 0.0
+},
+{
+"f": 1579.0,
+"kind": "clang",
+"id": "golem:hit:1580",
+"weight": 1.0,
+"pan": 0.0
+},
+{
+"f": 1580.0,
+"kind": "crack",
+"id": "golem:crack:chest1",
+"weight": 1.0,
+"pan": 0.0
+},
+{
+"f": 1620.0,
+"kind": "swing",
+"id": "sword:swing:1623",
+"weight": 1.1,
+"pan": 0.0
+},
+{
+"f": 1622.0,
+"kind": "clang",
+"id": "golem:hit:1623",
+"weight": 1.1,
+"pan": 0.0
+},
+{
+"f": 1623.0,
+"kind": "crack",
+"id": "golem:crack:chest2",
+"weight": 1.1,
+"pan": 0.0
+},
+{
+"f": 1668.0,
+"kind": "swing",
+"id": "sword:swing:1671",
+"weight": 1.2,
+"pan": 0.0
+},
+{
+"f": 1670.0,
+"kind": "clang",
+"id": "golem:hit:1671",
+"weight": 1.2,
+"pan": 0.0
+},
+{
+"f": 1671.0,
+"kind": "crack",
+"id": "golem:crack:leg",
+"weight": 1.2,
+"pan": 0.0
+},
+{
+"f": 1712.0,
+"kind": "swing",
+"id": "sword:swing:1715",
+"weight": 1.2,
+"pan": 0.0
+},
+{
+"f": 1714.0,
+"kind": "clang",
+"id": "golem:hit:1715",
+"weight": 1.2,
+"pan": 0.0
+},
+{
+"f": 1715.0,
+"kind": "crack",
+"id": "golem:crack:armR",
+"weight": 1.2,
+"pan": 0.0
+},
+{
+"f": 1748.0,
+"kind": "swing",
+"id": "sword:swing:1751",
+"weight": 1.4,
+"pan": 0.0
+},
+{
+"f": 1750.0,
+"kind": "clang",
+"id": "golem:hit:1751",
+"weight": 1.4,
+"pan": 0.0
+},
+{
+"f": 1751.0,
+"kind": "crack",
+"id": "golem:crack:chest3",
+"weight": 1.4,
+"pan": 0.0
+},
+{
+"f": 1850.0,
+"kind": "step",
+"id": "Lia:step:1851",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "lia-run-grass"
+},
+{
+"f": 1865.0,
+"kind": "step",
+"id": "Lia:step:1866",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "lia-run-grass"
+},
+{
+"f": 1980.0,
+"kind": "swing",
+"id": "sword:flick",
+"weight": 0.6,
+"pan": 0.0
+},
+{
+"f": 1982.0,
+"kind": "clink",
+"id": "ingot:knocked",
+"weight": 1.0,
+"pan": 0.0
+},
+{
+"f": 1991.0,
+"kind": "thud",
+"id": "lia:falls",
+"weight": 0.6,
+"pan": 0.0,
+"variant": "soft"
+},
+{
+"f": 1998.0,
+"kind": "clink",
+"id": "ingot:lands",
+"weight": 0.8,
+"pan": 0.0,
+"variant": "ground"
+},
+{
+"f": 2186.0,
+"kind": "swing",
+"id": "sword:final",
+"weight": 1.6,
+"pan": 0.0
+},
+{
+"f": 2189.0,
+"kind": "clang",
+"id": "golem:final-hit",
+"weight": 1.8,
+"pan": 0.0
+},
+{
+"f": 2203.0,
+"kind": "powerdown",
+"id": "golem:eyes",
+"weight": 1.0,
+"pan": 0.0
+},
+{
+"f": 2215.0,
+"kind": "creak",
+"id": "golem:topples",
+"weight": 1.0,
+"pan": 0.0
+},
+{
+"f": 2241.0,
+"kind": "crash",
+"id": "golem:falls",
+"weight": 1.8,
+"pan": 0.0
+},
+{
+"f": 2351.0,
+"kind": "poof",
+"id": "golem:poof",
+"weight": 1.0,
+"pan": 0.0
+},
+{
+"f": 2410.0,
+"kind": "jump",
+"id": "player:jump-down",
+"weight": 0.7,
+"pan": 0.0
+},
+{
+"f": 2426.0,
+"kind": "step",
+"id": "player:land-ground",
+"weight": 1.3,
+"pan": 0.0,
+"variant": "player-land-grass"
+},
+{
+"f": 2450.0,
+"kind": "step",
+"id": "Player:step:2451",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 2454.0,
+"kind": "pickup",
+"id": "pickup:1",
+"weight": 0.8,
+"pan": 0.0
+},
+{
+"f": 2461.0,
+"kind": "step",
+"id": "Player:step:2462",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 2463.0,
+"kind": "pickup",
+"id": "pickup:0",
+"weight": 0.8,
+"pan": 0.0
+},
+{
+"f": 2466.0,
+"kind": "pickup",
+"id": "pickup:3",
+"weight": 0.8,
+"pan": 0.0
+},
+{
+"f": 2468.0,
+"kind": "pickup",
+"id": "pickup:2",
+"weight": 0.8,
+"pan": 0.0
+},
+{
+"f": 2472.0,
+"kind": "step",
+"id": "Player:step:2473",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 2504.0,
+"kind": "step",
+"id": "Player:step:2505",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 2520.0,
+"kind": "rustle",
+"id": "player:picks-poppy",
+"weight": 0.6,
+"pan": 0.0
+},
+{
+"f": 2574.0,
+"kind": "swish",
+"id": "poppy:toss",
+"weight": 0.6,
+"pan": 0.0
+},
+{
+"f": 2601.0,
+"kind": "rustle",
+"id": "poppy:lands",
+"weight": 0.5,
+"pan": 0.0,
+"variant": "ground"
+},
+{
+"f": 2607.0,
+"kind": "step",
+"id": "Player:step:2608",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-grass"
+},
+{
+"f": 2621.0,
+"kind": "step",
+"id": "Player:step:2622",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-wood"
+},
+{
+"f": 2631.0,
+"kind": "step",
+"id": "Player:step:2632",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-wood"
+},
+{
+"f": 2640.0,
+"kind": "step",
+"id": "Player:step:2641",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-wood"
+},
+{
+"f": 2647.0,
+"kind": "step",
+"id": "Player:step:2648",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-stone"
+},
+{
+"f": 2661.0,
+"kind": "step",
+"id": "Player:step:2662",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-stone"
+},
+{
+"f": 2676.0,
+"kind": "step",
+"id": "Player:step:2677",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-stone"
+},
+{
+"f": 2694.0,
+"kind": "step",
+"id": "Player:step:2695",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-stone"
+},
+{
+"f": 2750.0,
+"kind": "creak",
+"id": "chest:open",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "chest"
+},
+{
+"f": 2850.0,
+"kind": "clink",
+"id": "vault:ingot:0",
+"weight": 0.9,
+"pan": 0.0,
+"variant": "pile"
+},
+{
+"f": 2853.0,
+"kind": "clink",
+"id": "vault:ingot:1",
+"weight": 0.9,
+"pan": 0.0,
+"variant": "pile"
+},
+{
+"f": 2856.0,
+"kind": "clink",
+"id": "vault:ingot:2",
+"weight": 0.9,
+"pan": 0.0,
+"variant": "pile"
+},
+{
+"f": 2859.0,
+"kind": "clink",
+"id": "vault:ingot:3",
+"weight": 0.9,
+"pan": 0.0,
+"variant": "pile"
+},
+{
+"f": 2878.0,
+"kind": "thud",
+"id": "chest:shut",
+"weight": 1.2,
+"pan": 0.0,
+"variant": "chest"
+},
+{
+"f": 2898.0,
+"kind": "step",
+"id": "Player:step:2899",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-stone"
+},
+{
+"f": 2905.0,
+"kind": "step",
+"id": "Player:step:2906",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-stone"
+},
+{
+"f": 2910.0,
+"kind": "step",
+"id": "Player:step:2911",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-stone"
+},
+{
+"f": 2915.0,
+"kind": "step",
+"id": "Player:step:2916",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "player-walk-stone"
+},
+{
+"f": 2928.0,
+"kind": "putblock",
+"id": "dirt:block:0",
+"weight": 0.8,
+"pan": 0.0,
+"variant": "dirt"
+},
+{
+"f": 2957.0,
+"kind": "putblock",
+"id": "dirt:block:1",
+"weight": 0.8,
+"pan": 0.0,
+"variant": "dirt"
+},
+{
+"f": 2986.0,
+"kind": "putblock",
+"id": "dirt:block:2",
+"weight": 0.8,
+"pan": 0.0,
+"variant": "dirt"
+},
+{
+"f": 3014.0,
+"kind": "putblock",
+"id": "dirt:block:3",
+"weight": 0.8,
+"pan": 0.0,
+"variant": "dirt"
+},
+{
+"f": 3031.0,
+"kind": "rustle",
+"id": "lia:lifts-pumpkin",
+"weight": 0.5,
+"pan": 0.0
+},
+{
+"f": 3062.0,
+"kind": "jump",
+"id": "lia:hop-pumpkin",
+"weight": 0.4,
+"pan": 0.0
+},
+{
+"f": 3069.0,
+"kind": "putblock",
+"id": "pumpkin:set",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "pumpkin"
+},
+{
+"f": 3076.0,
+"kind": "step",
+"id": "lia:lands",
+"weight": 0.6,
+"pan": 0.0,
+"variant": "lia-hop-grass"
+},
+{
+"f": 3120.0,
+"kind": "rustle",
+"id": "poppy:placed",
+"weight": 0.5,
+"pan": 0.0
+},
+{
+"f": 3147.0,
+"kind": "step",
+"id": "Lia:step:3148",
+"weight": 1.0,
+"pan": 0.0,
+"variant": "lia-walk-grass"
+}
+]
+}

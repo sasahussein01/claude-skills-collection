@@ -4,12 +4,12 @@
 
 # Claude Skills Collection
 
-**One repository. Nineteen skill collections. 517 skills. One master skill that routes any AI agent to the right skill — then executes.**
+**One repository. Twenty skill collections. 601 skills. One master skill that routes any AI agent to the right skill — then executes.**
 
 Calm premium app design · video and montage · app protection and encryption · authorized reverse engineering · defensive cybersecurity · deep research · data · documents · DevOps · AI engineering · memory
 
 [![Collections](https://img.shields.io/badge/collections-19-2F6FE4?style=flat-square)](skills)
-[![Skills](https://img.shields.io/badge/unique_skills-517-2F6FE4?style=flat-square)](skills/00-all-in-one/references/ALL-SKILLS-FULL-TEXT.md)
+[![Skills](https://img.shields.io/badge/unique_skills-601-2F6FE4?style=flat-square)](skills/00-all-in-one/references/ALL-SKILLS-FULL-TEXT.md)
 [![Files](https://img.shields.io/badge/readable_files-4975-5C6370?style=flat-square)](manifest.json)
 [![Agents](https://img.shields.io/badge/AI_agents-ready-1E8E5A?style=flat-square)](SKILL.md)
 [![Public](https://img.shields.io/badge/repository-public-1E8E5A?style=flat-square)](https://github.com/sasahussein01/claude-skills-collection)
@@ -32,7 +32,7 @@ Calm premium app design · video and montage · app protection and encryption ·
 - [بالعربية](#بالعربية)
 - [Why this repository exists](#why-this-repository-exists)
 - [How routing works](#how-routing-works)
-- [The 19 collections](#the-19-collections)
+- [The 20 collections](#the-20-collections)
 - [Spotlight: Premium App Design](#spotlight-premium-app-design)
 - [Spotlight: the all-in-one skill](#spotlight-the-all-in-one-skill)
 - [Spotlight: the master skill](#spotlight-the-master-skill)
@@ -49,12 +49,12 @@ Calm premium app design · video and montage · app protection and encryption ·
 
 ## بالعربية
 
-ده ريبو واحد شامل **19 مجموعة سكيلات** و**517 سكيل كاملة**، معمول عشان تبعت رابطه لأي وكيل ذكاء اصطناعي فيقرأ السكيل الجامعة الأول، ويعرف مهمته تروح لأي سكيل، ويقراها كاملة وينفذ.
+ده ريبو واحد شامل **20 مجموعة سكيلات** و**601 سكيل كاملة**، معمول عشان تبعت رابطه لأي وكيل ذكاء اصطناعي فيقرأ السكيل الجامعة الأول، ويعرف مهمته تروح لأي سكيل، ويقراها كاملة وينفذ.
 
 | عايز إيه؟ | الوكيل يروح فين؟ |
 |---|---|
 | تصميم برنامج أو واجهة هادية وفخمة | [Premium App Design](skills/13-premium-app-design/SKILL.md) الأول، وبعدها سكيلات التصميم المتخصصة |
-| مونتاج وفيديو وحركة وكابشن | [HyperFrames](skills/05-hyperframes) |
+| مونتاج وصنع فيديوهات: روبلوكس، ماذا لو، كرتون 2.5D، أنيميشن | [Maven Video Skills](skills/20-maven-video-skills) + [HyperFrames](skills/05-hyperframes) للمونتاج والحركة والكابشن |
 | مراجعة أمنية | [Security Audit](skills/07-security-audit) |
 | حماية وتشفير برامج | [Secure Development & Cryptography](skills/16-secure-development) و[Cybersecurity Defense](skills/15-cybersecurity-defense) |
 | هندسة عكسية مصرح بها وتحليل برامج | [Reverse Engineering](skills/14-reverse-engineering) |
@@ -84,8 +84,8 @@ Skill collections are scattered. An agent given a list of links has to guess whi
 | Measure | Count |
 |---|---:|
 | Skill collections | 19 |
-| Unique skills, full text | 517 |
-| Total `SKILL.md` files found upstream | 541 |
+| Unique skills, full text | 601 |
+| Total `SKILL.md` files found upstream | 626 |
 | Readable files in this repository | 4,975 |
 | Pinned upstream sources | 17 |
 | Master routing skill | 1 |
@@ -135,7 +135,7 @@ The master skill at the repository root is the front door. It does four things:
 
 ---
 
-## The 19 collections
+## The 20 collections
 
 Every collection below is readable immediately in `skills/`, with its supporting references, scripts, assets, and data. Most also keep their complete original source as a pinned submodule in `upstream/` (collection 15 is vendored only: its upstream is a SHA-256 git repository).
 
@@ -160,6 +160,7 @@ Every collection below is readable immediately in `skills/`, with its supporting
 | 17 | **Agent Power Pack** | AI engineering, data, documents, DevOps/SRE, backend, frontend, testing, productivity | Making any agent strong across research, data, docs, code and ops | 139 | MIT | [`skills/17-agent-power-pack`](skills/17-agent-power-pack) |
 | 18 | **Agent Workflow & Cryptography** | Agent workflow discipline: research, planning, careful execution, reviews, cryptography | Agents that research, verify and finish work properly | 76 | MIT | [`skills/18-agent-workflow`](skills/18-agent-workflow) |
 | 19 | **Official Document Skills** | Official document skills: docx, pdf, pptx, xlsx, webapp testing, MCP builder, skill creator | Professional documents, spreadsheets, decks, tested web apps | 18 | Apache-2.0 | [`skills/19-official-document-skills`](skills/19-official-document-skills) |
+| 20 | **Maven Video Skills** | مونتاج وصنع فيديوهات / Video & montage creation: Roblox-style 3D stories, What If animation, 2.5D cartoon, GTA/Minecraft-style shorts, map explainers, Islamic 2D, reels and ads | Making YouTube/TikTok/Reels videos in viral Arabic animation styles | 85 | Free via channel, no explicit license (extras MIT/Apache-2.0) | [`skills/20-maven-video-skills`](skills/20-maven-video-skills) |
 
 ### Sources
 
@@ -184,6 +185,7 @@ Every collection below is readable immediately in `skills/`, with its supporting
 | 17 | Agent Power Pack | https://github.com/nimadorostkar/Claude-Skills-collection |
 | 18 | Agent Workflow & Cryptography | https://github.com/yuri-xyz/skills |
 | 19 | Official Document Skills | https://github.com/anthropics/skills |
+| 20 | Maven Video Skills | https://t.me/Maveniq and https://dagreatmeevo-svg.github.io/maven/ (free downloads) |
 
 Exact pinned commits, vendored paths, and counts live in [`manifest.json`](manifest.json).
 
@@ -253,8 +255,8 @@ Sometimes an agent can only take one file. That file exists:
 
 | Property | Value |
 |---|---|
-| Unique skills included | 517 |
-| Order | Collection 1 through 19 |
+| Unique skills included | 601 |
+| Order | Collection 1 through 20 |
 | Editing | Verbatim full text, no summarizing, no truncation |
 | Attribution | Source repository, source path, pinned commit, and license per skill |
 | Duplicates | Identical upstream copies included once, with every duplicate path noted |
@@ -397,6 +399,12 @@ Agent workflow discipline: deep research, planning, careful execution, critical 
 <img src="assets/skills/19-official-document-skills.svg" alt="Official Document Skills" width="100%">
 
 Official document skills: Word, PDF, PowerPoint and Excel creation and editing, webapp testing, MCP server building, skill creation and frontend design. Path: [`skills/19-official-document-skills`](skills/19-official-document-skills)
+
+### 20 · Maven Video Skills — مونتاج وصنع فيديوهات
+
+<img src="assets/skills/20-maven-video-skills.svg" alt="Maven Video Skills — video and montage creation" width="100%">
+
+Video and montage creation skills from the Maven Telegram channel: Roblox-style 3D stories (`maven-3d`, `maven-3d-v2`), What If animation (`what-if-free-skill`), 2.5D cartoon (`2-5d-maven-free`), flat-vector animation (`maven-animate`, `maven-toon`), GTA-style and Minecraft-style shorts (`maven-gta`, `maven-craft`), map explainers (`maven-map`, `maven-map-v2`), Islamic 2D stories and counting-light Quran data reels, and Instagram reels/ads (`maven-reels`, with bundled marketing and Instagram extras). Combine with HyperFrames (collection 05) for montage, motion and captions. Path: [`skills/20-maven-video-skills`](skills/20-maven-video-skills)
 
 
 ---
@@ -541,11 +549,11 @@ claude-skills-collection/
 ├── assets/
 │   ├── banner.svg            Repository banner
 │   ├── routing.svg           Routing diagram
-│   └── skills/               One visual card per collection (01–13)
+│   └── skills/               One visual card per collection (01–20)
 ├── docs/
 │   └── AGENT-PROMPTS.md      Copy-paste prompts, Arabic and English
 ├── skills/
-│   ├── 00-all-in-one/        Master skill + full text of all 517 skills
+│   ├── 00-all-in-one/        Master skill + full text of all 601 skills
 │   ├── 01-impeccable/        Vendored, readable immediately
 │   ├── 02-unslop/
 │   ├── 03-hallmark/
@@ -564,7 +572,8 @@ claude-skills-collection/
 │   ├── 16-secure-development/
 │   ├── 17-agent-power-pack/
 │   ├── 18-agent-workflow/
-│   └── 19-official-document-skills/
+│   ├── 19-official-document-skills/
+│   └── 20-maven-video-skills/  مونتاج وصنع فيديوهات / Video & montage (Maven)
 ├── upstream/                 Complete original sources, pinned submodules (01–19, except 15 vendored-only)
 └── scripts/
     ├── clone-all.sh
@@ -591,6 +600,7 @@ Real tasks rarely belong to one domain. These combinations are the intended merg
 | New mobile app | Premium App Design + UI UX Pro Max + Superpowers | Calm design, a real design system, engineered delivery |
 | Landing page that converts | Hallmark + Impeccable + Unslop | Distinctive identity, polished craft, clean copy |
 | Product launch video | HyperFrames + Premium App Design | Motion and montage in the product's visual language |
+| Roblox / What If / cartoon YouTube video | Maven Video Skills + HyperFrames | Viral-style animation kit plus montage, motion and captions |
 | Architecture proposal | Archify + Superpowers | Clear diagrams with a verified plan |
 | Secure release | Security Audit + Superpowers + Ponytail | Findings fixed simply, then verified |
 | Long-running project | claude-mem + Superpowers | Memory across sessions with disciplined process |
@@ -654,6 +664,7 @@ Each collection keeps its own license. This repository is a curated aggregation 
 | Apache-2.0 | Impeccable, HyperFrames, claude-mem, Reverse Engineering, Official Document Skills |
 | Apache-2.0 with MIT parts | Archify |
 | CC-BY-4.0 | Unslop |
+| Free via channel, no explicit license | Maven Video Skills (Maven's own skills; bundled extras keep MIT/Apache-2.0) |
 
 Full attribution, pinned commits, and per-collection notes: [`NOTICE.md`](NOTICE.md) and [`manifest.json`](manifest.json). Third-party names belong to their owners; this project is not affiliated with them.
 
@@ -685,7 +696,7 @@ Yes. Copy any single folder from `skills/` into your agent's skills directory, o
 <details>
 <summary><strong>Is the all-in-one file really complete?</strong></summary>
 
-Yes. It contains the verbatim full text of 517 unique skills, in collection order, each with source, path, pinned commit, and license. Identical upstream duplicates are included once with all duplicate paths noted.
+Yes. It contains the verbatim full text of 601 unique skills, in collection order, each with source, path, pinned commit, and license. Identical upstream duplicates are included once with all duplicate paths noted.
 
 </details>
 

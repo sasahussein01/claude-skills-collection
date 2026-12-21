@@ -1,0 +1,49 @@
+{
+  "fps": 60,
+  "shots": [
+    {
+      "set": "park",
+      "seconds": 2,
+      "camera": "wide",
+      "actors": [
+        {
+          "id": "zayd",
+          "action": "surprise",
+          "mood": "curious"
+        },
+        {
+          "id": "noura",
+          "action": "wave"
+        }
+      ]
+    },
+    {
+      "set": "park",
+      "seconds": 1.5,
+      "camera": "push",
+      "actors": [
+        {
+          "id": "zayd",
+          "action": "nod"
+        }
+      ]
+    }
+  ],
+  "captions": [
+    [
+      0,
+      0.95,
+      "منو وصل؟"
+    ],
+    [
+      1,
+      1.95,
+      "جدّتي!"
+    ],
+    [
+      2.05,
+      3.45,
+      "هلا بيچ"
+    ]
+  ]
+}

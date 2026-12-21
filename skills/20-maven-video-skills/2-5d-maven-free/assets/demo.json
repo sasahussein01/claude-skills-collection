@@ -1,0 +1,71 @@
+{
+  "fps": 60,
+  "shots": [
+    {
+      "set": "clinic",
+      "seconds": 1.5,
+      "camera": "push",
+      "actors": [
+        {
+          "id": "lina",
+          "action": "wave"
+        }
+      ]
+    },
+    {
+      "set": "cafe",
+      "seconds": 1.5,
+      "camera": "slide",
+      "actors": [
+        {
+          "id": "omar",
+          "action": "present"
+        }
+      ]
+    },
+    {
+      "set": "classroom",
+      "seconds": 1.5,
+      "camera": "wide",
+      "actors": [
+        {
+          "id": "sara",
+          "action": "point"
+        }
+      ]
+    },
+    {
+      "set": "home",
+      "seconds": 1.5,
+      "camera": "close",
+      "actors": [
+        {
+          "id": "noura",
+          "action": "nod"
+        }
+      ]
+    },
+    {
+      "set": "office",
+      "seconds": 1.5,
+      "camera": "pull",
+      "actors": [
+        {
+          "id": "karim",
+          "action": "think"
+        }
+      ]
+    },
+    {
+      "set": "park",
+      "seconds": 1.5,
+      "camera": "wide",
+      "actors": [
+        {
+          "id": "zayd",
+          "action": "walk"
+        }
+      ]
+    }
+  ]
+}

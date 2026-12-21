@@ -1,0 +1,4 @@
+interface:
+  display_name: "2.5D Maven FREE"
+  short_description: "Make cel-shaded shorts with six actors and six sets"
+  default_prompt: "Use $2-5d-maven-free to turn my narration into a vertical cel-shaded short."
