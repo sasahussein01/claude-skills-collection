@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-label="How routing works">
+  <rect width="1280" height="520" rx="28" fill="#F8F9FB"/>
+  <g font-family="-apple-system, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">
+    <text x="64" y="66" font-size="30" font-weight="700" fill="#191C20">How an agent uses this repository</text>
+    <text x="64" y="100" font-size="18" fill="#5C6370">One link in. The master skill routes. The right skill executes.</text>
+
+    <g>
+      <rect x="64" y="196" width="220" height="128" rx="28" fill="#FFFFFF" stroke="#E1E5EC"/>
+      <text x="174" y="248" text-anchor="middle" font-size="22" font-weight="700" fill="#191C20">Your task</text>
+      <text x="174" y="280" text-anchor="middle" font-size="16" fill="#5C6370">design · video · code</text>
+      <text x="174" y="302" text-anchor="middle" font-size="16" fill="#5C6370">security · memory</text>
+    </g>
+    <path d="M300 260 H392" stroke="#2F6FE4" stroke-width="3" stroke-linecap="round"/>
+    <path d="M380 248 L396 260 L380 272" fill="none" stroke="#2F6FE4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g>
+      <rect x="412" y="176" width="260" height="168" rx="32" fill="#2F6FE4"/>
+      <text x="542" y="238" text-anchor="middle" font-size="24" font-weight="700" fill="#FFFFFF">Master SKILL.md</text>
+      <text x="542" y="272" text-anchor="middle" font-size="16" fill="#DCE8FF">classifies the task</text>
+      <text x="542" y="296" text-anchor="middle" font-size="16" fill="#DCE8FF">routes to the right skill</text>
+    </g>
+    <path d="M688 260 H780" stroke="#2F6FE4" stroke-width="3" stroke-linecap="round"/>
+    <path d="M768 248 L784 260 L768 272" fill="none" stroke="#2F6FE4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g font-size="17" font-weight="600" fill="#191C20">
+      <rect x="800" y="128" width="416" height="52" rx="26" fill="#FFFFFF" stroke="#E1E5EC"/>
+      <text x="828" y="161">Premium App Design — calm UI</text>
+      <rect x="800" y="192" width="416" height="52" rx="26" fill="#FFFFFF" stroke="#E1E5EC"/>
+      <text x="828" y="225">HyperFrames — video and montage</text>
+      <rect x="800" y="256" width="416" height="52" rx="26" fill="#FFFFFF" stroke="#E1E5EC"/>
+      <text x="828" y="289">Security Audit — safe by default</text>
+      <rect x="800" y="320" width="416" height="52" rx="26" fill="#FFFFFF" stroke="#E1E5EC"/>
+      <text x="828" y="353">Superpowers — engineering workflow</text>
+      <rect x="800" y="384" width="416" height="52" rx="26" fill="#FFFFFF" stroke="#E1E5EC"/>
+      <text x="828" y="417">claude-mem — memory and context</text>
+    </g>
+    <text x="64" y="472" font-size="16" fill="#5C6370">The agent reads the routed skill in full, combines skills when a task spans domains, then executes and verifies.</text>
+  </g>
+</svg>

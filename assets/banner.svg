@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Claude Skills Collection">
+  <defs>
+    <linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8F9FB"/>
+      <stop offset="0.55" stop-color="#F2F5FA"/>
+      <stop offset="1" stop-color="#DCE8FF"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F6FE4"/>
+      <stop offset="1" stop-color="#7AA7F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="420" fill="url(#horizon)"/>
+  <circle cx="1085" cy="86" r="150" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="1150" cy="330" r="190" fill="#FFFFFF" opacity="0.35"/>
+  <g transform="translate(96 92)">
+    <rect x="0" y="0" width="72" height="72" rx="22" fill="url(#mark)"/>
+    <path d="M36 16 L41 31 L56 36 L41 41 L36 56 L31 41 L16 36 L31 31 Z" fill="#FFFFFF"/>
+  </g>
+  <text x="96" y="228" font-family="-apple-system, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1" fill="#191C20">Claude Skills Collection</text>
+  <text x="98" y="272" font-family="-apple-system, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="25" fill="#5C6370">13 collections · 185 skills · one master skill for AI agents</text>
+  <g font-family="-apple-system, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600">
+    <g transform="translate(96 308)"><rect width="118" height="40" rx="20" fill="#FFFFFF"/><text x="59" y="26" text-anchor="middle" fill="#2F6FE4">Design</text></g>
+    <g transform="translate(228 308)"><rect width="104" height="40" rx="20" fill="#FFFFFF"/><text x="52" y="26" text-anchor="middle" fill="#2F6FE4">Video</text></g>
+    <g transform="translate(346 308)"><rect width="124" height="40" rx="20" fill="#FFFFFF"/><text x="62" y="26" text-anchor="middle" fill="#2F6FE4">Security</text></g>
+    <g transform="translate(484 308)"><rect width="158" height="40" rx="20" fill="#FFFFFF"/><text x="79" y="26" text-anchor="middle" fill="#2F6FE4">Engineering</text></g>
+    <g transform="translate(656 308)"><rect width="118" height="40" rx="20" fill="#FFFFFF"/><text x="59" y="26" text-anchor="middle" fill="#2F6FE4">Memory</text></g>
+  </g>
+</svg>

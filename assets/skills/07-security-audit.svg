@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Security Audit">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8F9FB"/><stop offset="0.58" stop-color="#F3F5F8"/><stop offset="1" stop-color="#D8F0E4"/></linearGradient></defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <circle cx="1160" cy="36" r="130" fill="#FFFFFF" opacity="0.4"/>
+  <g font-family="-apple-system, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">
+    <text x="84" y="86" font-size="19" font-weight="700" letter-spacing="3" fill="#1E8E5A">COLLECTION 07 / 13</text>
+    <text x="82" y="152" font-size="52" font-weight="700" letter-spacing="-1" fill="#191C20">Security Audit</text>
+    <text x="84" y="196" font-size="23" fill="#5C6370">Structured security review, safe by default</text>
+    <text x="84" y="234" font-size="22" fill="#5C6370">مراجعة أمنية منظمة وآمنة</text>
+    <g transform="translate(84 282)"><rect width="84" height="38" rx="19" fill="#FFFFFF"/><text x="42.0" y="25" text-anchor="middle" font-size="16" font-weight="600" fill="#1E8E5A">Audit</text></g><g transform="translate(182 282)"><rect width="104" height="38" rx="19" fill="#FFFFFF"/><text x="52.0" y="25" text-anchor="middle" font-size="16" font-weight="600" fill="#1E8E5A">Threats</text></g><g transform="translate(300 282)"><rect width="84" height="38" rx="19" fill="#FFFFFF"/><text x="42.0" y="25" text-anchor="middle" font-size="16" font-weight="600" fill="#1E8E5A">Fixes</text></g>
+  </g>
+  <circle cx="1035" cy="180" r="118" fill="#FFFFFF" opacity="0.55"/><circle cx="1035" cy="180" r="88" fill="#D8F0E4"/><path d="M1035 114 L1089 138 V188 C1089 224 1063 242 1035 252 C1007 242 981 224 981 188 V138 Z" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="6"/><path d="M1011 182 L1029 202 L1063 158" fill="none" stroke="#1E8E5A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

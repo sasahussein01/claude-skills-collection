@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="find-skills">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8F9FB"/><stop offset="0.58" stop-color="#F3F5F8"/><stop offset="1" stop-color="#DCE6F4"/></linearGradient></defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <circle cx="1160" cy="36" r="130" fill="#FFFFFF" opacity="0.4"/>
+  <g font-family="-apple-system, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">
+    <text x="84" y="86" font-size="19" font-weight="700" letter-spacing="3" fill="#3D5E96">COLLECTION 12 / 13</text>
+    <text x="82" y="152" font-size="52" font-weight="700" letter-spacing="-1" fill="#191C20">find-skills</text>
+    <text x="84" y="196" font-size="23" fill="#5C6370">Discover and install the missing skill</text>
+    <text x="84" y="234" font-size="22" fill="#5C6370">اكتشاف وتثبيت السكيل الناقصة</text>
+    <g transform="translate(84 282)"><rect width="114" height="38" rx="19" fill="#FFFFFF"/><text x="57.0" y="25" text-anchor="middle" font-size="16" font-weight="600" fill="#3D5E96">Discover</text></g><g transform="translate(212 282)"><rect width="104" height="38" rx="19" fill="#FFFFFF"/><text x="52.0" y="25" text-anchor="middle" font-size="16" font-weight="600" fill="#3D5E96">Install</text></g><g transform="translate(330 282)"><rect width="74" height="38" rx="19" fill="#FFFFFF"/><text x="37.0" y="25" text-anchor="middle" font-size="16" font-weight="600" fill="#3D5E96">Grow</text></g>
+  </g>
+  <circle cx="1035" cy="180" r="118" fill="#FFFFFF" opacity="0.55"/><circle cx="1035" cy="180" r="88" fill="#DCE6F4"/><circle cx="1021" cy="166" r="52" fill="#FFFFFF" stroke="#3D5E96" stroke-width="8"/><path d="M1059 204 L1101 246" stroke="#3D5E96" stroke-width="13" stroke-linecap="round"/><path d="M1021 142 L1027 160 L1045 166 L1027 172 L1021 190 L1015 172 L997 166 L1015 160 Z" fill="#3D5E96"/>
+</svg>

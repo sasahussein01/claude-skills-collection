@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Hallmark">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8F9FB"/><stop offset="0.58" stop-color="#F3F5F8"/><stop offset="1" stop-color="#F6E1D8"/></linearGradient></defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <circle cx="1160" cy="36" r="130" fill="#FFFFFF" opacity="0.4"/>
+  <g font-family="-apple-system, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">
+    <text x="84" y="86" font-size="19" font-weight="700" letter-spacing="3" fill="#B4573A">COLLECTION 03 / 13</text>
+    <text x="82" y="152" font-size="52" font-weight="700" letter-spacing="-1" fill="#191C20">Hallmark</text>
+    <text x="84" y="196" font-size="23" fill="#5C6370">Distinctive identity and editorial design</text>
+    <text x="84" y="234" font-size="22" fill="#5C6370">هوية بصرية مميزة وتصميم تحريري</text>
+    <g transform="translate(84 282)"><rect width="114" height="38" rx="19" fill="#FFFFFF"/><text x="57.0" y="25" text-anchor="middle" font-size="16" font-weight="600" fill="#B4573A">Identity</text></g><g transform="translate(212 282)"><rect width="124" height="38" rx="19" fill="#FFFFFF"/><text x="62.0" y="25" text-anchor="middle" font-size="16" font-weight="600" fill="#B4573A">Editorial</text></g><g transform="translate(350 282)"><rect width="104" height="38" rx="19" fill="#FFFFFF"/><text x="52.0" y="25" text-anchor="middle" font-size="16" font-weight="600" fill="#B4573A">Landing</text></g>
+  </g>
+  <circle cx="1035" cy="180" r="118" fill="#FFFFFF" opacity="0.55"/><circle cx="1035" cy="180" r="88" fill="#F6E1D8"/><path d="M1035 112 L1087 180 L1035 248 L983 180 Z" fill="none" stroke="#B4573A" stroke-width="7"/><circle cx="1035" cy="180" r="15" fill="#B4573A"/>
+</svg>

@@ -1,0 +1,173 @@
+# Agent prompts — رسائل جاهزة لأي وكيل
+
+Copy one message, replace the bracketed task, and send it to any AI agent.
+The repository is public, so the agent can read everything from the link.
+
+انسخ رسالة واحدة، بدّل المهمة اللي بين القوسين، وابعتها لأي وكيل.
+الريبو عام، فالوكيل يقدر يقرأ كل حاجة من الرابط.
+
+Master skill direct link:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+---
+
+## 1) General — عامة لأي مهمة
+
+```text
+افتح رابط السكيل الجامعة ده واقراه كاملًا الأول:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+بعدين اتبع جدول التوجيه اللي فيه، وافتح السكيل المناسبة لمهمتي من نفس
+الريبو واقراها كاملة بملفاتها المساندة قبل ما تنفذ. لو المهمة بتمس أكتر
+من مجال، ادمج السكيلات المناسبة. ما تلخصش السكيل وما تتخطاش خطواتها،
+ونفذ المهمة دي للآخر وتحقق من النتيجة:
+
+[اكتب مهمتك هنا]
+```
+
+```text
+Open this master skill and read it in full first:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+Follow its routing table, open the skill that matches my task in the same
+repository, read it completely with its supporting files, then execute my
+task to the end and verify the result. If the task spans domains, combine
+the routed skills.
+
+My task: [write your task here]
+```
+
+---
+
+## 2) App design — تصميم برامج وواجهات
+
+```text
+افتح السكيل الجامعة دي واقراها كاملة الأول:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+مهمتي تصميم برنامج/واجهة. اقرأ
+skills/13-premium-app-design/SKILL.md كاملة الأول، وبعدها سكيلات التصميم
+المتخصصة اللي هتوجهك ليها. صمم بهدوء ودقة زي فرق الشركات العالمية:
+مساحات بيضاء، لون مميز واحد، خطوط تقود التصميم، حالات كاملة، RTL
+وإمكانية وصول. اسألني عن ستايل التصميم الأول لو ما اخترتش، وبعدين
+ابني وتحقق.
+
+فكرة البرنامج: [اكتب فكرتك هنا]
+```
+
+```text
+Open this master skill and read it in full first:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+My task is app/software design. Read
+skills/13-premium-app-design/SKILL.md completely first, then the design
+specialists it routes you to. Design calmly and precisely, like a global
+product team: whitespace, one accent, typography-led, complete states,
+RTL and accessibility included. Ask me about the design style first if I
+have not chosen one, then build and verify.
+
+My app idea: [write your idea here]
+```
+
+---
+
+## 3) Video and montage — مونتاج وفيديو
+
+```text
+افتح السكيل الجامعة دي واقراها كاملة الأول:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+مهمتي مونتاج/فيديو. اتبع توجيه الفيديو، واقرأ سكيلات HyperFrames
+وملفاتها المساندة كاملة قبل التنفيذ، بما فيها الحركة والكابشن والميديا
+حسب الحاجة. نفذ للآخر وتحقق من الفيديو النهائي.
+
+فكرة الفيديو: [اكتب فكرتك هنا]
+```
+
+```text
+Open this master skill and read it in full first:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+My task is video/montage. Follow the video routing, read the HyperFrames
+skills completely, then produce the video and verify the final file.
+
+My video idea: [write your idea here]
+```
+
+---
+
+## 4) Engineering — تطوير وبرمجة
+
+```text
+افتح السكيل الجامعة دي واقراها كاملة الأول:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+مهمتي تطوير/برمجة. اتبع توجيه منهجية التطوير، واقرأ Superpowers
+وسكيلات Matt Pocock المناسبة كاملة قبل التنفيذ، وطبق التخطيط والاختبار
+والتحقق من غير تعقيد زائد. نفذ للآخر.
+
+مهمة البرمجة: [اكتب مهمتك هنا]
+```
+
+```text
+Open this master skill and read it in full first:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+My task is engineering/programming. Follow the engineering routing, read
+Superpowers and the relevant Matt Pocock skills completely, plan, build,
+test, and verify without over-engineering.
+
+My task: [write your task here]
+```
+
+---
+
+## 5) Security review — مراجعة أمنية
+
+```text
+افتح السكيل الجامعة دي واقراها كاملة الأول:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+مهمتي مراجعة أمنية. اتبع توجيه الأمان، واقرأ سكيل Security Audit كاملة
+قبل التنفيذ، وراجع أي سكربت قبل تشغيله. اكتب النتائج مرتبة حسب
+الخطورة مع طريقة الإصلاح.
+
+نطاق المراجعة: [اكتب المشروع أو النطاق هنا]
+```
+
+```text
+Open this master skill and read it in full first:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+My task is a security review. Follow the security routing, read the
+Security Audit skill completely, review any script before running it, and
+report findings ordered by severity with fixes.
+
+Scope: [write the project or scope here]
+```
+
+---
+
+## 6) Memory — ذاكرة وسياق
+
+```text
+افتح السكيل الجامعة دي واقراها كاملة الأول:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+مهمتي محتاجة ذاكرة وسياق طويل. اتبع توجيه الذاكرة، واقرأ سكيلات
+claude-mem المناسبة كاملة، واسترجع السياق المهم قبل ما تكمل، وسجل
+القرارات الجديدة عشان ما تضيعش.
+
+المهمة: [اكتب مهمتك هنا]
+```
+
+```text
+Open this master skill and read it in full first:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+My task needs long-term memory and context. Follow the memory routing,
+read the relevant claude-mem skills completely, recall the important
+context before continuing, and record new decisions so they are not lost.
+
+My task: [write your task here]
+```

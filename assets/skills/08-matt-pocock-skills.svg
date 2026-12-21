@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Matt Pocock Skills">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8F9FB"/><stop offset="0.58" stop-color="#F3F5F8"/><stop offset="1" stop-color="#F7E8C8"/></linearGradient></defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <circle cx="1160" cy="36" r="130" fill="#FFFFFF" opacity="0.4"/>
+  <g font-family="-apple-system, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">
+    <text x="84" y="86" font-size="19" font-weight="700" letter-spacing="3" fill="#8A5A00">COLLECTION 08 / 13</text>
+    <text x="82" y="152" font-size="52" font-weight="700" letter-spacing="-1" fill="#191C20">Matt Pocock Skills</text>
+    <text x="84" y="196" font-size="23" fill="#5C6370">Practical engineering, TDD and triage</text>
+    <text x="84" y="234" font-size="22" fill="#5C6370">هندسة عملية واختبار وفرز مهام</text>
+    <g transform="translate(84 282)"><rect width="144" height="38" rx="19" fill="#FFFFFF"/><text x="72.0" y="25" text-anchor="middle" font-size="16" font-weight="600" fill="#8A5A00">Engineering</text></g><g transform="translate(242 282)"><rect width="64" height="38" rx="19" fill="#FFFFFF"/><text x="32.0" y="25" text-anchor="middle" font-size="16" font-weight="600" fill="#8A5A00">TDD</text></g><g transform="translate(320 282)"><rect width="94" height="38" rx="19" fill="#FFFFFF"/><text x="47.0" y="25" text-anchor="middle" font-size="16" font-weight="600" fill="#8A5A00">Triage</text></g>
+  </g>
+  <circle cx="1035" cy="180" r="118" fill="#FFFFFF" opacity="0.55"/><circle cx="1035" cy="180" r="88" fill="#F7E8C8"/><path d="M995 242 V170 C995 136 1041 150 1069 126" fill="none" stroke="#8A5A00" stroke-width="7" stroke-linecap="round"/><circle cx="995" cy="242" r="15" fill="#8A5A00"/><circle cx="995" cy="170" r="13" fill="#FFFFFF" stroke="#8A5A00" stroke-width="5"/><circle cx="1075" cy="122" r="15" fill="#8A5A00"/>
+</svg>
