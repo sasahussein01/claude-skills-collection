@@ -1,0 +1,10 @@
+{
+  "name": "premium_dark",
+  "description": "Low, warm, spacious, restrained. Fewer/lower highs, long tail, strong depth layer. Good for luxury, finance, automotive, cinematic SaaS.",
+  "transpose": -5,
+  "main_gain_db": -1, "depth_gain_db": 2, "depth_enabled": true,
+  "reverb": {"long_rt": 3.0, "long_wet": 1.1, "short_rt": 0.35, "short_wet": 0.7},
+  "pad_db": -22, "pad_lowpass": 1100,
+  "voice": {"wood": 0.5, "bright": 0.6, "bell_detune": 0.002},
+  "master": {"hp": 50, "lp": 9500, "lufs": -17, "limit": 0.84}
+}

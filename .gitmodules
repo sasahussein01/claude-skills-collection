@@ -49,3 +49,6 @@
 [submodule "upstream/19-official-document-skills"]
 	path = upstream/19-official-document-skills
 	url = https://github.com/anthropics/skills.git
+[submodule "upstream/20-resolui-motion-sound"]
+	path = upstream/20-resolui-motion-sound
+	url = https://github.com/Aymendjmax/Resol-ui-motion-sound-skill.git

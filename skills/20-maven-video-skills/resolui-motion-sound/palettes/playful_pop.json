@@ -1,0 +1,10 @@
+{
+  "name": "playful_pop",
+  "description": "Bouncy, friendly, brighter and higher; short tail so every pop is crisp. Good for consumer apps, kids, creative tools, social.",
+  "transpose": 5,
+  "main_gain_db": 1, "depth_gain_db": -2, "depth_enabled": true,
+  "reverb": {"long_rt": 1.1, "long_wet": 0.7, "short_rt": 0.2, "short_wet": 0.6},
+  "pad_db": -28, "pad_lowpass": 2200,
+  "voice": {"wood": 0.8, "bright": 1.2, "bell_detune": 0.003},
+  "master": {"hp": 60, "lp": 15000, "lufs": -15.5, "limit": 0.84}
+}

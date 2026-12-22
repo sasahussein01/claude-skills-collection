@@ -1,0 +1,10 @@
+{
+  "name": "soft_gear",
+  "description": "DEFAULT. Soft, rounded, 'perfect new gear' feel: woody detents + glass bells + warm low layer. D-major pentatonic.",
+  "transpose": 0,
+  "main_gain_db": 0, "depth_gain_db": 0, "depth_enabled": true,
+  "reverb": {"long_rt": 2.0, "long_wet": 1.0, "short_rt": 0.28, "short_wet": 0.75},
+  "pad_db": -23, "pad_lowpass": 1500,
+  "voice": {"wood": 0.6, "bright": 1.0, "bell_detune": 0.0025},
+  "master": {"hp": 55, "lp": 14500, "lufs": -16.5, "limit": 0.84}
+}

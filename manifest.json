@@ -4,10 +4,10 @@
  "master_skill": "SKILL.md",
  "all_in_one_skill": "skills/00-all-in-one/SKILL.md",
  "all_skills_full_text": "skills/00-all-in-one/references/ALL-SKILLS-FULL-TEXT.md",
- "skill_md_total": 626,
- "skill_md_unique": 601,
- "vendored_files": 6406,
- "vendored_bytes": 248212455,
+ "skill_md_total": 627,
+ "skill_md_unique": 602,
+ "vendored_files": 6432,
+ "vendored_bytes": 248381038,
  "exclusions_over_95mb": [],
  "repos": [
   {
@@ -858,17 +858,17 @@
   {
    "order": 20,
    "slug": "20-maven-video-skills",
-   "name": "Maven Video Skills",
-   "topic": "مونتاج وصنع فيديوهات: روبلوكس، ماذا لو، كرتون 2.5D، أنيميشن، خرائط، ريلز / video & montage creation (Roblox, What If, 2.5D cartoon, animation, maps, reels)",
+   "name": "Maven Video Skills + Resolui",
+   "topic": "مونتاج وصنع فيديوهات: روبلوكس، ماذا لو، كرتون 2.5D، أنيميشن، خرائط، ريلز، تصميم صوت ومؤثرات للفيديو / video & montage creation + motion sound design (Roblox, What If, 2.5D cartoon, animation, maps, reels, SFX)",
    "source_url": "https://t.me/Maveniq",
    "download_url": "https://dagreatmeevo-svg.github.io/maven/",
    "pinned_sha": null,
-   "license": "Free via channel, no explicit license (bundled extras MIT/Apache-2.0)",
+   "license": "Free via channel, no explicit license (bundled extras MIT/Apache-2.0); Resolui MIT",
    "submodule_path": null,
    "vendored_path": "skills/20-maven-video-skills",
-   "vendored_files": 1464,
-   "vendored_bytes": 113171785,
-   "skill_md_count": 85,
+   "vendored_files": 1490,
+   "vendored_bytes": 113340368,
+   "skill_md_count": 86,
    "vendored_skill_paths": [
     "skills/20-maven-video-skills/2-5d-maven-free/SKILL.md",
     "skills/20-maven-video-skills/maven-3d/SKILL.md",
@@ -954,10 +954,23 @@
     "skills/20-maven-video-skills/maven-reels/extras/remocn/plugins/remocn/skills/video/SKILL.md",
     "skills/20-maven-video-skills/maven-reels/extras/skill-creator/SKILL.md",
     "skills/20-maven-video-skills/maven-toon/SKILL.md",
-    "skills/20-maven-video-skills/what-if-free-skill/SKILL.md"
+    "skills/20-maven-video-skills/what-if-free-skill/SKILL.md",
+    "skills/20-maven-video-skills/resolui-motion-sound/SKILL.md"
    ],
    "collected": "2026-12-21",
-   "notes": "Free public skills from Maven Telegram channel posts and official free-downloads page; paid PRO offers excluded; duplicate skill-creator identical to collection 19."
+   "notes": "Free public skills from Maven Telegram channel posts and official free-downloads page; paid PRO offers excluded; duplicate skill-creator identical to collection 19.",
+   "additional_sources": [
+    {
+     "name": "Resolui motion sound",
+     "source_url": "https://github.com/Aymendjmax/Resol-ui-motion-sound-skill",
+     "pinned_sha": "66e52e8e8bd4f834c93bee5ebd65d6f348c0e802",
+     "license": "MIT",
+     "submodule_path": "upstream/20-resolui-motion-sound",
+     "vendored_path": "skills/20-maven-video-skills/resolui-motion-sound",
+     "vendored_files": 26,
+     "skill_md_count": 1
+    }
+   ]
   }
  ]
 }

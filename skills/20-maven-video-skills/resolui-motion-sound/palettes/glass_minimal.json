@@ -1,0 +1,10 @@
+{
+  "name": "glass_minimal",
+  "description": "Airy, clean, Apple-like. More glass/bell, almost no wood, long gentle tail, depth layer very light. Good for fintech, productivity, health.",
+  "transpose": 3,
+  "main_gain_db": 0, "depth_gain_db": -4, "depth_enabled": true,
+  "reverb": {"long_rt": 2.6, "long_wet": 1.2, "short_rt": 0.3, "short_wet": 0.7},
+  "pad_db": -26, "pad_lowpass": 1800,
+  "voice": {"wood": 0.25, "bright": 1.3, "bell_detune": 0.004},
+  "master": {"hp": 60, "lp": 16000, "lufs": -16.5, "limit": 0.84}
+}

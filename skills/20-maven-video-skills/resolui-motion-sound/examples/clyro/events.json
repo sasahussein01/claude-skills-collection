@@ -1,0 +1,1514 @@
+{
+ "meta": {
+  "name": "Clyro 17s product ad",
+  "duration": 17.482,
+  "fps": 30,
+  "palette": "soft_gear",
+  "seed": 2026,
+  "notes": "Sound map used for the Clyro ad (v2 = main + depth layer). t = seconds on the video timeline; for reverse:true events t is the END (hit) time."
+ },
+ "pad": {
+  "chords": {
+   "A": {
+    "notes": [
+     "D3",
+     "A3",
+     "E4",
+     "F#4"
+    ],
+    "gate": [
+     [
+      0,
+      1
+     ],
+     [
+      5.2,
+      1
+     ],
+     [
+      5.9,
+      0
+     ],
+     [
+      12.6,
+      0
+     ],
+     [
+      13.4,
+      1
+     ],
+     [
+      30,
+      1
+     ]
+    ]
+   },
+   "B": {
+    "notes": [
+     "B2",
+     "F#3",
+     "D4",
+     "A4"
+    ],
+    "gate": [
+     [
+      0,
+      0
+     ],
+     [
+      5.2,
+      0
+     ],
+     [
+      5.9,
+      1
+     ],
+     [
+      7.0,
+      1
+     ],
+     [
+      7.7,
+      0
+     ],
+     [
+      30,
+      0
+     ]
+    ]
+   },
+   "C": {
+    "notes": [
+     "G3",
+     "D4",
+     "A4",
+     "B4"
+    ],
+    "gate": [
+     [
+      0,
+      0
+     ],
+     [
+      7.0,
+      0
+     ],
+     [
+      7.7,
+      1
+     ],
+     [
+      12.6,
+      1
+     ],
+     [
+      13.4,
+      0
+     ],
+     [
+      30,
+      0
+     ]
+    ]
+   }
+  },
+  "level": [
+   [
+    0,
+    0
+   ],
+   [
+    1.2,
+    0.45
+   ],
+   [
+    2.2,
+    0.5
+   ],
+   [
+    2.52,
+    0.95
+   ],
+   [
+    3.2,
+    0.55
+   ],
+   [
+    4.8,
+    0.75
+   ],
+   [
+    5.34,
+    1.0
+   ],
+   [
+    5.8,
+    0.45
+   ],
+   [
+    7.0,
+    0.45
+   ],
+   [
+    7.45,
+    0.65
+   ],
+   [
+    8.2,
+    0.55
+   ],
+   [
+    12.6,
+    0.6
+   ],
+   [
+    13.7,
+    0.75
+   ],
+   [
+    14.86,
+    1.0
+   ],
+   [
+    15.6,
+    0.7
+   ],
+   [
+    17.0,
+    0.35
+   ],
+   [
+    17.5,
+    0.15
+   ],
+   [
+    30,
+    0
+   ]
+  ]
+ },
+ "events": [
+  {
+   "t": 0.0,
+   "fx": "whoosh",
+   "db": -34,
+   "_c": "breath-in as text fades up",
+   "dur": 0.5,
+   "f0": 600,
+   "f1": 2200,
+   "peak": 0.6
+  },
+  {
+   "t": 0,
+   "fx": "ratchet_decel",
+   "db": -29,
+   "_c": "decelerating ratchet -> lock",
+   "end_t": 14.86,
+   "note": "D6",
+   "db0": -29,
+   "db1": -24,
+   "dt0": 0.085,
+   "ratio": 0.8,
+   "min_dt": 0.011,
+   "vel0": 0.3,
+   "vel1": 0.65
+  },
+  {
+   "t": 0.1,
+   "fx": "bell",
+   "db": -23,
+   "_c": "opening tone (tonic)",
+   "note": "D4",
+   "dur": 2.4,
+   "rv": 0.55
+  },
+  {
+   "t": 0.17,
+   "fx": "detent",
+   "db": -26,
+   "_c": "first soft tick",
+   "note": "A4",
+   "vel": 0.5,
+   "rs": 0.2
+  },
+  {
+   "t": 0.72,
+   "fx": "detent",
+   "db": -27,
+   "_c": "'that' appears",
+   "note": "B4",
+   "vel": 0.45,
+   "pan": 0.05,
+   "rs": 0.2
+  },
+  {
+   "t": 0.9,
+   "fx": "pop",
+   "db": -20,
+   "_c": "'builds' pill pops in",
+   "note": "E5",
+   "rs": 0.25
+  },
+  {
+   "t": 0.9,
+   "fx": "detent",
+   "db": -22,
+   "_c": "pill detent",
+   "note": "E5",
+   "vel": 0.7,
+   "rv": 0.2
+  },
+  {
+   "t": 0.9,
+   "fx": "tock",
+   "db": -27,
+   "_c": "body under the pill",
+   "layer": "depth",
+   "note": "D3",
+   "rs": 0.15
+  },
+  {
+   "t": 0.915,
+   "fx": "bell",
+   "db": -36,
+   "_c": "pill sparkle",
+   "note": "E6",
+   "dur": 1.0,
+   "pan": 0.1,
+   "rv": 0.5
+  },
+  {
+   "t": 1.45,
+   "fx": "pop",
+   "db": -19,
+   "_c": "mascot icon pops into pill",
+   "note": "A5",
+   "rs": 0.25
+  },
+  {
+   "t": 1.45,
+   "fx": "tock",
+   "db": -27,
+   "_c": "body under the mascot",
+   "layer": "depth",
+   "note": "A3",
+   "rs": 0.15
+  },
+  {
+   "t": 1.455,
+   "fx": "bell",
+   "db": -24,
+   "_c": "mascot bell",
+   "note": "A5",
+   "dur": 1.4,
+   "rv": 0.5
+  },
+  {
+   "t": 1.49,
+   "fx": "bell",
+   "db": -34,
+   "_c": "mascot sparkle",
+   "note": "D6",
+   "dur": 1.0,
+   "pan": 0.15,
+   "rv": 0.5
+  },
+  {
+   "t": 1.62,
+   "fx": "whoosh",
+   "db": -36,
+   "_c": "'itself.' slides right",
+   "dur": 0.35,
+   "f0": 2200,
+   "f1": 4500,
+   "peak": 0.5,
+   "pan": [
+    -0.3,
+    0.3
+   ]
+  },
+  {
+   "t": 1.77,
+   "fx": "detent",
+   "db": -27,
+   "_c": "'itself.' lands",
+   "note": "D5",
+   "vel": 0.6,
+   "pan": 0.1,
+   "rs": 0.2
+  },
+  {
+   "t": 1.77,
+   "fx": "tock",
+   "db": -33,
+   "_c": "",
+   "layer": "depth",
+   "note": "G3",
+   "dur": 0.3,
+   "rs": 0.12
+  },
+  {
+   "t": 2.08,
+   "fx": "whoosh",
+   "db": -18,
+   "_c": "pill expands to fill the screen",
+   "dur": 0.5,
+   "f0": 400,
+   "f1": 3800,
+   "peak": 0.8,
+   "pan": [
+    -0.15,
+    0.15
+   ],
+   "rv": 0.25
+  },
+  {
+   "t": 2.52,
+   "fx": "chord",
+   "db": -28,
+   "_c": "reverse shimmer INTO the cut (t = end time)",
+   "notes": [
+    "D5",
+    "A5",
+    "F#6"
+   ],
+   "dur": 0.55,
+   "reverse": true,
+   "rv": 0.3
+  },
+  {
+   "t": 2.52,
+   "fx": "thump",
+   "db": -21,
+   "_c": "soft cushion at the cut"
+  },
+  {
+   "t": 2.52,
+   "fx": "detent",
+   "db": -20,
+   "_c": "cut detent",
+   "note": "D5",
+   "vel": 0.8,
+   "rs": 0.2
+  },
+  {
+   "t": 2.53,
+   "fx": "chord",
+   "db": -24,
+   "_c": "bloom after the cut",
+   "notes": [
+    "A5",
+    "E6"
+   ],
+   "dur": 2.2,
+   "rv": 0.65
+  },
+  {
+   "t": 0,
+   "fx": "typed",
+   "db": -25,
+   "_c": "'sells'",
+   "times": [
+    2.6,
+    2.68,
+    2.76,
+    2.82,
+    2.88
+   ],
+   "pool": [
+    "E5",
+    "F#5",
+    "A5"
+   ],
+   "lock_note": "A5",
+   "lock_t": 2.9,
+   "lock_bell_note": "A6"
+  },
+  {
+   "t": 2.9,
+   "fx": "tock",
+   "db": -28,
+   "_c": "low lock: sells",
+   "layer": "depth",
+   "note": "D3",
+   "rs": 0.15
+  },
+  {
+   "t": 3.34,
+   "fx": "whoosh",
+   "db": -35,
+   "_c": "list scrolls up",
+   "dur": 0.32,
+   "f0": 1500,
+   "f1": 3500,
+   "peak": 0.5,
+   "pan": [
+    -0.2,
+    0.1
+   ]
+  },
+  {
+   "t": 0,
+   "fx": "typed",
+   "db": -25,
+   "_c": "'automates'",
+   "t_start": 3.44,
+   "t_end": 3.74,
+   "count": 9,
+   "pool": [
+    "F#5",
+    "A5",
+    "B5"
+   ],
+   "lock_note": "B5",
+   "lock_t": 3.78,
+   "lock_bell_note": "B5"
+  },
+  {
+   "t": 0,
+   "fx": "pulses",
+   "db": -37,
+   "_c": "under 'automates'",
+   "layer": "depth",
+   "t_start": 3.44,
+   "t_end": 3.74,
+   "count": 3,
+   "pool": [
+    "G3"
+   ],
+   "dur": 0.2,
+   "rs": 0.1
+  },
+  {
+   "t": 3.78,
+   "fx": "tock",
+   "db": -28,
+   "_c": "low lock: automates",
+   "layer": "depth",
+   "note": "A3",
+   "rs": 0.15
+  },
+  {
+   "t": 4.34,
+   "fx": "whoosh",
+   "db": -35,
+   "_c": "list scrolls up",
+   "dur": 0.3,
+   "f0": 1700,
+   "f1": 4000,
+   "peak": 0.5,
+   "pan": [
+    0.1,
+    0.25
+   ]
+  },
+  {
+   "t": 0,
+   "fx": "typed",
+   "db": -25,
+   "_c": "'grows'",
+   "t_start": 4.5,
+   "t_end": 4.72,
+   "count": 5,
+   "pool": [
+    "A5",
+    "B5",
+    "D6"
+   ],
+   "lock_note": "D6",
+   "lock_t": 4.76,
+   "lock_bell_note": "D6"
+  },
+  {
+   "t": 0,
+   "fx": "pulses",
+   "db": -37,
+   "_c": "under 'grows'",
+   "layer": "depth",
+   "t_start": 4.5,
+   "t_end": 4.72,
+   "count": 2,
+   "pool": [
+    "A3"
+   ],
+   "dur": 0.2,
+   "rs": 0.1
+  },
+  {
+   "t": 4.76,
+   "fx": "tock",
+   "db": -28,
+   "_c": "low lock: grows",
+   "layer": "depth",
+   "note": "D4",
+   "rs": 0.15
+  },
+  {
+   "t": 4.8,
+   "fx": "whoosh",
+   "db": -17,
+   "_c": "mascot rising",
+   "dur": 0.56,
+   "f0": 300,
+   "f1": 5200,
+   "peak": 0.88,
+   "q": 0.7,
+   "pan": [
+    -0.3,
+    0.3
+   ],
+   "rv": 0.25
+  },
+  {
+   "t": 4.8,
+   "fx": "gliss",
+   "db": -30,
+   "_c": "rising shimmer",
+   "f0": "D4",
+   "f1": "D6",
+   "dur": 0.56,
+   "peak": 0.9,
+   "rv": 0.4
+  },
+  {
+   "t": 4.9,
+   "fx": "bloom",
+   "db": -26,
+   "_c": "warm breath under the mascot rise",
+   "layer": "depth",
+   "note": "D3",
+   "dur": 2.2,
+   "attack": 0.55,
+   "rv": 0.25
+  },
+  {
+   "t": 5.32,
+   "fx": "thump",
+   "db": -17,
+   "_c": "pillow impact"
+  },
+  {
+   "t": 5.33,
+   "fx": "chord",
+   "db": -22,
+   "_c": "bloom chord",
+   "notes": [
+    "D5",
+    "F#5",
+    "A5"
+   ],
+   "dur": 2.6,
+   "rv": 0.75
+  },
+  {
+   "t": 5.34,
+   "fx": "chord",
+   "db": -27,
+   "_c": "reverse chord into full cover",
+   "notes": [
+    "D5",
+    "A5",
+    "E6"
+   ],
+   "dur": 0.6,
+   "reverse": true,
+   "rv": 0.3
+  },
+  {
+   "t": 5.4,
+   "fx": "whoosh",
+   "db": -25,
+   "_c": "mascot recedes (down-sweep)",
+   "dur": 0.4,
+   "f0": 4500,
+   "f1": 600,
+   "peak": 0.25,
+   "pan": [
+    0.2,
+    -0.2
+   ],
+   "rv": 0.3
+  },
+  {
+   "t": 5.45,
+   "fx": "bell",
+   "db": -32,
+   "_c": "cream screen appears",
+   "note": "D6",
+   "dur": 1.2,
+   "pan": 0.1,
+   "rv": 0.5
+  },
+  {
+   "t": 0,
+   "fx": "typed",
+   "db": -27,
+   "_c": "'hire a'",
+   "t_start": 5.56,
+   "t_end": 5.72,
+   "count": 6,
+   "pool": [
+    "G4",
+    "A4",
+    "B4"
+   ],
+   "lock_note": "A4",
+   "lock_t": 5.75,
+   "lock_bell_note": "A5",
+   "rv": 0.1
+  },
+  {
+   "t": 0,
+   "fx": "typed",
+   "db": -27,
+   "_c": "'developer'",
+   "t_start": 5.82,
+   "t_end": 6.2,
+   "count": 9,
+   "pool": [
+    "G4",
+    "A4",
+    "B4"
+   ],
+   "lock_note": "A4",
+   "lock_t": 6.23,
+   "lock_bell_note": "A5",
+   "rv": 0.1
+  },
+  {
+   "t": 6.44,
+   "fx": "paper",
+   "db": -28,
+   "_c": "invoice paper",
+   "pan": 0.05,
+   "rs": 0.3
+  },
+  {
+   "t": 6.47,
+   "fx": "pop",
+   "db": -22,
+   "_c": "invoice pop",
+   "note": "F#4",
+   "rs": 0.25
+  },
+  {
+   "t": 6.47,
+   "fx": "tock",
+   "db": -28,
+   "_c": "invoice body (lower = older)",
+   "layer": "depth",
+   "note": "F#3",
+   "dur": 0.4,
+   "rs": 0.2
+  },
+  {
+   "t": 6.74,
+   "fx": "detent",
+   "db": -30,
+   "_c": "invoice settles",
+   "note": "A4",
+   "vel": 0.5,
+   "pan": 0.05,
+   "rs": 0.2
+  },
+  {
+   "t": 6.74,
+   "fx": "tock",
+   "db": -34,
+   "_c": "",
+   "layer": "depth",
+   "note": "D3",
+   "dur": 0.3,
+   "rs": 0.15
+  },
+  {
+   "t": 7.0,
+   "fx": "whoosh",
+   "db": -26,
+   "_c": "dissolve into tiles",
+   "dur": 0.4,
+   "f0": 1200,
+   "f1": 3200,
+   "peak": 0.5,
+   "rv": 0.3
+  },
+  {
+   "t": 7.16,
+   "fx": "plink",
+   "db": -26.0,
+   "_c": "tile 1/7 (rising pentatonic = 'seven apps')",
+   "note": "F#5",
+   "pan": 0.15,
+   "rv": 0.35,
+   "rs": 0.1
+  },
+  {
+   "t": 7.16,
+   "fx": "tock",
+   "db": -31,
+   "_c": "low bubble 1",
+   "layer": "depth",
+   "note": "D3",
+   "dur": 0.3,
+   "rs": 0.15
+  },
+  {
+   "t": 7.21,
+   "fx": "plink",
+   "db": -25.6,
+   "_c": "tile 2/7 (rising pentatonic = 'seven apps')",
+   "note": "A5",
+   "pan": -0.2,
+   "rv": 0.35,
+   "rs": 0.1
+  },
+  {
+   "t": 7.26,
+   "fx": "plink",
+   "db": -25.2,
+   "_c": "tile 3/7 (rising pentatonic = 'seven apps')",
+   "note": "B5",
+   "pan": -0.45,
+   "rv": 0.35,
+   "rs": 0.1
+  },
+  {
+   "t": 7.3,
+   "fx": "plink",
+   "db": -24.8,
+   "_c": "tile 4/7 (rising pentatonic = 'seven apps')",
+   "note": "D6",
+   "pan": 0.4,
+   "rv": 0.35,
+   "rs": 0.1
+  },
+  {
+   "t": 7.3,
+   "fx": "tock",
+   "db": -31,
+   "_c": "low bubble 2",
+   "layer": "depth",
+   "note": "A3",
+   "dur": 0.3,
+   "rs": 0.15
+  },
+  {
+   "t": 7.34,
+   "fx": "plink",
+   "db": -24.4,
+   "_c": "tile 5/7 (rising pentatonic = 'seven apps')",
+   "note": "E6",
+   "pan": 0.5,
+   "rv": 0.35,
+   "rs": 0.1
+  },
+  {
+   "t": 7.38,
+   "fx": "plink",
+   "db": -24.0,
+   "_c": "tile 6/7 (rising pentatonic = 'seven apps')",
+   "note": "F#6",
+   "pan": -0.6,
+   "rv": 0.35,
+   "rs": 0.1
+  },
+  {
+   "t": 7.4,
+   "fx": "bloom",
+   "db": -30,
+   "_c": "",
+   "layer": "depth",
+   "note": "D3",
+   "dur": 1.8,
+   "attack": 0.2,
+   "rv": 0.25
+  },
+  {
+   "t": 7.43,
+   "fx": "plink",
+   "db": -23.6,
+   "_c": "tile 7/7 (rising pentatonic = 'seven apps')",
+   "note": "A6",
+   "pan": 0.35,
+   "rv": 0.35,
+   "rs": 0.1
+  },
+  {
+   "t": 7.43,
+   "fx": "tock",
+   "db": -31,
+   "_c": "low bubble 3",
+   "layer": "depth",
+   "note": "D4",
+   "dur": 0.3,
+   "rs": 0.15
+  },
+  {
+   "t": 7.45,
+   "fx": "chord",
+   "db": -29,
+   "_c": "'every month.' blue highlight",
+   "notes": [
+    "D5",
+    "F#5",
+    "A5"
+   ],
+   "dur": 2.2,
+   "rv": 0.6
+  },
+  {
+   "t": 7.98,
+   "fx": "whoosh",
+   "db": -26,
+   "_c": "cross-fade to grid",
+   "dur": 0.35,
+   "f0": 700,
+   "f1": 3500,
+   "peak": 0.5,
+   "rv": 0.3
+  },
+  {
+   "t": 8.11,
+   "fx": "keytick",
+   "db": -29,
+   "_c": "grid tile appears",
+   "note": "B4",
+   "vel": 0.7,
+   "pan": -0.5,
+   "rs": 0.2
+  },
+  {
+   "t": 8.15,
+   "fx": "keytick",
+   "db": -29,
+   "_c": "grid tile appears",
+   "note": "D5",
+   "vel": 0.7,
+   "pan": 0,
+   "rs": 0.2
+  },
+  {
+   "t": 8.17,
+   "fx": "pop",
+   "db": -22,
+   "_c": "pill appears",
+   "note": "C5",
+   "rs": 0.25
+  },
+  {
+   "t": 8.17,
+   "fx": "tock",
+   "db": -28,
+   "_c": "",
+   "layer": "depth",
+   "note": "G3",
+   "rs": 0.15
+  },
+  {
+   "t": 8.18,
+   "fx": "bell",
+   "db": -27,
+   "_c": "pill bell",
+   "note": "E5",
+   "dur": 1.4,
+   "rv": 0.5
+  },
+  {
+   "t": 8.19,
+   "fx": "keytick",
+   "db": -29,
+   "_c": "grid tile appears",
+   "note": "E5",
+   "vel": 0.7,
+   "pan": 0.5,
+   "rs": 0.2
+  },
+  {
+   "t": 8.23,
+   "fx": "keytick",
+   "db": -29,
+   "_c": "grid tile appears",
+   "note": "B4",
+   "vel": 0.7,
+   "pan": -0.3,
+   "rs": 0.2
+  },
+  {
+   "t": 8.27,
+   "fx": "keytick",
+   "db": -29,
+   "_c": "grid tile appears",
+   "note": "D5",
+   "vel": 0.7,
+   "pan": 0.3,
+   "rs": 0.2
+  },
+  {
+   "t": 8.45,
+   "fx": "whoosh",
+   "db": -34,
+   "_c": "pill glides to centre",
+   "dur": 0.4,
+   "f0": 1000,
+   "f1": 2200,
+   "peak": 0.5,
+   "rv": 0.2
+  },
+  {
+   "t": 9.05,
+   "fx": "whoosh",
+   "db": -34,
+   "_c": "cursor arrives from the right",
+   "dur": 0.35,
+   "f0": 1200,
+   "f1": 2600,
+   "peak": 0.6,
+   "pan": [
+    0.8,
+    0.45
+   ]
+  },
+  {
+   "t": 9.3,
+   "fx": "detent",
+   "db": -21,
+   "_c": "tile selected (click)",
+   "note": "A5",
+   "vel": 0.9,
+   "pan": 0.3,
+   "rs": 0.2
+  },
+  {
+   "t": 9.3,
+   "fx": "tock",
+   "db": -28,
+   "_c": "click body",
+   "layer": "depth",
+   "note": "A3",
+   "pan": 0.2,
+   "rs": 0.15
+  },
+  {
+   "t": 9.31,
+   "fx": "bell",
+   "db": -31,
+   "_c": "select sparkle",
+   "note": "E6",
+   "dur": 1.0,
+   "pan": 0.3,
+   "rv": 0.45
+  },
+  {
+   "t": 9.62,
+   "fx": "detent",
+   "db": -24,
+   "_c": "grab",
+   "note": "A4",
+   "vel": 0.8,
+   "wood": 0.9,
+   "pan": 0.45,
+   "rs": 0.2
+  },
+  {
+   "t": 9.62,
+   "fx": "tock",
+   "db": -29,
+   "_c": "grab body",
+   "layer": "depth",
+   "note": "D3",
+   "dur": 0.4,
+   "pan": 0.3,
+   "rs": 0.15
+  },
+  {
+   "t": 9.66,
+   "fx": "gliss",
+   "db": -34,
+   "_c": "magnetic pull",
+   "f0": 520,
+   "f1": 760,
+   "dur": 0.55,
+   "peak": 0.6,
+   "pan": [
+    0.5,
+    -0.3
+   ],
+   "rv": 0.2
+  },
+  {
+   "t": 9.66,
+   "fx": "whoosh",
+   "db": -31,
+   "_c": "drag",
+   "dur": 0.55,
+   "f0": 900,
+   "f1": 2600,
+   "peak": 0.6,
+   "pan": [
+    0.5,
+    -0.3
+   ]
+  },
+  {
+   "t": 10.27,
+   "fx": "detent",
+   "db": -19,
+   "_c": "drop / snap into pill",
+   "note": "D5",
+   "vel": 1.0,
+   "pan": -0.2,
+   "rs": 0.25
+  },
+  {
+   "t": 10.27,
+   "fx": "tock",
+   "db": -25,
+   "_c": "snap body",
+   "layer": "depth",
+   "note": "D3",
+   "dur": 0.45,
+   "pan": -0.1,
+   "rs": 0.2
+  },
+  {
+   "t": 10.27,
+   "fx": "bloom",
+   "db": -33,
+   "_c": "",
+   "layer": "depth",
+   "note": "A3",
+   "dur": 1.4,
+   "attack": 0.12,
+   "rv": 0.2
+  },
+  {
+   "t": 10.275,
+   "fx": "chord",
+   "db": -24,
+   "_c": "snap chord",
+   "notes": [
+    "F#5",
+    "A5"
+   ],
+   "dur": 1.6,
+   "pan": -0.1,
+   "rv": 0.55
+  },
+  {
+   "t": 10.3,
+   "fx": "plink",
+   "db": -29,
+   "_c": "snap sparkle",
+   "note": "E6",
+   "pan": -0.2,
+   "rv": 0.4
+  },
+  {
+   "t": 0,
+   "fx": "text_burst",
+   "db": -26.5,
+   "_c": "'bring my stuff from shopify' (spaces get a lower tick)",
+   "text": "bring my stuff from shopify",
+   "t_start": 11.25,
+   "t_end": 11.95,
+   "pool": [
+    "G5",
+    "A5",
+    "B5",
+    "D6",
+    "F#5"
+   ],
+   "space_note": "D5",
+   "pan": [
+    -0.3,
+    0.3
+   ]
+  },
+  {
+   "t": 0,
+   "fx": "pulses",
+   "db": -37,
+   "_c": "low pulse under every 3rd typed char",
+   "layer": "depth",
+   "t_start": 11.25,
+   "t_end": 11.896,
+   "count": 9,
+   "pool": [
+    "D3",
+    "G3",
+    "A3"
+   ],
+   "dur": 0.15,
+   "pan": [
+    -0.2,
+    0.2
+   ],
+   "rs": 0.08
+  },
+  {
+   "t": 12.02,
+   "fx": "detent",
+   "db": -29,
+   "_c": "typing done",
+   "note": "D5",
+   "vel": 0.5,
+   "rs": 0.2
+  },
+  {
+   "t": 12.42,
+   "fx": "whoosh",
+   "db": -23,
+   "_c": "prompt dissolves (send)",
+   "dur": 0.45,
+   "f0": 800,
+   "f1": 4200,
+   "peak": 0.6,
+   "rv": 0.35
+  },
+  {
+   "t": 12.62,
+   "fx": "bell",
+   "db": -24,
+   "_c": "sent 1",
+   "note": "D5",
+   "dur": 1.4,
+   "rv": 0.5
+  },
+  {
+   "t": 12.66,
+   "fx": "detent",
+   "db": -23,
+   "_c": "send detent",
+   "note": "D5",
+   "vel": 0.8,
+   "rs": 0.2
+  },
+  {
+   "t": 12.66,
+   "fx": "tock",
+   "db": -28,
+   "_c": "send body",
+   "layer": "depth",
+   "note": "D3",
+   "rs": 0.15
+  },
+  {
+   "t": 12.7,
+   "fx": "bell",
+   "db": -23,
+   "_c": "sent 2 (up a fifth)",
+   "note": "A5",
+   "dur": 1.8,
+   "rv": 0.55
+  },
+  {
+   "t": 12.86,
+   "fx": "pop",
+   "db": -27,
+   "_c": "loader appears",
+   "note": "A4",
+   "rs": 0.25
+  },
+  {
+   "t": 0,
+   "fx": "progress",
+   "db": -28,
+   "_c": "gear spins up with the percentage counter",
+   "points": [
+    [
+     12.9,
+     0
+    ],
+    [
+     13.0,
+     1
+    ],
+    [
+     13.1,
+     2
+    ],
+    [
+     13.2,
+     5
+    ],
+    [
+     13.3,
+     9
+    ],
+    [
+     13.4,
+     15
+    ],
+    [
+     13.5,
+     31
+    ],
+    [
+     13.6,
+     69
+    ],
+    [
+     13.7,
+     100
+    ]
+   ],
+   "step": 2.5,
+   "scale": [
+    "D5",
+    "E5",
+    "F#5",
+    "A5",
+    "B5",
+    "D6",
+    "E6",
+    "F#6",
+    "A6"
+   ],
+   "db0": -28,
+   "db1": -21,
+   "pan": [
+    -0.4,
+    0.4
+   ],
+   "vel0": 0.35,
+   "vel1": 0.8
+  },
+  {
+   "t": 0,
+   "fx": "progress",
+   "db": -35,
+   "_c": "low heartbeat that speeds up",
+   "layer": "depth",
+   "voice": "tock",
+   "base_note": "D3",
+   "rise": 0.5,
+   "step": 7.5,
+   "db0": -35,
+   "db1": -31,
+   "points": [
+    [
+     12.9,
+     0
+    ],
+    [
+     13.0,
+     1
+    ],
+    [
+     13.1,
+     2
+    ],
+    [
+     13.2,
+     5
+    ],
+    [
+     13.3,
+     9
+    ],
+    [
+     13.4,
+     15
+    ],
+    [
+     13.5,
+     31
+    ],
+    [
+     13.6,
+     69
+    ],
+    [
+     13.7,
+     100
+    ]
+   ]
+  },
+  {
+   "t": 13.62,
+   "fx": "whoosh",
+   "db": -29,
+   "_c": "loader slides out",
+   "dur": 0.7,
+   "f0": 3500,
+   "f1": 800,
+   "peak": 0.3,
+   "pan": [
+    0,
+    -0.8
+   ]
+  },
+  {
+   "t": 13.7,
+   "fx": "bell",
+   "db": -24,
+   "_c": "100% complete (1)",
+   "note": "A5",
+   "dur": 1.8,
+   "pan": -0.1,
+   "rv": 0.6
+  },
+  {
+   "t": 13.7,
+   "fx": "bloom",
+   "db": -28,
+   "_c": "",
+   "layer": "depth",
+   "note": "A3",
+   "dur": 2.6,
+   "attack": 0.2,
+   "rv": 0.3
+  },
+  {
+   "t": 13.76,
+   "fx": "bell",
+   "db": -24,
+   "_c": "100% complete (2)",
+   "note": "D6",
+   "dur": 2.4,
+   "pan": 0.1,
+   "rv": 0.7
+  },
+  {
+   "t": 13.86,
+   "fx": "bell",
+   "db": -33,
+   "_c": "complete sparkle",
+   "note": "F#6",
+   "dur": 1.6,
+   "pan": 0.2,
+   "rv": 0.6
+  },
+  {
+   "t": 14.41,
+   "fx": "whoosh",
+   "db": -27,
+   "_c": "riser into the logo",
+   "dur": 0.45,
+   "f0": 500,
+   "f1": 3800,
+   "peak": 0.95,
+   "rv": 0.3
+  },
+  {
+   "t": 14.8,
+   "fx": "bloom",
+   "db": -26,
+   "_c": "warm D bloom under the logo chord",
+   "layer": "depth",
+   "note": "D3",
+   "dur": 3.2,
+   "attack": 0.3,
+   "rv": 0.3
+  },
+  {
+   "t": 14.86,
+   "fx": "chord",
+   "db": -27,
+   "_c": "reverse chord (t = lock time)",
+   "notes": [
+    "D4",
+    "A4",
+    "D5",
+    "F#5"
+   ],
+   "dur": 1.0,
+   "reverse": true,
+   "rv": 0.3
+  },
+  {
+   "t": 14.86,
+   "fx": "detent",
+   "db": -18,
+   "_c": "LOCK",
+   "note": "D5",
+   "vel": 1.0,
+   "wood": 0.8,
+   "rs": 0.25
+  },
+  {
+   "t": 14.86,
+   "fx": "thump",
+   "db": -25,
+   "_c": "lock cushion",
+   "f0": 95,
+   "f1": 50,
+   "dur": 0.3
+  },
+  {
+   "t": 14.87,
+   "fx": "chord",
+   "db": -22.5,
+   "_c": "warm D add9 chord (brand tail)",
+   "notes": [
+    "D4",
+    "A4",
+    "D5",
+    "E5",
+    "F#5"
+   ],
+   "dur": 3.6,
+   "bright": 0.8,
+   "rv": 0.9,
+   "rs": 0.15
+  },
+  {
+   "t": 14.93,
+   "fx": "bell",
+   "db": -33,
+   "_c": "sparkle",
+   "note": "A6",
+   "dur": 1.6,
+   "pan": 0.2,
+   "rv": 0.6
+  },
+  {
+   "t": 15.02,
+   "fx": "bell",
+   "db": -32,
+   "_c": "sparkle",
+   "note": "D6",
+   "dur": 1.8,
+   "pan": -0.2,
+   "rv": 0.6
+  },
+  {
+   "t": 15.71,
+   "fx": "pop",
+   "db": -27,
+   "_c": "@eth.motion tag pops",
+   "note": "F#5",
+   "rs": 0.25
+  },
+  {
+   "t": 15.73,
+   "fx": "detent",
+   "db": -29,
+   "_c": "tag detent",
+   "note": "D6",
+   "vel": 0.5,
+   "pan": 0.05,
+   "rs": 0.2
+  },
+  {
+   "t": 15.73,
+   "fx": "tock",
+   "db": -31,
+   "_c": "",
+   "layer": "depth",
+   "note": "A3",
+   "dur": 0.4,
+   "rs": 0.2
+  },
+  {
+   "t": 15.74,
+   "fx": "bell",
+   "db": -33,
+   "_c": "tag sparkle",
+   "note": "A6",
+   "dur": 1.4,
+   "pan": 0.1,
+   "rv": 0.55
+  }
+ ]
+}

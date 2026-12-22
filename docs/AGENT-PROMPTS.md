@@ -264,3 +264,34 @@ final video.
 
 Video idea and style: [write here]
 ```
+
+---
+
+## 10) Video sound design / SFX — صوت ومؤثرات صوتية للفيديو (Resolui)
+
+```text
+افتح السكيل الجامعة دي واقراها كاملة الأول:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+مهمتي تصميم صوت ومؤثرات صوتية متزامنة مع الفريمات لفيديو صامت
+(إعلان / ريلز / UI animation). اقرأ سكيل Resolui كاملة من
+skills/20-maven-video-skills/resolui-motion-sound/SKILL.md بمراجعها،
+واعمل مقابلة الإحساس، وحلّل الحركة، واكتب event sheet، وولّد الصوت،
+وقِس النتيجة قبل التسليم. راجع أي سكربت قبل تشغيله.
+
+الفيديو والإحساس المطلوب: [اكتب هنا]
+```
+
+```text
+Open this master skill and read it in full first:
+https://raw.githubusercontent.com/sasahussein01/claude-skills-collection/main/SKILL.md
+
+My task is frame-synced sound design / SFX for a silent video (ad, reel,
+UI animation). Read the Resolui skill in full at
+skills/20-maven-video-skills/resolui-motion-sound/SKILL.md with its
+references, run the feeling interview, analyze the motion, write the
+event sheet, synthesize, master, and measure before delivery. Review any
+script before running it.
+
+Video and desired feeling: [write here]
+```

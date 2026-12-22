@@ -18,3 +18,13 @@ Bundled third-party extras inside `maven-reels/extras/` keep their own
 licenses (MIT: Instagram skills by Jake Schincariol, Marketing skills by
 Corey Haines, Remotion skills by Remocn; Apache-2.0: Anthropic skill-creator).
 Map data licenses are preserved inside the map skills.
+## Resolui — تصميم صوت ومؤثرات للفيديو
+
+`resolui-motion-sound/` is the Resolui motion-sound skill by Aymendjmax
+(https://github.com/Aymendjmax/Resol-ui-motion-sound-skill @
+`66e52e8e8bd4f834c93bee5ebd65d6f348c0e802`, MIT): soft, frame-synced sound
+design/SFX for any silent UI/product/motion video, procedurally synthesized
+(no samples), with an interview protocol, motion analyzer, 5 identity
+palettes, mastering and QA. Arabic guide:
+`resolui-motion-sound/docs/guides/sound-design-guide-ar.md`. Review its
+scripts before running them.

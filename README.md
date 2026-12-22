@@ -4,12 +4,12 @@
 
 # Claude Skills Collection
 
-**One repository. Twenty skill collections. 601 skills. One master skill that routes any AI agent to the right skill — then executes.**
+**One repository. Twenty skill collections. 602 skills. One master skill that routes any AI agent to the right skill — then executes.**
 
 Calm premium app design · video and montage · app protection and encryption · authorized reverse engineering · defensive cybersecurity · deep research · data · documents · DevOps · AI engineering · memory
 
 [![Collections](https://img.shields.io/badge/collections-19-2F6FE4?style=flat-square)](skills)
-[![Skills](https://img.shields.io/badge/unique_skills-601-2F6FE4?style=flat-square)](skills/00-all-in-one/references/ALL-SKILLS-FULL-TEXT.md)
+[![Skills](https://img.shields.io/badge/unique_skills-602-2F6FE4?style=flat-square)](skills/00-all-in-one/references/ALL-SKILLS-FULL-TEXT.md)
 [![Files](https://img.shields.io/badge/readable_files-4975-5C6370?style=flat-square)](manifest.json)
 [![Agents](https://img.shields.io/badge/AI_agents-ready-1E8E5A?style=flat-square)](SKILL.md)
 [![Public](https://img.shields.io/badge/repository-public-1E8E5A?style=flat-square)](https://github.com/sasahussein01/claude-skills-collection)
@@ -49,12 +49,12 @@ Calm premium app design · video and montage · app protection and encryption ·
 
 ## بالعربية
 
-ده ريبو واحد شامل **20 مجموعة سكيلات** و**601 سكيل كاملة**، معمول عشان تبعت رابطه لأي وكيل ذكاء اصطناعي فيقرأ السكيل الجامعة الأول، ويعرف مهمته تروح لأي سكيل، ويقراها كاملة وينفذ.
+ده ريبو واحد شامل **20 مجموعة سكيلات** و**602 سكيل كاملة**، معمول عشان تبعت رابطه لأي وكيل ذكاء اصطناعي فيقرأ السكيل الجامعة الأول، ويعرف مهمته تروح لأي سكيل، ويقراها كاملة وينفذ.
 
 | عايز إيه؟ | الوكيل يروح فين؟ |
 |---|---|
 | تصميم برنامج أو واجهة هادية وفخمة | [Premium App Design](skills/13-premium-app-design/SKILL.md) الأول، وبعدها سكيلات التصميم المتخصصة |
-| مونتاج وصنع فيديوهات: روبلوكس، ماذا لو، كرتون 2.5D، أنيميشن | [Maven Video Skills](skills/20-maven-video-skills) + [HyperFrames](skills/05-hyperframes) للمونتاج والحركة والكابشن |
+| مونتاج وصنع فيديوهات: روبلوكس، ماذا لو، كرتون 2.5D، أنيميشن، صوت ومؤثرات للفيديو | [Maven Video Skills + Resolui](skills/20-maven-video-skills) + [HyperFrames](skills/05-hyperframes) للمونتاج والحركة والكابشن |
 | مراجعة أمنية | [Security Audit](skills/07-security-audit) |
 | حماية وتشفير برامج | [Secure Development & Cryptography](skills/16-secure-development) و[Cybersecurity Defense](skills/15-cybersecurity-defense) |
 | هندسة عكسية مصرح بها وتحليل برامج | [Reverse Engineering](skills/14-reverse-engineering) |
@@ -84,9 +84,9 @@ Skill collections are scattered. An agent given a list of links has to guess whi
 | Measure | Count |
 |---|---:|
 | Skill collections | 20 |
-| Unique skills, full text | 601 |
-| Total `SKILL.md` files found upstream | 626 |
-| Readable files in this repository | 6,433 |
+| Unique skills, full text | 602 |
+| Total `SKILL.md` files found upstream | 627 |
+| Readable files in this repository | 6,459 |
 | Pinned upstream sources | 17 |
 | Master routing skill | 1 |
 | All-in-one combined skill | 1 |
@@ -113,7 +113,7 @@ The master skill at the repository root is the front door. It does four things:
 | App, software, or UI design | [`skills/13-premium-app-design/SKILL.md`](skills/13-premium-app-design/SKILL.md) | Impeccable, UI UX Pro Max, Hallmark, Archify |
 | Landing page or editorial design | Premium App Design, then Hallmark | Impeccable, Unslop |
 | Design system, brand, slides, banners | UI UX Pro Max | Premium App Design, Impeccable |
-| Video, montage, motion, captions | Maven Video Skills (Roblox, What If, 2.5D cartoon, animation, reels) + HyperFrames | Premium App Design for visual language |
+| Video, montage, motion, captions, sound design/SFX | Maven Video Skills (Roblox, What If, 2.5D cartoon, animation, reels) + Resolui motion sound + HyperFrames | Premium App Design for visual language |
 | Architecture and diagrams | Archify | Superpowers for planning |
 | Security review | Security Audit | Superpowers for fixes and verification |
 | App protection, hardening, obfuscation | Secure Development & Cryptography | Cybersecurity Defense (mobile security), Security Audit |
@@ -160,7 +160,7 @@ Every collection below is readable immediately in `skills/`, with its supporting
 | 17 | **Agent Power Pack** | AI engineering, data, documents, DevOps/SRE, backend, frontend, testing, productivity | Making any agent strong across research, data, docs, code and ops | 139 | MIT | [`skills/17-agent-power-pack`](skills/17-agent-power-pack) |
 | 18 | **Agent Workflow & Cryptography** | Agent workflow discipline: research, planning, careful execution, reviews, cryptography | Agents that research, verify and finish work properly | 76 | MIT | [`skills/18-agent-workflow`](skills/18-agent-workflow) |
 | 19 | **Official Document Skills** | Official document skills: docx, pdf, pptx, xlsx, webapp testing, MCP builder, skill creator | Professional documents, spreadsheets, decks, tested web apps | 18 | Apache-2.0 | [`skills/19-official-document-skills`](skills/19-official-document-skills) |
-| 20 | **Maven Video Skills** | مونتاج وصنع فيديوهات / Video & montage creation: Roblox-style 3D stories, What If animation, 2.5D cartoon, GTA/Minecraft-style shorts, map explainers, Islamic 2D, reels and ads | Making YouTube/TikTok/Reels videos in viral Arabic animation styles | 85 | Free via channel, no explicit license (extras MIT/Apache-2.0) | [`skills/20-maven-video-skills`](skills/20-maven-video-skills) |
+| 20 | **Maven Video Skills + Resolui** | مونتاج وصنع فيديوهات / Video & montage creation: Roblox-style 3D stories, What If animation, 2.5D cartoon, GTA/Minecraft-style shorts, map explainers, Islamic 2D, reels and ads, plus Resolui frame-synced sound design/SFX for silent videos | Making YouTube/TikTok/Reels videos in viral Arabic animation styles, and adding premium synced sound to any video | 86 | Free via channel, no explicit license (extras MIT/Apache-2.0); Resolui MIT | [`skills/20-maven-video-skills`](skills/20-maven-video-skills) |
 
 ### Sources
 
@@ -185,7 +185,7 @@ Every collection below is readable immediately in `skills/`, with its supporting
 | 17 | Agent Power Pack | https://github.com/nimadorostkar/Claude-Skills-collection |
 | 18 | Agent Workflow & Cryptography | https://github.com/yuri-xyz/skills |
 | 19 | Official Document Skills | https://github.com/anthropics/skills |
-| 20 | Maven Video Skills | https://t.me/Maveniq and https://dagreatmeevo-svg.github.io/maven/ (free downloads) |
+| 20 | Maven Video Skills + Resolui | https://t.me/Maveniq and https://dagreatmeevo-svg.github.io/maven/ (free downloads); Resolui: https://github.com/Aymendjmax/Resol-ui-motion-sound-skill @ `66e52e8e8bd4` (MIT, submodule `upstream/20-resolui-motion-sound`) |
 
 Exact pinned commits, vendored paths, and counts live in [`manifest.json`](manifest.json).
 
@@ -255,7 +255,7 @@ Sometimes an agent can only take one file. That file exists:
 
 | Property | Value |
 |---|---|
-| Unique skills included | 601 |
+| Unique skills included | 602 |
 | Order | Collection 1 through 20 |
 | Editing | Verbatim full text, no summarizing, no truncation |
 | Attribution | Source repository, source path, pinned commit, and license per skill |
@@ -400,11 +400,11 @@ Agent workflow discipline: deep research, planning, careful execution, critical 
 
 Official document skills: Word, PDF, PowerPoint and Excel creation and editing, webapp testing, MCP server building, skill creation and frontend design. Path: [`skills/19-official-document-skills`](skills/19-official-document-skills)
 
-### 20 · Maven Video Skills — مونتاج وصنع فيديوهات
+### 20 · Maven Video Skills + Resolui — مونتاج وصنع فيديوهات وصوت
 
 <img src="assets/skills/20-maven-video-skills.svg" alt="Maven Video Skills — video and montage creation" width="100%">
 
-Video and montage creation skills from the Maven Telegram channel: Roblox-style 3D stories (`maven-3d`, `maven-3d-v2`), What If animation (`what-if-free-skill`), 2.5D cartoon (`2-5d-maven-free`), flat-vector animation (`maven-animate`, `maven-toon`), GTA-style and Minecraft-style shorts (`maven-gta`, `maven-craft`), map explainers (`maven-map`, `maven-map-v2`), Islamic 2D stories and counting-light Quran data reels, and Instagram reels/ads (`maven-reels`, with bundled marketing and Instagram extras). Combine with HyperFrames (collection 05) for montage, motion and captions. Path: [`skills/20-maven-video-skills`](skills/20-maven-video-skills)
+Video and montage creation skills from the Maven Telegram channel: Roblox-style 3D stories (`maven-3d`, `maven-3d-v2`), What If animation (`what-if-free-skill`), 2.5D cartoon (`2-5d-maven-free`), flat-vector animation (`maven-animate`, `maven-toon`), GTA-style and Minecraft-style shorts (`maven-gta`, `maven-craft`), map explainers (`maven-map`, `maven-map-v2`), Islamic 2D stories and counting-light Quran data reels, and Instagram reels/ads (`maven-reels`, with bundled marketing and Instagram extras). Also includes **Resolui** (`resolui-motion-sound/`): soft, frame-synced sound design/SFX for any silent UI/product/motion video, procedurally synthesized with 5 identity palettes, mastering and QA (MIT, by Aymendjmax). Combine with HyperFrames (collection 05) for montage, motion and captions. Path: [`skills/20-maven-video-skills`](skills/20-maven-video-skills)
 
 
 ---
@@ -553,7 +553,7 @@ claude-skills-collection/
 ├── docs/
 │   └── AGENT-PROMPTS.md      Copy-paste prompts, Arabic and English
 ├── skills/
-│   ├── 00-all-in-one/        Master skill + full text of all 601 skills
+│   ├── 00-all-in-one/        Master skill + full text of all 602 skills
 │   ├── 01-impeccable/        Vendored, readable immediately
 │   ├── 02-unslop/
 │   ├── 03-hallmark/
@@ -573,7 +573,7 @@ claude-skills-collection/
 │   ├── 17-agent-power-pack/
 │   ├── 18-agent-workflow/
 │   ├── 19-official-document-skills/
-│   └── 20-maven-video-skills/  مونتاج وصنع فيديوهات / Video & montage (Maven)
+│   └── 20-maven-video-skills/  مونتاج وصنع فيديوهات / Video & montage (Maven + Resolui sound)
 ├── upstream/                 Complete original sources, pinned submodules (01–19, except 15 vendored-only)
 └── scripts/
     ├── clone-all.sh
@@ -696,7 +696,7 @@ Yes. Copy any single folder from `skills/` into your agent's skills directory, o
 <details>
 <summary><strong>Is the all-in-one file really complete?</strong></summary>
 
-Yes. It contains the verbatim full text of 601 unique skills, in collection order, each with source, path, pinned commit, and license. Identical upstream duplicates are included once with all duplicate paths noted.
+Yes. It contains the verbatim full text of 602 unique skills, in collection order, each with source, path, pinned commit, and license. Identical upstream duplicates are included once with all duplicate paths noted.
 
 </details>
 
@@ -710,7 +710,7 @@ Yes. Premium App Design treats Arabic typography, full RTL layout, mirrored navi
 <details>
 <summary><strong>How big is it?</strong></summary>
 
-About 6,433 readable files. A shallow clone gets the readable skills; `--recurse-submodules` additionally fetches the pinned complete original sources, which are much larger.
+About 6,459 readable files. A shallow clone gets the readable skills; `--recurse-submodules` additionally fetches the pinned complete original sources, which are much larger.
 
 </details>
 

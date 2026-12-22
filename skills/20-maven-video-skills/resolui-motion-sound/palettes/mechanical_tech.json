@@ -1,0 +1,10 @@
+{
+  "name": "mechanical_tech",
+  "description": "Tighter, more tactile knock, drier room, brighter transients. Good for dev tools, hardware, AI/automation, dashboards.",
+  "transpose": 0,
+  "main_gain_db": 0, "depth_gain_db": 1, "depth_enabled": true,
+  "reverb": {"long_rt": 0.8, "long_wet": 0.5, "short_rt": 0.15, "short_wet": 0.5},
+  "pad_db": -30, "pad_lowpass": 1300,
+  "voice": {"wood": 1.0, "bright": 1.4, "bell_detune": 0.0015},
+  "master": {"hp": 60, "lp": 16000, "lufs": -16, "limit": 0.84}
+}
